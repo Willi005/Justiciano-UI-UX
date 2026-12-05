@@ -35,3 +35,12 @@ Benchmark scripts do not generate or overwrite the Journey. Earlier copies were 
 ```bash
 .venv-artifacts/bin/python scripts/generate_structure.py
 ```
+
+## Surface style guide
+
+`render_style_guide.py` renders the [style guide](../surface/style-guide/README.md) to `surface/style-guide/style-guide.png` and `surface/style-guide/assistant-hd.png` with Playwright and Chromium. It loads Roboto and Roboto Slab from Google Fonts, so it needs network access. Set `CHROMIUM_PATH` to use an installed Chromium instead of the one Playwright downloads:
+
+```bash
+.venv-artifacts/bin/python -m playwright install chromium
+.venv-artifacts/bin/python scripts/render_style_guide.py
+```
