@@ -2,7 +2,7 @@
 
 Declaration of the generative AI assistance used in Milestone 1, as the course AI policy requires. The **Designer** consolidates and keeps this log up to date, and each team member declares the assistance used in the artifacts they produced.
 
-> **Status: template.** The artifacts, tools and prompt summaries below are pre-filled from the project's records. The decisions are empty: the team must write what it accepted, corrected or rejected, and why. A row marked *To do (team)* is not complete until a team member fills it in and signs it.
+> **Status: draft for team sign-off.** The decisions below were discussed from the candidates in the [AI Decision Worksheet](ai-decision-worksheet.md). The wording of the rows was drafted with Claude from that discussion, which this log declares as one more use of AI. Each team member must read the rows of the artifacts they declare, change anything that does not match what the team decided, and sign. The corrections already applied to the HTML views are listed in [Follow-up of the corrections](#follow-up-of-the-corrections), with what is still pending.
 
 ## Policy
 
@@ -16,16 +16,16 @@ The course rules for Milestone 1 are:
 
 | # | Artifact | Files | Tool | Declared by | Decisions |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Style guide](#1-style-guide) | `surface/style-guide/` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 2 | [Onboarding](#2-onboarding) | `surface/views/onboarding.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 3 | [My assistant](#3-my-assistant) | `surface/views/assistant.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 4 | [Conversation](#4-conversation) | `surface/views/conversation.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 5 | [Settlement analysis](#5-settlement-analysis) | `surface/views/settlement-*.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 6 | [Referral to the Labor Directorate](#6-referral-to-the-labor-directorate) | `surface/views/referral.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 7 | [Case tracking](#7-case-tracking) | `surface/views/case.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 8 | [My work profile](#8-my-work-profile) | `surface/views/profile.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 9 | [Privacy and data](#9-privacy-and-data) | `surface/views/privacy.html` | Claude (Claude Code) | *To do (team)* | 0 of 3 |
-| 10 | [Figma prototype](#10-figma-prototype) | Figma file *To do (team): add link* | Claude (Claude Code) with the Figma connector | *To do (team)* | 0 of 3 |
+| 1 | [Style guide](#1-style-guide) | `surface/style-guide/` | Claude (Claude Code) | Guillermo Salgado | 3 of 3 |
+| 2 | [Onboarding](#2-onboarding) | `surface/views/onboarding.html` | Claude (Claude Code) | Guillermo Salgado | 3 of 3 |
+| 3 | [My assistant](#3-my-assistant) | `surface/views/assistant.html` | Claude (Claude Code) | Benjamin Fonseca | 3 of 3 |
+| 4 | [Conversation](#4-conversation) | `surface/views/conversation.html` | Claude (Claude Code) | Benjamin Fonseca | 3 of 3 |
+| 5 | [Settlement analysis](#5-settlement-analysis) | `surface/views/settlement-*.html` | Claude (Claude Code) | Jose Villablanca | 3 of 3 |
+| 6 | [Referral to the Labor Directorate](#6-referral-to-the-labor-directorate) | `surface/views/referral.html` | Claude (Claude Code) | Jose Villablanca | 3 of 3 |
+| 7 | [Case tracking](#7-case-tracking) | `surface/views/case.html` | Claude (Claude Code) | Jose Villablanca | 3 of 3 |
+| 8 | [My work profile](#8-my-work-profile) | `surface/views/profile.html` | Claude (Claude Code) | Benjamin Fonseca | 3 of 3 |
+| 9 | [Privacy and data](#9-privacy-and-data) | `surface/views/privacy.html` | Claude (Claude Code) | Benjamin Fonseca | 3 of 3 |
+| 10 | [Figma prototype](#10-figma-prototype) | Figma file *To do (team): add link* | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 of 3 |
 
 ## How to fill in a decision
 
@@ -44,14 +44,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/style-guide/style-guide.html`, `surface/style-guide/README.md`, `surface/style-guide/assistant-hd.png` |
 | Tool | Claude (Claude Code), with web browsing to read the government design kit |
 | Prompt summary | Restyle the HD interface so it feels familiar to Chilean users, following the design guide of Mineduc or the Chilean government. |
-| Team member | *To do (team)* |
+| Team member | Guillermo Salgado |
 | Date | December 5, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | The government *Framework kit Gobierno* as the visual base, because no Mineduc web guide was found. | Kept the kit as the base. | The benchmark showed that workers already use ChileAtiende and the Labor Directorate site, so a familiar look lowers the effort of a first visit. The risk of looking official is handled by decision 2. |
+| 2 | Accepted | "Familiar, not official": the kit's palette and shapes, without the Gobierno de Chile logo, the gobCL typeface or the official header band, plus a footer line that says Justiciano is not a government service. | Kept the line between familiar and official as proposed. | The brief asks to separate guidance from authority. William fears retaliation and needs to know who he is talking to, so the product must not pass for a state service (Nielsen: match with the real world without misleading). |
+| 3 | Corrected | An accessibility toolbar (text size and contrast) in every desktop header, but none on mobile. | Kept the toolbar on desktop for this milestone and recorded the missing mobile controls as an open gap in the style guide's *Deviations* section, to be added to the mobile menu in the next milestone. | The views are mobile-first and the personas mainly use a phone, so leaving the gap undocumented would contradict the guide's accessibility claim (Decree No. 1 of 2015, WCAG 1.4.4). Building the mobile controls now was out of the milestone's time. |
 
 ## 2. Onboarding
 
@@ -60,14 +60,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/onboarding.html`, `surface/views/mobile/onboarding.png`, `surface/views/desktop/onboarding.png` |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Turn the Lo-Fi wireframes into HD views and apply any layout, organization and UX good-practice improvements; then translate the interface into Spanish and design it mobile-first from the paper sketches. |
-| Team member | *To do (team)* |
+| Team member | Guillermo Salgado |
 | Date | December 5–6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | Replace the wireframe's wordmark and image placeholders with a product preview: a sample cited answer with a citation chip and a check badge. | Kept the preview. | In the Search stage William meets conflicting sources online. Seeing a cited answer before the first question shows what makes Justiciano different. The sample is the same demo content as the conversation, so it does not promise more than the app shows. |
+| 2 | Corrected | A new section, **Lo que Justiciano hace, y lo que no**, including the item *No guarda tus datos cuando termina la sesión*. | Kept the section and rewrote the item as *No guarda tus consultas al terminar la sesión. Tu caso queda solo en tu dispositivo, si tú lo activas.* | The brief asks to state the product's limits, so the section stays. The original item was false: case tracking keeps the case on the device (see [Case tracking](#7-case-tracking), decision 3). |
+| 3 | Accepted | A footer with **Ayuda oficial**, the Labor Directorate link and phone line, and *No es un servicio de gobierno*. | Kept the footer. | The channels were checked on dt.gob.cl on December 5, 2026. A worker who does not want to use an AI tool still finds official help from the first page, which supports the brief's goal of referring to the competent authority. |
 
 ## 3. My assistant
 
@@ -76,14 +76,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/assistant.html`, `surface/views/mobile/assistant.png`, `surface/views/mobile/menu.png`, `surface/views/desktop/assistant.png` |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Same instructions as [Onboarding](#2-onboarding). |
-| Team member | *To do (team)* |
+| Team member | Benjamin Fonseca |
 | Date | December 5–6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | Six topics: the paper sketch's four (*Finiquito*, *Horas extra*, *Despido*, *Licencia médica*) plus **Mi contrato** and **Otro tema**. | Kept six topics. | The wireframe had no entry point for medical leave, which left Benjamin out (open point of the navigation flow). *Otro tema* keeps the list from forcing a choice. Six short cards still fit in about one phone screen, so Hick's law is not a real cost here. |
+| 2 | Accepted | **Hablar con la Dirección del Trabajo** instead of the sketch's *Hablar con la inspección del trabajo*, opening the referral screen directly. | Kept the new name and the direct link. | The Inspección is the local office of the Labor Directorate (dt.gob.cl), and the referral screen lists all its channels, including the local office. The button serves a worker who already knows they want official help, without making them write a question first. |
+| 3 | Accepted | Keep the sketch's microphone in the composer next to **Adjuntar documento** and send, although dictation is not built in the prototype. | Kept the microphone as a design intention, declared as not functional. | Benjamin and other workers may find typing a long situation hard. The paper sketch already had dictation, so it is the team's idea, not the AI's. The views README now states that it is not functional, so reviewers do not expect it to work. |
 
 ## 4. Conversation
 
@@ -92,14 +92,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/conversation.html`, `surface/views/mobile/conversation.png`, `surface/views/desktop/conversation.png` |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Same instructions as [Onboarding](#2-onboarding). |
-| Team member | *To do (team)* |
+| Team member | Benjamin Fonseca |
 | Date | December 5–6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | A severance question, *¿Qué debe incluir mi finiquito?*, as the main example instead of the sketch's medical leave question. | Kept the severance example. | The settlement question leads to the settlement analysis and the referral, which are the main flow of the scope delimitation. A rejected medical leave goes to SUSESO or COMPIN, outside the scope, so the sketch's example would end in a referral the app cannot make. William's overtime case is still an open point for a second example. |
+| 2 | Accepted | Two Labor Code chips, **Art. 177** and **Art. 163**, and no Labor Directorate ruling (*Dictamen*), which the sketch had. | Kept the two articles after checking them, and did not add a ruling. | Art. 177 sets the formalities of the settlement and Art. 163 the severance pay for years of service, so both fit the question. The team could not verify a specific ruling for this answer, and a citation the worker cannot check would break the promise of verifiable answers. |
+| 3 | Accepted | A checklist of the amounts to verify inside the answer, with a **Respuesta citada** badge, instead of the sketch's plain paragraph that opened with *Es simple:*. | Kept the checklist. | Benjamin needs jargon-free, step-by-step guidance, and in the Verification stage the worker compares each item with the paper in hand. A list can be checked line by line; a paragraph cannot. |
 
 ## 5. Settlement analysis
 
@@ -108,14 +108,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/settlement-intake.html`, `surface/views/settlement-data.html`, `surface/views/settlement-result.html` and their mobile and desktop PNGs |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Design the screens of the paper sketches that the HD set did not have yet, mobile-first, with a desktop version: the settlement analysis in three steps from sketches 03, 04, 05 and 06. |
-| Team member | *To do (team)* |
+| Team member | Jose Villablanca |
 | Date | December 6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Corrected | Merge sketch 05's intake into step 1 of the settlement stepper, keeping its case types, including *Licencia médica rechazada*. | Kept the merge and removed *Licencia médica rechazada* from the case types. | One flow is simpler for Joseph (Nielsen: visibility of system status). A rejected medical leave is decided by SUSESO or COMPIN, which the scope delimitation leaves out, and the settlement calculation does not apply to it. |
+| 2 | Accepted | *Fecha de ingreso* (start date) instead of the sketch's *Fecha de entrega*, plus a question on whether the 30-day notice was given. | Kept both fields. | The team checked the sketch: *Fecha de entrega* meant the date the settlement was handed over, which the calculation does not use. The years of service need the start date (Art. 163), and the notice decides whether the substitute pay applies (Art. 161 and 162). |
+| 3 | Rejected | Radio cards for the three options with a **Recomendado** pill on *Consultar antes de firmar*, preselected, under the title *¿Qué te recomendamos?* | Removed the pill and the preselection, and renamed the section **¿Qué puedes hacer?** | A recommended option reads as legal advice, which the brief says the product must not give. The worker chooses (Nielsen: user control and freedom), and the confidence level and the difference callout already give the reasons to consult before signing. |
 
 ## 6. Referral to the Labor Directorate
 
@@ -124,14 +124,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/referral.html`, `surface/views/mobile/referral.png`, `surface/views/desktop/referral.png` |
 | Tool | Claude (Claude Code), with web browsing to check the Labor Directorate channels |
 | Prompt summary | Same instructions as [Onboarding](#2-onboarding); then align the view with paper sketch 07. |
-| Team member | *To do (team)* |
+| Team member | Jose Villablanca |
 | Date | December 5–6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | A summary for the authority without the worker's name, adding the topic, the question, what was learned and what is still unclear. | Kept the summary without the name. | William fears retaliation and the privacy policy asks not to share names or RUT. The worker identifies themselves directly to the Labor Directorate when they file through Mi DT, by phone or in person, so the app does not need to hold that data. |
+| 2 | Accepted | Three channels checked on dt.gob.cl (Mi DT, the 600 450 4000 line, the local office) and a note on free representation by the Legal Aid Corporation (CAJ), instead of the sketch's three actions. | Kept the channels and the CAJ note. | The sketch's *Defensoría laboral* maps to the CAJ's labor defense offices, and its *reclamo digital* is Mi DT, so the meaning is the same with names the worker can find. The channels were checked on December 5, 2026. |
+| 3 | Corrected | A **Recomendado** badge and a highlighted border on Mi DT. | Removed the badge and the highlight. Mi DT stays first in the list, but the three channels look equal. | William's step 8 is to choose a discreet channel, and for him that is the online one, but other workers prefer the phone or going in person. Marking one channel as recommended would decide for them. |
 
 ## 7. Case tracking
 
@@ -140,14 +140,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/case.html`, `surface/views/mobile/case.png`, `surface/views/desktop/case.png` |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Same instructions as [Settlement analysis](#5-settlement-analysis), from paper sketch 08. |
-| Team member | *To do (team)* |
+| Team member | Jose Villablanca |
 | Date | December 6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | Move the legal deadline above the timeline, against the sketch's order (case, timeline, deadline, checklist). | Kept the deadline first. | Missing the 60 business days of Art. 168 is the main risk after a dismissal. The history matters less than what is still pending (Follow-up stage, step 12). |
+| 2 | Corrected | A deadline bar of 16 of 60 days with a note that the count is an estimate, without the sketch's warning for the case of no agreement (*si no hay trato…*). | Added the warning back: *Si no hay acuerdo con tu empleador, este es el plazo para demandar ante el tribunal. Reclamar en la Dirección del Trabajo suspende el plazo.* | The warning was the team's own content in sketch 08 and tells the worker what the deadline is for. Art. 168 says that a claim at the Labor Directorate suspends the deadline, which a worker needs to know before deciding. |
+| 3 | Corrected | The note *Tu caso se guarda solo en este dispositivo*, which contradicted Onboarding (*No guarda tus datos cuando termina la sesión*) and Privacy (*no se guardan al recargar la página*). | Took the case note as the true statement and corrected the other two texts: consultations and the profile last the session, and only the case stays on the device if the worker turns it on. | A tracking screen that forgets the case would not support the Follow-up stage. Three different statements about the same data would break the trust the privacy page is meant to build. |
 
 ## 8. My work profile
 
@@ -156,14 +156,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/profile.html`, `surface/views/mobile/profile.png`, `surface/views/desktop/profile.png` |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Same instructions as [Onboarding](#2-onboarding). |
-| Team member | *To do (team)* |
+| Team member | Benjamin Fonseca |
 | Date | December 5–6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | Start date as month and year (*MM/AAAA*) instead of a full date, with help text such as *Un monto aproximado está bien*. | Kept month and year. | Data minimization: the profile only adapts the answers, and month and year are enough for that. The settlement analysis still asks for the full date, because the calculation needs it. |
+| 2 | Accepted | A weekly hours placeholder of *42* instead of the wireframe's *40*. | Kept 42. | Law 21,561 sets 42 hours from April 2026 and 40 hours from April 2028, so 42 is the current legal maximum. A placeholder of 40 would suggest a limit that is not yet in force. |
+| 3 | Corrected | **Borrar información** as a red link, apart from **Guardar mi perfil**, but without a confirmation. | Added a confirmation dialog, *¿Borrar tu perfil laboral?*, with **Cancelar** and **Borrar perfil**, that says the conversations and the case are kept. | Clearing cannot be undone (Nielsen: error prevention), and the privacy page already asks for confirmation before deleting. The same kind of action should behave the same way in both places (consistency and standards). |
 
 ## 9. Privacy and data
 
@@ -172,14 +172,14 @@ The example shows the format only. It is not counted as a decision.
 | Files | `surface/views/privacy.html`, `surface/views/mobile/privacy.png`, `surface/views/mobile/privacy-delete.png`, `surface/views/desktop/privacy.png`, `surface/views/desktop/privacy-delete.png` |
 | Tool | Claude (Claude Code) |
 | Prompt summary | Same instructions as [Onboarding](#2-onboarding). |
-| Team member | *To do (team)* |
+| Team member | Benjamin Fonseca |
 | Date | December 5–6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Corrected | A paragraph *Un propósito claro* whose first sentence was still in English. | Translated the sentence: *Tu perfil y tus consultas se usan solo para que las respuestas se ajusten a tu situación.* | The interface is in Spanish for Chilean workers, and the Figma file already had the sentence in Spanish (see [Figma prototype](#10-figma-prototype), decision 3). |
+| 2 | Accepted | Three **En resumen** cards: *Sin RUT*, *Solo en tu dispositivo*, *Borra cuando quieras*. | Kept the cards after checking them against what the demo stores. | William needs discretion and reads the page in seconds. The card *Solo en tu dispositivo* already said that consultations last the session and that the case is kept only if the worker asks for it, which is the statement the team chose (see [Case tracking](#7-case-tracking), decision 3). |
+| 3 | Accepted | A confirmation dialog for **Borrar mis datos** that lists what will be removed, with **Cancelar** first. | Kept the dialog. | Deleting cannot be undone (Nielsen: error prevention). Listing the conversation, the profile and the case tells the worker exactly what they lose, and putting **Cancelar** first protects against an accidental tap on a phone. |
 
 ## 10. Figma prototype
 
@@ -188,14 +188,33 @@ The example shows the format only. It is not counted as a decision.
 | Files | Figma file with the desktop and mobile pages, the component page and two prototype flows. *To do (team): add the shared link.* |
 | Tool | Claude (Claude Code) with the Figma connector |
 | Prompt summary | Move the HD views into Figma as a navigable prototype for desktop and mobile; then fix the fixed and scrolling layers that the team found while testing it. |
-| Team member | *To do (team)* |
+| Team member | Guillermo Salgado |
 | Date | December 6, 2026 |
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | Accepted | Turn the repeated sidebar and tab bar into component sets with variants and use instances in each view. | Kept the components and fixed the scroll bug they caused. | Components keep the navigation the same on every screen, and a change is made once. The bug (instances that lost their fixed position) was a setting, fixed in decision 2, not a reason to drop the components. |
+| 2 | Corrected | Fixed and scrolling layers set in the layer settings: mobile header, tab bar and bottom actions fixed; content scrolling. | Kept the layer settings and added a check in the prototype player: each team member plays the desktop and the mobile flow before signing this log. | The team found the tab bar stuck mid-screen and the header floating while testing. The AI checked the fix only in the layer settings, so the team must confirm it where users will see it. |
+| 3 | Corrected | A Spanish version of the *Un propósito claro* sentence in Figma, while `privacy.html` kept it in English. | Made the repository the source of truth: the HTML now has the Spanish sentence, and Figma is updated from the HTML views. | The PNGs and the README are generated from the HTML, so the HTML must be right first. Two versions of the same text would drift again with every change. |
+
+## Follow-up of the corrections
+
+The worksheet asks that every **Corrected** or **Rejected** decision be applied to the artifacts, so the log matches them.
+
+| Decision | HTML and README | PNG previews | Figma |
+| --- | --- | --- | --- |
+| Style guide 3: mobile toolbar gap | Added to `surface/style-guide/README.md` | Not affected | Not affected |
+| Onboarding 2: storage item | `onboarding.html` | *To do (team)* | *To do (team)* |
+| Settlement analysis 1: medical leave option removed | `settlement-intake.html`, views README | *To do (team)* | *To do (team)* |
+| Settlement analysis 3: no recommended option | `settlement-result.html`, views README | *To do (team)* | *To do (team)* |
+| Referral 3: no recommended channel | `referral.html`, views README | *To do (team)* | *To do (team)* |
+| Case tracking 2: no-agreement warning | `case.html`, views README | *To do (team)* | *To do (team)* |
+| Case tracking 3: storage statements | `privacy.html` (*Sobre esta versión*), `onboarding.html` | *To do (team)* | *To do (team)* |
+| My work profile 3: clear confirmation | `profile.html`, views README | *To do (team)* | *To do (team)* |
+| Privacy and data 1 and Figma 3: Spanish sentence | `privacy.html` | *To do (team)* | Already in Spanish |
+| Figma 2: play both flows | Not affected | Not affected | *To do (team)* |
+
+Regenerate the PNGs with `scripts/render_views.py` (it needs network access for Google Fonts) and copy the same changes into the Figma file.
 
 ## Other artifacts
 
