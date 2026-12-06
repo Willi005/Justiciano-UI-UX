@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi asistente · Justiciano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/justiciano.css">
+<style>
+.welcome { max-width: 880px; margin: 0 auto; text-align: center; }
+.welcome .hi { color: var(--gray-a); margin: 1rem 0 .25rem; }
+.welcome h1 { margin-bottom: .75rem; }
+.welcome .lead { margin: 0 auto 2rem; }
+.topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: left; margin-bottom: 1.25rem; }
+.topic { display: flex; flex-direction: column; border: 1px solid var(--accent); padding: 1.25rem; text-decoration: none; background: var(--white); transition: border-color .15s, box-shadow .15s; min-height: 148px; }
+.topic:hover, .topic:focus-visible { border-color: var(--primary); box-shadow: 0 2px 10px var(--shadow); }
+.topic .top { display: flex; justify-content: space-between; align-items: center; color: var(--primary); margin-bottom: .875rem; }
+.topic .ico { width: 40px; height: 40px; display: grid; place-items: center; background: var(--primary-tint); }
+.topic .title { font-weight: 500; font-size: 1.0625rem; color: var(--black); margin-bottom: .25rem; }
+.topic .desc { color: var(--gray-a); font-size: .9375rem; }
+.topic.new .badge { font-size: .75rem; }
+.topic.other { border-style: dashed; background: var(--gray-100); }
+.how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2.5rem 0 0; padding: 1.25rem 0 0; border-top: 1px solid var(--neutral); text-align: left; }
+.how div { display: flex; gap: .75rem; font-size: .875rem; color: var(--gray-a); }
+.how b { display: block; color: var(--black); font-size: .9375rem; font-weight: 500; }
+.how svg { color: var(--green); margin-top: 2px; }
+.talk { margin-top: 1rem; max-width: 420px; margin-left: auto; margin-right: auto; }
+.talk svg:first-child { margin-right: auto; }
+.or { display: flex; align-items: center; gap: 1rem; color: var(--gray-a); font-size: .875rem; margin: 1.5rem 0 1rem; }
+.or::before, .or::after { content: ""; flex: 1; height: 1px; background: var(--neutral); }
+@media (max-width: 767px) { .talk { max-width: none; } .topics { grid-template-columns: 1fr 1fr; gap: .75rem; } .how { grid-template-columns: 1fr; } .welcome > .avatar, .welcome .hi { display: none; } .welcome h1 { font-size: 1.625rem; } .welcome .lead { font-size: 1rem; margin-bottom: 1.25rem; } .topic { min-height: 0; padding: .875rem; } .topic .top { margin-bottom: .5rem; } .topic .top > svg { display: none; } .topic .title { font-size: .9375rem; } .topic .desc { font-size: .8125rem; } .topic.other { grid-column: auto; } .welcome { text-align: left; } .welcome .avatar { margin: 0 !important; } }
+</style>
+</head>
+<body class="has-tabbar">
+<a class="sr-only" href="#content">Saltar al contenido</a>
+<div class="app">
+<aside class="side" id="sidebar" aria-label="Barra lateral"><div class="side-inner">
+  <a class="logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <a class="btn btn-primary btn-block" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+  <nav class="nav" aria-label="Principal">
+    <a class="nav-item" href="assistant.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Mi asistente</a>
+    <a class="nav-item" href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a>
+    <a class="nav-item" href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Mi perfil laboral</a>
+    <a class="nav-item" href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad y datos</a>
+  </nav>
+  <div class="side-label"><span>Tus conversaciones</span><span>0</span></div>
+  <p class="side-empty">Las consultas de esta sesión aparecerán aquí.</p>
+  <div class="spacer"></div>
+  <div class="reassure"><b><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Este espacio es tuyo.</b><span>Comparte solo lo necesario. No necesitamos tu RUT.</span><a href="privacy.html" style="font-size:.875rem">Cómo usamos tus datos</a></div>
+  <a class="profile-card" href="profile.html"><span class="you"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><div style="flex:1"><b>Perfil laboral</b><span class="small">0&nbsp;% completado · opcional</span><div class="progress"><i style="width:0%"></i></div></div><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></aside>
+<div class="main">
+<header class="topbar">
+  <button class="menu-btn" type="button" data-drawer aria-controls="sidebar" aria-expanded="false" aria-label="Abrir menú"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="logo mobile-logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <div class="t">Mi asistente<span>Orientación laboral en Chile</span></div>
+  <div class="tools"><div class="a11y" role="group" aria-label="Accesibilidad">
+  <button type="button" data-font="0" aria-pressed="true" aria-label="Tamaño de texto normal">A</button>
+  <button type="button" data-font="1" aria-pressed="false" aria-label="Texto más grande">A+</button>
+  <button type="button" data-font="2" aria-pressed="false" aria-label="Texto aún más grande">A++</button>
+  <button type="button" data-contrast aria-pressed="false" aria-label="Alto contraste"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div><a class="ctrl" href="privacy.html#your-control"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span class="label">Tú tienes el control</span></a></div>
+</header>
+<main id="content" class="content">
+<section class="welcome" aria-labelledby="hello">
+  <div class="avatar" style="width:64px;height:64px;font-size:1.75rem;margin:0 auto" aria-hidden="true">J</div>
+  <p class="hi">Hola, soy Justiciano.</p>
+  <h1 id="hello">Hablemos de tus derechos laborales.</h1>
+  <p class="lead">No necesitas saber de leyes para empezar. Elige un tema o cuéntame qué te preocupa, y vamos paso a paso.</p>
+  <h2 class="sr-only">Elige un tema</h2>
+  <div class="topics">
+    <a class="topic " href="settlement-intake.html"><span class="top"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="title">Finiquito</span><span class="desc">No entiendo mi cálculo.</span></a>
+    <a class="topic " href="conversation.html"><span class="top"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M16 17l5-5-5-5M21 12H9M12 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="title">Despido</span><span class="desc">Me echaron o me van a echar.</span></a>
+    <a class="topic " href="conversation.html"><span class="top"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="title">Horas extra</span><span class="desc">No me las pagan.</span></a>
+    <a class="topic " href="conversation.html"><span class="top"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M9 7V4h6v3M12 10.5v6M9 13.5h6"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="title">Licencia médica</span><span class="desc">Es la primera vez que tengo una.</span></a>
+    <a class="topic " href="conversation.html"><span class="top"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="title">Mi contrato</span><span class="desc">Quiero entender lo que firmé.</span></a>
+    <a class="topic other" href="conversation.html"><span class="top"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="title">Otro tema</span><span class="desc">No sé dónde encaja mi caso.</span></a>
+  </div>
+  <p class="or">o escríbelo con tus propias palabras</p>
+  <div style="text-align:left"><form class="ask" data-ask="conversation.html">
+  <div class="composer">
+    <label for="question" class="sr-only">Tu pregunta</label>
+    <textarea id="question" rows="2" placeholder="Cuéntame, ¿qué está pasando en tu trabajo?"></textarea>
+    <div class="bar">
+      <button class="attach" type="button"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 12l-8.5 8.5a5 5 0 0 1-7-7L14 5a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 8"/></svg>Adjuntar documento</button><span class="hint">Evita nombres y RUT</span>
+      <button class="mic" type="button" aria-label="Dictar tu pregunta"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button class="send" type="submit" aria-label="Enviar pregunta"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </div>
+  <p class="disclaimer"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>Justiciano puede equivocarse. Su orientación no reemplaza la asesoría profesional.</p>
+</form></div>
+  <a class="btn btn-outline btn-block talk" href="referral.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6M2 21h20"/></svg>Hablar con la Dirección del Trabajo <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="how" aria-label="Cómo responde Justiciano">
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg><span><b>Cita la norma</b>Cada respuesta enlaza el artículo en que se basa.</span></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><span><b>Avisa cuando no está seguro</b>Marca lo que conviene revisar con un profesional.</span></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6M2 21h20"/></svg><span><b>Conoce sus límites</b>Te avisa cuando tu caso necesita a la Dirección del Trabajo.</span></div>
+  </div>
+</section>
+</main>
+</div>
+</div>
+<nav class="tabbar" aria-label="Secciones"><a href="assistant.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Asistente</a><a href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a><a href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Perfil</a><a href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad</a></nav>
+
+<script src="assets/justiciano.js"></script>
+</body>
+</html>

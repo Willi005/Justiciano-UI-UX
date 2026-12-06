@@ -1,6 +1,6 @@
 # Navigation flow
 
-Structure of **Justiciano**, drawn from the [low-fidelity wireframes](../skeleton/wireframes/README.md). The diagram shows how the screens connect and which steps each section contains. It is a proposal for the team to validate, not a tested flow.
+Structure of **Justiciano**, drawn from the [high-fidelity views](../surface/views/README.md). The diagram covers every screen in the [scope delimitation](../README.md#41-scope-delimitation): the main flow, the two secondary flows and the two supporting views. It shows how the screens connect, which steps each one contains, and which stage of William's [Customer Journey](../scope/customer-journey/README.md#journey-stages-and-hd-screens) each screen serves. It is a proposal for the team to validate, not a tested flow.
 
 ![Navigation flow of Justiciano](navigation-flow.png)
 
@@ -8,28 +8,44 @@ The [SVG version](navigation-flow.svg) scales without loss.
 
 ## How to read it
 
-| Color | Meaning |
+| Element | Meaning |
 | --- | --- |
-| Yellow | The onboarding page and the three main sections of the app. |
-| Purple | A screen. |
+| Yellow | The onboarding page and the four sections of the app. |
+| Purple | A screen. Each one is an HD view. |
 | Pink | A step or action inside a screen. |
-| Pink with a dashed border | Proposed. It is not in any wireframe. |
+| Blue outlined pill | The Customer Journey stage that the screen serves. |
+| Gray caption above a column | The flow the column belongs to, as defined in the scope delimitation. |
+| Dashed arrow | An optional shortcut offered inside a screen. |
 
-The line between the three sections is the sidebar, which links them on every app screen. Each chain reads from top to bottom in the order the wireframes suggest.
+The line between the four sections is the tab bar on mobile and the sidebar on desktop, which link them on every app screen. Each chain reads from top to bottom in the order the views suggest.
 
-| Section | Wireframe |
-| --- | --- |
-| Onboarding | [`onboarding.png`](../skeleton/wireframes/onboarding.png) |
-| My assistant | [`assistant.png`](../skeleton/wireframes/assistant.png) and [`chat.png`](../skeleton/wireframes/chat.png) |
-| My work profile | [`profile.png`](../skeleton/wireframes/profile.png) |
-| Privacy and data | [`privacy-policy.png`](../skeleton/wireframes/privacy-policy.png) |
+| Section | Flow | HD views |
+| --- | --- | --- |
+| Onboarding | Entry point | [`onboarding.html`](../surface/views/onboarding.html) |
+| My assistant | Main flow | [`assistant.html`](../surface/views/assistant.html), [`conversation.html`](../surface/views/conversation.html) and [`referral.html`](../surface/views/referral.html) |
+| My assistant | Secondary flow 1: settlement analysis | [`settlement-intake.html`](../surface/views/settlement-intake.html), [`settlement-data.html`](../surface/views/settlement-data.html) and [`settlement-result.html`](../surface/views/settlement-result.html) |
+| My case | Secondary flow 2: case tracking | [`case.html`](../surface/views/case.html) |
+| My work profile | Supporting view | [`profile.html`](../surface/views/profile.html) |
+| Privacy and data | Supporting view | [`privacy.html`](../surface/views/privacy.html) |
+
+## Connections between flows
+
+- **Finiquito topic.** On My assistant, the *Finiquito* card opens the settlement analysis instead of a consultation. The other topics, including *Licencia médica* (medical leave) and *Horas extra* (overtime), open a conversation in the main flow.
+- **Analyze my settlement.** The conversation offers *Analizar mi finiquito* when the worker is unsure about the amounts. It is drawn dashed because it is optional.
+- **Take it to the Labor Directorate.** The settlement result joins the main flow at the referral with *Llevar a la Dirección del Trabajo*.
+- **Track my case.** Both the referral (*Seguir mi caso*) and the settlement result (*Guardar resumen del caso*) open case tracking in the My case tab.
+- **Direct referral.** *Hablar con la Dirección del Trabajo* on My assistant also opens the referral. The diagram leaves this shortcut out to keep the main flow readable.
 
 ## Open points
 
-- **Referral.** The conversation ends at the cited answer. The dashed step marks where the brief expects the referral to the Labor Directorate. No wireframe covers it yet.
-- **Medical leave.** The assistant offers four topics and none is medical leave, so Benjamin's scenario has no visible entry point.
-- **Names.** The landing page says *Your assistant* and *Start a consultation*, while the app says *My assistant* and *New consultation*.
-- **Assumed destinations.** The wireframes show the header cue *You're in control* and the sidebar item *Your personal space* without a destination. This diagram does not draw them.
+The diagram used to show the Lo-Fi structure, with four open points. The [high-fidelity views](../surface/views/README.md#changes-from-lo-fi) resolve them, and this version of the diagram reflects the result.
+
+| Lo-Fi open point | Resolution in the HD views |
+| --- | --- |
+| **Referral.** The conversation ended at the cited answer, and the referral was a dashed, proposed step. | The referral is a screen in the main flow, reached from the conversation, the settlement result and My assistant. |
+| **Medical leave.** None of the four topics was medical leave, so Benjamin's scenario had no entry point. | *Licencia médica* is one of the six topics on My assistant and opens a consultation in the main flow. |
+| **Names.** The landing page said *Your assistant* and *Start a consultation*, while the app said *My assistant* and *New consultation*. | One name per item: *Mi asistente* and *Iniciar una consulta*. |
+| **Assumed destinations.** *You're in control* and *Your personal space* had no destination. | *Tú tienes el control* opens the control section of Privacy and data, and the personal space became the work profile card. |
 
 ## Regenerate
 
