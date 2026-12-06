@@ -2,7 +2,7 @@
 
 High-fidelity (HD) views of **Justiciano**, built from the [paper sketches](../../skeleton/paper-sketches/README.md) and the [low-fidelity wireframes](../../skeleton/wireframes/README.md) with the [surface style guide](../style-guide/README.md). Justiciano is a mobile app with a desktop version, so every view has two designs: **mobile** at 390 px and **desktop** at 1440 px. The views are linked HTML pages, so together they form a navigable prototype: open [`mobile.html`](mobile.html) to use the mobile set inside iPhone-style frames, or [`onboarding.html`](onboarding.html) in a desktop browser. The interface copy is in Spanish for Chilean workers, while this documentation stays in English; each interface label below is quoted in Spanish with its English meaning. Responses, amounts, saved states and contact channels are sample content, and nothing is sent anywhere. It is a proposal for the team to validate.
 
-![Mobile HD views in iPhone-style frames](mobile-gallery.png)
+![Mobile HD views in iPhone-style frames](mobile-gallery-iphone.png)
 
 | # | View | Page | Mobile | Desktop | Purpose |
 | --- | --- | --- | --- | --- | --- |

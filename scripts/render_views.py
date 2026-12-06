@@ -2,7 +2,7 @@
 
 Writes the desktop set to surface/views/desktop/ (1440 px wide), the mobile
 set to surface/views/mobile/ (390 px wide) and a phone-frame overview of the
-mobile set to surface/views/mobile-gallery.png.
+mobile set to surface/views/mobile-gallery-iphone.png.
 Fonts load from Google Fonts, so the renderer needs network access.
 Set CHROMIUM_PATH to use a specific Chromium binary.
 """
@@ -65,7 +65,7 @@ def main() -> None:
         page.goto((VIEWS / "mobile.html").as_uri())
         settle(page)
         page.wait_for_timeout(1500)
-        page.screenshot(path=str(VIEWS / "mobile-gallery.png"), full_page=True)
+        page.screenshot(path=str(VIEWS / "mobile-gallery-iphone.png"), full_page=True)
         browser.close()
 
 
