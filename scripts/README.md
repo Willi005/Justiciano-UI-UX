@@ -44,3 +44,11 @@ Benchmark scripts do not generate or overwrite the Journey. Earlier copies were 
 .venv-artifacts/bin/python -m playwright install chromium
 .venv-artifacts/bin/python scripts/render_style_guide.py
 ```
+
+## Surface HD views
+
+`render_views.py` renders the [HD views](../surface/views/README.md) to PNG previews in `surface/views/`: one desktop capture per view at 1440 px, the delete confirmation dialog, and three mobile captures at 390 px. Like the style guide renderer, it needs Playwright, Chromium and network access for Google Fonts, and it accepts `CHROMIUM_PATH`:
+
+```bash
+.venv-artifacts/bin/python scripts/render_views.py
+```
