@@ -47,7 +47,7 @@
 @media (max-width: 767px) { .glance, .share { grid-template-columns: 1fr; } }
 </style>
 </head>
-<body>
+<body class="has-tabbar">
 <a class="sr-only" href="#content">Saltar al contenido</a>
 <div class="app">
 <aside class="side" id="sidebar" aria-label="Barra lateral"><div class="side-inner">
@@ -55,6 +55,7 @@
   <a class="btn btn-primary btn-block" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
   <nav class="nav" aria-label="Principal">
     <a class="nav-item" href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Mi asistente</a>
+    <a class="nav-item" href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a>
     <a class="nav-item" href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Mi perfil laboral</a>
     <a class="nav-item" href="privacy.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad y datos</a>
   </nav>
@@ -84,7 +85,7 @@
   <p class="small" style="margin:0">Política de privacidad de demostración · Actualizada el 19 de octubre de 2026 · 3 minutos de lectura</p>
   <div class="glance" aria-label="En resumen">
     <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="11" r="2"/><path d="M6 16a3 3 0 0 1 6 0M14 10h4M14 14h3"/></svg><span><b>Sin RUT</b>Puedes consultar sin decir quién eres.</span></div>
-    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Solo esta sesión</b>No se guarda nada al cerrar o recargar.</span></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Solo en tu dispositivo</b>Las consultas duran la sesión; tu caso se guarda aquí solo si tú lo pides.</span></div>
     <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg><span><b>Borra cuando quieras</b>Una sola acción borra todo lo que ingresaste.</span></div>
   </div>
 </div>
@@ -106,14 +107,15 @@
     </section>
     <section id="purpose" aria-labelledby="h-purpose">
       <h2 id="h-purpose"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></span>Un propósito claro</h2>
-      <p>Tu perfil y tus consultas se usan solo para ajustar las respuestas a tu situación. En esta demostración se guardan solo en la memoria de la sesión, y las respuestas son ejemplos preparados, no un análisis de tu caso.</p>
+      <p>Your profile and consultations are used only to make the answers fit your situation. En esta demostración se guardan solo en la memoria de la sesión, salvo el seguimiento de tu caso, que se guarda en este dispositivo si lo activas. Las respuestas son ejemplos preparados, no un análisis de tu caso.</p>
     </section>
     <section id="your-control" aria-labelledby="h-control">
       <h2 id="h-control"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Tú tienes el control</h2>
       <p>Puedes cambiar o borrar tu perfil cuando quieras, y decidir si tus conversaciones siguen visibles durante esta sesión.</p>
       <div class="setting"><div><b id="hist-label">Historial de la sesión</b><span>Tus consultas aparecen en la barra lateral.</span></div><span class="state"><span id="hist-state">Activado</span><button class="switch" type="button" role="switch" aria-checked="true" aria-labelledby="hist-label" data-state="hist-state"></button></span></div>
+      <div class="setting"><div><b>Seguimiento de mi caso</b><span>Guardado solo en este dispositivo, para recordarte tu plazo legal.</span></div><a class="btn btn-outline btn-sm" href="case.html">Ver mi caso</a></div>
       <div class="setting"><div><b>Perfil laboral</b><span>40&nbsp;% completado. Edítalo o bórralo desde tu perfil.</span></div><a class="btn btn-outline btn-sm" href="profile.html">Editar mi perfil</a></div>
-      <div class="danger-zone"><div><b>Borrar todos los datos de esta sesión</b><span>Elimina tus conversaciones y tu perfil laboral. No se puede deshacer.</span></div><button class="btn btn-danger-outline btn-sm" type="button" data-open="delete-dialog"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg>Borrar mis datos</button></div>
+      <div class="danger-zone"><div><b>Borrar todos los datos de esta sesión</b><span>Elimina tus conversaciones, tu perfil laboral y el seguimiento de tu caso. No se puede deshacer.</span></div><button class="btn btn-danger-outline btn-sm" type="button" data-open="delete-dialog"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg>Borrar mis datos</button></div>
     </section>
     <section id="version" aria-labelledby="h-version">
       <h2 id="h-version"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg></span>Sobre esta versión</h2>
@@ -125,10 +127,11 @@
 </main>
 </div>
 </div>
+<nav class="tabbar" aria-label="Secciones"><a href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Asistente</a><a href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a><a href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Perfil</a><a href="privacy.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad</a></nav>
 <div class="scrim" id="delete-dialog"><div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="d-title" aria-describedby="d-desc">
   <h2 id="d-title">¿Borrar todos los datos de esta sesión?</h2>
   <p id="d-desc">Esto elimina de forma permanente:</p>
-  <ul><li>1 conversación: <i>¿Qué debe incluir mi finiquito?</i></li><li>Tu perfil laboral (40&nbsp;% completado)</li></ul>
+  <ul><li>1 conversación: <i>¿Qué debe incluir mi finiquito?</i></li><li>Tu perfil laboral (40&nbsp;% completado)</li><li>El seguimiento de tu caso y su análisis de finiquito</li></ul>
   <p class="small" style="margin:0">Se mantienen tus ajustes de accesibilidad. Puedes iniciar una nueva consulta de inmediato.</p>
   <div class="actions"><button class="btn btn-outline btn-sm" type="button" data-close>Cancelar</button><button class="btn btn-danger btn-sm" type="button" data-close><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg>Borrar todo</button></div>
 </div></div>

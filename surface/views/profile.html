@@ -41,7 +41,7 @@ form.sections { display: flex; flex-direction: column; gap: 1.25rem; }
 @media (max-width: 767px) { .actions { flex-direction: column-reverse; align-items: stretch; } .actions .btn { width: 100%; } }
 </style>
 </head>
-<body>
+<body class="has-tabbar">
 <a class="sr-only" href="#content">Saltar al contenido</a>
 <div class="app">
 <aside class="side" id="sidebar" aria-label="Barra lateral"><div class="side-inner">
@@ -49,6 +49,7 @@ form.sections { display: flex; flex-direction: column; gap: 1.25rem; }
   <a class="btn btn-primary btn-block" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
   <nav class="nav" aria-label="Principal">
     <a class="nav-item" href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Mi asistente</a>
+    <a class="nav-item" href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a>
     <a class="nav-item" href="profile.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Mi perfil laboral</a>
     <a class="nav-item" href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad y datos</a>
   </nav>
@@ -100,7 +101,7 @@ form.sections { display: flex; flex-direction: column; gap: 1.25rem; }
       <div class="card-head"><span class="num">3</span><div><h2 id="h-resolve">Lo que necesitas resolver</h2><p>El asistente lo lee antes de responder.</p></div></div>
       <div class="field"><label for="worry">¿Hay algo que te preocupe hoy?</label><textarea class="input" id="worry" rows="4" placeholder="Descríbelo con tus propias palabras."></textarea><span class="help">Evita nombres, RUT o datos de otras personas.</span></div>
     </section>
-    <div class="actions">
+    <div class="actions sticky-actions">
       <button class="btn-link" type="button" style="color:var(--danger)">Borrar información</button>
       <div style="display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap"><span class="saved"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Guardado en esta sesión a las 20:14</span><button class="btn btn-primary" type="submit">Guardar mi perfil <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg></button></div>
     </div>
@@ -125,6 +126,7 @@ form.sections { display: flex; flex-direction: column; gap: 1.25rem; }
 </main>
 </div>
 </div>
+<nav class="tabbar" aria-label="Secciones"><a href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Asistente</a><a href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a><a href="profile.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Perfil</a><a href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad</a></nav>
 
 <script src="assets/justiciano.js"></script>
 </body>

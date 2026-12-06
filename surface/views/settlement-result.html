@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analizar finiquito · Resultado · Justiciano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/justiciano.css">
+<style>
+.content { max-width: 1120px; }
+.head { margin-bottom: 1.5rem; }
+.head h1 { margin: .25rem 0 .5rem; }
+.layout { display: grid; grid-template-columns: 1fr 300px; gap: 2rem; align-items: start; }
+.main-col { display: flex; flex-direction: column; gap: 1.25rem; min-width: 0; }
+.card h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+.aside { position: sticky; top: 88px; display: flex; flex-direction: column; gap: 1rem; }
+.aside .card { padding: 1.25rem; background: var(--gray-100); }
+.aside h2 { font-size: 1.125rem; margin-bottom: .5rem; }
+.note { display: flex; gap: .625rem; font-size: .875rem; color: var(--gray-a); }
+.note svg { color: var(--green); margin-top: 2px; }
+.note b { color: var(--black); display: block; }
+.actions { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.legal-foot { text-align: center; font-size: .8125rem; color: var(--gray-a); margin: 1.5rem 0 0; }
+@media (max-width: 991px) { .layout { grid-template-columns: 1fr; } .aside { position: static; } }
+@media (max-width: 767px) { .head h1 { font-size: 1.625rem; } .card { padding: 1.125rem; } .actions { flex-direction: column-reverse; align-items: stretch; } }
+
+.recs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
+.recs .option { flex-direction: column; gap: .5rem; }
+.calc { margin-top: 1rem; }
+.calc summary { cursor: pointer; color: var(--primary); font-weight: 500; display: inline-flex; gap: .5rem; align-items: center; }
+.calc ol { margin: .75rem 0 0; padding-left: 1.25rem; color: var(--gray-a); font-size: .9375rem; }
+.bases { display: flex; flex-wrap: wrap; gap: .5rem; }
+.limit { display: flex; gap: .75rem; border-left: 4px solid var(--orange); background: var(--orange-tint); padding: 1rem; color: var(--tertiary); font-size: .9375rem; }
+.limit svg { color: var(--orange); margin-top: 2px; }
+@media (max-width: 991px) { .aside { order: -1; } }
+@media (max-width: 767px) { .recs { grid-template-columns: 1fr; } .aside .card + .card { display: none; } }
+</style>
+</head>
+<body class="has-tabbar">
+<a class="sr-only" href="#content">Saltar al contenido</a>
+<div class="app">
+<aside class="side" id="sidebar" aria-label="Barra lateral"><div class="side-inner">
+  <a class="logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <a class="btn btn-primary btn-block" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+  <nav class="nav" aria-label="Principal">
+    <a class="nav-item" href="assistant.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Mi asistente</a>
+    <a class="nav-item" href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a>
+    <a class="nav-item" href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Mi perfil laboral</a>
+    <a class="nav-item" href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad y datos</a>
+  </nav>
+  <div class="side-label"><span>Tus conversaciones</span><span>1</span></div>
+  <a class="convo" href="conversation.html">¿Qué debe incluir mi finiquito?<small>Hoy · Despido y finiquito</small></a>
+  <div class="spacer"></div>
+  <div class="reassure"><b><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Este espacio es tuyo.</b><span>Comparte solo lo necesario. No necesitamos tu RUT.</span><a href="privacy.html" style="font-size:.875rem">Cómo usamos tus datos</a></div>
+  <a class="profile-card" href="profile.html"><span class="you"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><div style="flex:1"><b>Perfil laboral</b><span class="small">40&nbsp;% completado · opcional</span><div class="progress"><i style="width:40%"></i></div></div><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></aside>
+<div class="main">
+<header class="topbar sub">
+  <a class="back-btn" href="settlement-data.html" aria-label="Volver"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><span class="mobile-title">Analizar finiquito</span><button class="menu-btn" type="button" data-drawer aria-controls="sidebar" aria-expanded="false" aria-label="Abrir menú"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="logo mobile-logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <div class="t">Análisis de finiquito<span>Orientación laboral en Chile</span></div>
+  <div class="tools"><div class="a11y" role="group" aria-label="Accesibilidad">
+  <button type="button" data-font="0" aria-pressed="true" aria-label="Tamaño de texto normal">A</button>
+  <button type="button" data-font="1" aria-pressed="false" aria-label="Texto más grande">A+</button>
+  <button type="button" data-font="2" aria-pressed="false" aria-label="Texto aún más grande">A++</button>
+  <button type="button" data-contrast aria-pressed="false" aria-label="Alto contraste"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div><a class="ctrl" href="privacy.html#your-control"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span class="label">Tú tienes el control</span></a></div>
+</header>
+<main id="content" class="content">
+<div class="head"><span class="kicker"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>Análisis de finiquito</span><h1>Tu finiquito, revisado.</h1>
+<span class="confidence">Nivel de confianza: <span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></span><b>Media</b></span>
+<details class="why" style="margin-top:.25rem"><summary>¿Por qué media?</summary><p class="small">Las reglas de cálculo están en el Código del Trabajo, pero usamos tus datos tal como los ingresaste y no pudimos revisar tus cotizaciones.</p></details></div>
+<ol class="stepper" aria-label="Pasos del análisis"><li class="done"><b>Paso 1</b><span>Documento</span><span class="sr-only"> (completado)</span></li><li class="done"><b>Paso 2</b><span>Tus datos</span><span class="sr-only"> (completado)</span></li><li class="current" aria-current="step"><b>Paso 3</b><span>Resultado</span><span class="sr-only"> (paso actual)</span></li></ol>
+<div class="layout"><div class="main-col">
+  <div class="amount-callout" role="note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><div><b>Podrían faltar $703.333</b><span>No firmes todavía. Tu finiquito ofrece menos de lo que podría corresponderte en dos ítems.</span></div></div>
+  <section class="card" aria-labelledby="r1"><h2 id="r1">Te ofrecen y podría corresponderte</h2>
+    <div style="overflow-x:auto"><table class="compare"><thead><tr><th scope="col">Ítem</th><th scope="col">Te ofrecen</th><th scope="col">Podría corresponderte</th></tr></thead><tbody><tr><td>Días trabajados del mes</td><td>$260.000</td><td class="">$260.000</td></tr><tr><td>Vacaciones proporcionales</td><td>$120.000</td><td class="diff">$173.333<span class=sr-only> (diferencia)</span></td></tr><tr><td>Indemnización por años de servicio</td><td>$1.300.000</td><td class="diff">$1.950.000<span class=sr-only> (diferencia)</span></td></tr><tr><td>Indemnización por falta de aviso</td><td>$650.000</td><td class="">$650.000</td></tr></tbody>
+    <tfoot><tr><td>Total</td><td>$2.330.000</td><td class="diff">$3.033.333</td></tr></tfoot></table></div>
+    <p class="small" style="margin:.75rem 0 0">▲ Marca los ítems donde hay diferencia. Montos estimados.</p>
+    <details class="calc"><summary><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>Ver cálculo paso a paso</summary><ol>
+      <li>Años de servicio: 3 años y 4 meses. La fracción menor a 6 meses no suma: 3 × $650.000 = $1.950.000.</li>
+      <li>Vacaciones proporcionales: 8 días pendientes × $21.667 por día = $173.333.</li>
+      <li>Falta de aviso: un mes de sueldo, $650.000, porque no te avisaron con 30 días.</li></ol></details>
+  </section>
+  <section class="card" aria-labelledby="r2"><h2 id="r2">¿Qué te recomendamos?</h2>
+    <div class="recs" role="radiogroup" aria-labelledby="r2">
+      <label class="option"><input type="radio" name="rec"><span><b>Revisar y firmar</b><span>Solo si aclaras las diferencias con tu empleador.</span></span></label>
+      <label class="option"><input type="radio" name="rec"><span><b>Firmar con reserva de derechos</b><span>Escribes que no estás de acuerdo para poder reclamar después.</span></span></label>
+      <label class="option"><input type="radio" name="rec" checked><span><span class="badge badge-verified" style="margin-bottom:.375rem">Recomendado</span><b>Consultar antes de firmar</b><span>Lleva tu caso a la Dirección del Trabajo con este resumen.</span></span></label>
+    </div>
+  </section>
+  <section class="card" aria-labelledby="r3"><h2 id="r3">Fundamentos legales verificados</h2>
+    <div class="bases">
+      <a class="cite" href="https://www.bcn.cl/leychile/navegar?idNorma=207436" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Código del Trabajo · <span class="art">Art. 163</span></a>
+      <a class="cite" href="https://www.bcn.cl/leychile/navegar?idNorma=207436" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Código del Trabajo · <span class="art">Art. 162</span></a>
+      <a class="cite" href="https://www.bcn.cl/leychile/navegar?idNorma=207436" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Código del Trabajo · <span class="art">Art. 73</span></a>
+      <a class="cite" href="https://www.bcn.cl/leychile/navegar?idNorma=207436" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Código del Trabajo · <span class="art">Art. 177</span></a>
+    </div>
+    <div class="limit" style="margin-top:1rem"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><span><b>Lo que no podemos revisar.</b> Sin tu certificado de cotizaciones de la AFP no sabemos si tu empleador pagó tus cotizaciones. Si no están pagadas, el despido podría no tener efecto.</span></div>
+  </section>
+  <div class="actions sticky-actions"><a class="btn btn-outline" href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Guardar resumen del caso</a><a class="btn btn-primary" href="referral.html">Llevar a la Dirección del Trabajo <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <p class="legal-foot">Orientación, no asesoría legal. Respuesta de demostración con montos de ejemplo.</p>
+</div>
+<aside class="aside" aria-label="Tu plazo"><div class="card"><h2>Tu plazo para reclamar</h2><p style="margin:0"><b style="font:400 2rem var(--font-accent);color:var(--black)">44</b> días hábiles</p><p class="small" style="margin:.5rem 0 0">Para reclamar por despido injustificado tienes 60 días hábiles desde el despido (art. 168).</p></div>
+<div class="card" style="background:var(--white)"><div class="note"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg><span><b>Basado en causales explícitas.</b>Usamos los artículos citados y tus datos. No reemplaza la revisión de un profesional.</span></div></div></aside>
+</div>
+</main>
+</div>
+</div>
+<nav class="tabbar" aria-label="Secciones"><a href="assistant.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Asistente</a><a href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a><a href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Perfil</a><a href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad</a></nav>
+
+<script src="assets/justiciano.js"></script>
+</body>
+</html>
