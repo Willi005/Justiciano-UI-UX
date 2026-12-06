@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad y datos · Justiciano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/justiciano.css">
+<style>
+.content { max-width: 1120px; }
+.head { padding-bottom: 2rem; border-bottom: 1px solid var(--accent); margin-bottom: 2rem; }
+.head h1 { margin: 0 0 .75rem; }
+.glance { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.glance div { display: flex; gap: .75rem; padding: 1rem; background: var(--gray-100); border-left: 4px solid var(--green); font-size: .9375rem; color: var(--gray-a); }
+.glance b { display: block; color: var(--black); font-weight: 500; }
+.glance svg { color: var(--green); margin-top: 2px; }
+.layout { display: grid; grid-template-columns: 220px 1fr; gap: 3rem; align-items: start; }
+.toc { position: sticky; top: 88px; }
+.toc b { font-size: .8125rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gray-a); font-weight: 500; }
+.toc ol { list-style: none; padding: 0; margin: .75rem 0 0; }
+.toc a { display: block; padding: .5rem .75rem; color: var(--gray-a); text-decoration: none; border-left: 4px solid var(--neutral); font-size: .9375rem; }
+.toc a:hover { color: var(--primary); }
+.toc a[aria-current="true"] { border-left-color: var(--primary); color: var(--primary); font-weight: 500; }
+.doc section { padding-bottom: 2rem; margin-bottom: 2rem; border-bottom: 1px solid var(--neutral); scroll-margin-top: 88px; }
+.doc section:last-of-type { border-bottom: 0; }
+.doc h2 { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.doc h2 .ico { width: 40px; height: 40px; display: grid; place-items: center; background: var(--primary-tint); color: var(--primary); }
+.doc p { font-size: 1.0625rem; line-height: 1.65; max-width: 68ch; }
+.share { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+.share div { border: 1px solid var(--accent); padding: 1rem 1.25rem; }
+.share h3 { font: 500 1rem var(--font); display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+.share ul { margin: 0; padding-left: 1.25rem; color: var(--gray-a); font-size: .9375rem; }
+.share .yes h3 { color: var(--green); }
+.share .no h3 { color: var(--danger); }
+.setting { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; border: 1px solid var(--accent); padding: 1.25rem; margin-top: 1rem; }
+.setting b { color: var(--black); font-weight: 500; display: block; }
+.setting span { color: var(--gray-a); font-size: .9375rem; }
+.setting .state { display: inline-flex; align-items: center; gap: .75rem; font-weight: 500; color: var(--black); }
+.danger-zone { border: 1px solid var(--danger); border-left: 6px solid var(--danger); padding: 1.25rem; margin-top: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.danger-zone b { color: var(--black); font-weight: 500; display: block; }
+.danger-zone span { color: var(--gray-a); font-size: .9375rem; }
+.end { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--accent); flex-wrap: wrap; }
+.end p { margin: 0; font-size: .9375rem; }
+@media (max-width: 991px) { .layout { grid-template-columns: 1fr; } .toc { display: none; } }
+@media (max-width: 767px) { .glance, .share { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body class="has-tabbar">
+<a class="sr-only" href="#content">Saltar al contenido</a>
+<div class="app">
+<aside class="side" id="sidebar" aria-label="Barra lateral"><div class="side-inner">
+  <a class="logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <a class="btn btn-primary btn-block" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+  <nav class="nav" aria-label="Principal">
+    <a class="nav-item" href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Mi asistente</a>
+    <a class="nav-item" href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a>
+    <a class="nav-item" href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Mi perfil laboral</a>
+    <a class="nav-item" href="privacy.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad y datos</a>
+  </nav>
+  <div class="side-label"><span>Tus conversaciones</span><span>1</span></div>
+  <a class="convo" href="conversation.html">¿Qué debe incluir mi finiquito?<small>Hoy · Despido y finiquito</small></a>
+  <div class="spacer"></div>
+  <div class="reassure"><b><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Este espacio es tuyo.</b><span>Comparte solo lo necesario. No necesitamos tu RUT.</span><a href="privacy.html" style="font-size:.875rem">Cómo usamos tus datos</a></div>
+  <a class="profile-card" href="profile.html"><span class="you"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><div style="flex:1"><b>Perfil laboral</b><span class="small">40&nbsp;% completado · opcional</span><div class="progress"><i style="width:40%"></i></div></div><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></aside>
+<div class="main">
+<header class="topbar">
+  <button class="menu-btn" type="button" data-drawer aria-controls="sidebar" aria-expanded="false" aria-label="Abrir menú"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="logo mobile-logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <div class="t">Privacidad y datos<span>Orientación laboral en Chile</span></div>
+  <div class="tools"><div class="a11y" role="group" aria-label="Accesibilidad">
+  <button type="button" data-font="0" aria-pressed="true" aria-label="Tamaño de texto normal">A</button>
+  <button type="button" data-font="1" aria-pressed="false" aria-label="Texto más grande">A+</button>
+  <button type="button" data-font="2" aria-pressed="false" aria-label="Texto aún más grande">A++</button>
+  <button type="button" data-contrast aria-pressed="false" aria-label="Alto contraste"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div><a class="ctrl" href="privacy.html#your-control"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span class="label">Tú tienes el control</span></a></div>
+</header>
+<main id="content" class="content">
+<div class="head">
+  <span class="kicker"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Tu confianza importa</span>
+  <h1>Tus datos. Tus decisiones.</h1>
+  <p class="lead">Queremos que sepas qué compartes y para qué. Te lo explicamos con la misma claridad con que hablamos de tus derechos.</p>
+  <p class="small" style="margin:0">Política de privacidad de demostración · Actualizada el 19 de octubre de 2026 · 3 minutos de lectura</p>
+  <div class="glance" aria-label="En resumen">
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="11" r="2"/><path d="M6 16a3 3 0 0 1 6 0M14 10h4M14 14h3"/></svg><span><b>Sin RUT</b>Puedes consultar sin decir quién eres.</span></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Solo en tu dispositivo</b>Las consultas duran la sesión; tu caso se guarda aquí solo si tú lo pides.</span></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg><span><b>Borra cuando quieras</b>Una sola acción borra todo lo que ingresaste.</span></div>
+  </div>
+</div>
+<div class="layout">
+  <nav class="toc" aria-label="En esta página"><b>En esta página</b><ol>
+    <li><a href="#share" aria-current="true">Qué compartes</a></li>
+    <li><a href="#purpose">Para qué se usa</a></li>
+    <li><a href="#your-control">Tu control</a></li>
+    <li><a href="#version">Sobre esta versión</a></li>
+  </ol></nav>
+  <div class="doc">
+    <section id="share" aria-labelledby="h-share">
+      <h2 id="h-share"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Lo que eliges compartir</h2>
+      <p>Puedes usar el asistente sin completar un perfil. Si decides hacerlo, puedes ingresar tu cargo, tipo de contrato, jornada y situación laboral. Los campos de sueldo y empresa también son opcionales.</p>
+      <div class="share">
+        <div class="yes"><h3><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Útil de compartir</h3><ul><li>Tu cargo y rubro</li><li>Tipo de contrato y horas semanales</li><li>Un sueldo mensual aproximado</li></ul></div>
+        <div class="no"><h3><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Mejor no incluir</h3><ul><li>RUT y direcciones</li><li>Datos bancarios</li><li>Información personal de otras personas</li></ul></div>
+      </div>
+    </section>
+    <section id="purpose" aria-labelledby="h-purpose">
+      <h2 id="h-purpose"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></span>Un propósito claro</h2>
+      <p>Your profile and consultations are used only to make the answers fit your situation. En esta demostración se guardan solo en la memoria de la sesión, salvo el seguimiento de tu caso, que se guarda en este dispositivo si lo activas. Las respuestas son ejemplos preparados, no un análisis de tu caso.</p>
+    </section>
+    <section id="your-control" aria-labelledby="h-control">
+      <h2 id="h-control"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Tú tienes el control</h2>
+      <p>Puedes cambiar o borrar tu perfil cuando quieras, y decidir si tus conversaciones siguen visibles durante esta sesión.</p>
+      <div class="setting"><div><b id="hist-label">Historial de la sesión</b><span>Tus consultas aparecen en la barra lateral.</span></div><span class="state"><span id="hist-state">Activado</span><button class="switch" type="button" role="switch" aria-checked="true" aria-labelledby="hist-label" data-state="hist-state"></button></span></div>
+      <div class="setting"><div><b>Seguimiento de mi caso</b><span>Guardado solo en este dispositivo, para recordarte tu plazo legal.</span></div><a class="btn btn-outline btn-sm" href="case.html">Ver mi caso</a></div>
+      <div class="setting"><div><b>Perfil laboral</b><span>40&nbsp;% completado. Edítalo o bórralo desde tu perfil.</span></div><a class="btn btn-outline btn-sm" href="profile.html">Editar mi perfil</a></div>
+      <div class="danger-zone"><div><b>Borrar todos los datos de esta sesión</b><span>Elimina tus conversaciones, tu perfil laboral y el seguimiento de tu caso. No se puede deshacer.</span></div><button class="btn btn-danger-outline btn-sm" type="button" data-open="delete-dialog"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg>Borrar mis datos</button></div>
+    </section>
+    <section id="version" aria-labelledby="h-version">
+      <h2 id="h-version"><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg></span>Sobre esta versión</h2>
+      <p>Esta es una demostración de la experiencia Justiciano. No se crea una cuenta, no hay asesoría legal personalizada y los datos que ingresas no se guardan al recargar la página.</p>
+    </section>
+    <div class="end"><p>Tu consulta puede empezar sin datos personales.</p><a class="btn btn-primary" href="assistant.html">Ir a mi asistente <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</div>
+</main>
+</div>
+</div>
+<nav class="tabbar" aria-label="Secciones"><a href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Asistente</a><a href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a><a href="profile.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Perfil</a><a href="privacy.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad</a></nav>
+<div class="scrim" id="delete-dialog"><div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="d-title" aria-describedby="d-desc">
+  <h2 id="d-title">¿Borrar todos los datos de esta sesión?</h2>
+  <p id="d-desc">Esto elimina de forma permanente:</p>
+  <ul><li>1 conversación: <i>¿Qué debe incluir mi finiquito?</i></li><li>Tu perfil laboral (40&nbsp;% completado)</li><li>El seguimiento de tu caso y su análisis de finiquito</li></ul>
+  <p class="small" style="margin:0">Se mantienen tus ajustes de accesibilidad. Puedes iniciar una nueva consulta de inmediato.</p>
+  <div class="actions"><button class="btn btn-outline btn-sm" type="button" data-close>Cancelar</button><button class="btn btn-danger btn-sm" type="button" data-close><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg>Borrar todo</button></div>
+</div></div>
+<script src="assets/justiciano.js"></script>
+</body>
+</html>

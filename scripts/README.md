@@ -30,7 +30,7 @@ Benchmark scripts do not generate or overwrite the Journey. Earlier copies were 
 
 ## Navigation flow
 
-`generate_structure.py` draws the [navigation flow](../structure/README.md) from the screens, steps, and proposals listed in the script, which follow the wireframes. It writes `structure/navigation-flow.svg` and `structure/navigation-flow.png` and needs only the dependencies installed above:
+`generate_structure.py` draws the [navigation flow](../structure/README.md) from the sections, screens, steps and Customer Journey stages listed in the script, which follow the HD views and the scope delimitation. It writes `structure/navigation-flow.svg` and `structure/navigation-flow.png` and needs only the dependencies installed above:
 
 ```bash
 .venv-artifacts/bin/python scripts/generate_structure.py
@@ -43,4 +43,12 @@ Benchmark scripts do not generate or overwrite the Journey. Earlier copies were 
 ```bash
 .venv-artifacts/bin/python -m playwright install chromium
 .venv-artifacts/bin/python scripts/render_style_guide.py
+```
+
+## Surface HD views
+
+`render_views.py` renders the [HD views](../surface/views/README.md) to PNG previews: the desktop set at 1440 px in `surface/views/desktop/`, the mobile set at 390 px in `surface/views/mobile/`, the delete dialog and mobile menu states, and `surface/views/mobile-gallery.png`, the phone-frame overview built from `mobile.html`. Like the style guide renderer, it needs Playwright, Chromium and network access for Google Fonts, and it accepts `CHROMIUM_PATH`:
+
+```bash
+.venv-artifacts/bin/python scripts/render_views.py
 ```

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tus derechos, con claridad · Justiciano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/justiciano.css">
+<style>
+.toolbar { background: var(--tertiary); color: var(--white); font-size: .875rem; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 1.5rem; }
+.toolbar .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 48px; gap: 1rem; }
+.site-head { border-bottom: 1px solid var(--neutral); background: var(--white); position: sticky; top: 0; z-index: 5; }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 80px; gap: 1.5rem; }
+.site-nav { display: flex; gap: .25rem; }
+.site-nav a { padding: .75rem 1rem; color: var(--gray-a); text-decoration: none; border-bottom: 3px solid transparent; }
+.site-nav a:hover { color: var(--primary); }
+.site-nav a[aria-current="page"] { color: var(--primary); font-weight: 500; border-bottom-color: var(--primary); }
+.hero { background: var(--gray-100); border-bottom: 1px solid var(--neutral); }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3rem; align-items: center; padding-top: 4.5rem; padding-bottom: 4.5rem; }
+.hero h1 { font-size: 3.25rem; line-height: 1.1; margin-bottom: 1.25rem; }
+.hero .lead { font-size: 1.25rem; margin-bottom: 2rem; }
+.ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
+.trust { display: flex; flex-wrap: wrap; gap: 1.5rem; list-style: none; padding: 0; margin: 0; font-size: .9375rem; color: var(--gray-a); }
+.trust li { display: inline-flex; align-items: center; gap: .5rem; }
+.trust svg { color: var(--green); }
+.preview { background: var(--white); border: 1px solid var(--accent); box-shadow: 0 12px 40px var(--shadow); padding: 1.5rem; position: relative; }
+.preview::after { content: ""; position: absolute; inset: auto auto -14px -14px; width: 120px; height: 14px; background: var(--primary); }
+.pv-user { margin-left: auto; max-width: 80%; background: var(--neutral); padding: .75rem 1rem; font-size: .9375rem; }
+.pv-bot { display: grid; grid-template-columns: 32px 1fr; gap: .75rem; margin-top: 1.25rem; }
+.pv-bot .avatar { width: 32px; height: 32px; font-size: .9375rem; }
+.pv-bot p { color: var(--body); font-size: .9375rem; margin: .5rem 0 .75rem; }
+.pv-foot { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.band { padding: 5rem 0; }
+.band h2 { font-size: 2.25rem; margin-bottom: .75rem; }
+.center { text-align: center; }
+.center .lead { margin: 0 auto 3rem; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; list-style: none; padding: 0; margin: 0; }
+.steps li { border-top: 4px solid var(--primary); padding-top: 1.5rem; }
+.steps .n { display: flex; justify-content: space-between; align-items: center; font: 400 2.75rem var(--font-accent); color: var(--primary); margin-bottom: .75rem; }
+.steps .n span { width: 48px; height: 48px; display: grid; place-items: center; background: var(--primary-tint); }
+.steps h3 { margin-bottom: .5rem; }
+.limits-band { background: var(--gray-100); border-top: 1px solid var(--neutral); border-bottom: 1px solid var(--neutral); }
+.dd { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
+.dd > div { background: var(--white); border: 1px solid var(--accent); padding: 1.75rem; }
+.dd h3 { display: flex; align-items: center; gap: .625rem; margin-bottom: 1rem; }
+.dd .does h3 svg { color: var(--green); }
+.dd .doesnt h3 svg { color: var(--danger); }
+.dd ul { list-style: none; padding: 0; margin: 0; }
+.dd li { display: flex; gap: .75rem; padding: .75rem 0; border-top: 1px solid var(--neutral); color: var(--body); }
+.dd li svg { margin-top: 3px; }
+.dd .does li svg { color: var(--green); }
+.dd .doesnt li svg { color: var(--danger); }
+.cta-band { background: var(--primary); color: var(--white); }
+.cta-band .wrap { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding-top: 3rem; padding-bottom: 3rem; flex-wrap: wrap; }
+.cta-band h2 { color: var(--white); font-size: 1.875rem; margin: 0; }
+.cta-band p { color: #E6F1F8; margin: .5rem 0 0; }
+.btn-inverse { background: var(--white); color: var(--primary); border-color: var(--white); }
+.btn-inverse:hover { background: var(--primary-tint); }
+.faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 4rem; align-items: start; }
+.faq-intro { position: sticky; top: 120px; }
+.ask-box { margin-top: 2rem; border: 1px solid var(--accent); border-top: 4px solid var(--primary); padding: 1.25rem; }
+.ask-box b { display: block; color: var(--black); margin-bottom: .25rem; }
+details { border-top: 1px solid var(--accent); }
+details:last-of-type { border-bottom: 1px solid var(--accent); }
+summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.25rem 0; }
+summary::-webkit-details-marker { display: none; }
+summary .cat { display: block; font-size: .8125rem; color: var(--gray-a); margin-bottom: .25rem; }
+summary .q { font: 400 1.25rem var(--font-accent); color: var(--black); }
+summary .tog { width: 40px; height: 40px; border: 2px solid var(--primary); border-radius: 50%; display: grid; place-items: center; color: var(--primary); flex: none; }
+details[open] summary .tog { background: var(--primary); color: var(--white); }
+details[open] summary .tog .v { display: none; }
+details .a { padding: 0 3.5rem 1.5rem 0; }
+.foot { background: var(--tertiary); color: #DDE3EA; padding: 3rem 0 2rem; font-size: .9375rem; }
+.foot .wrap { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2rem; }
+.foot .logo { color: var(--white); }
+.foot p { color: #DDE3EA; }
+.foot h2 { color: var(--white); font: 500 .875rem var(--font); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 1rem; }
+.foot ul { list-style: none; padding: 0; margin: 0; }
+.foot li { margin-bottom: .5rem; }
+.foot a { color: var(--white); }
+.foot .legal { grid-column: 1 / -1; border-top: 1px solid #2A3553; padding-top: 1.5rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: .8125rem; }
+@media (max-width: 991px) { .hero .wrap, .faq, .dd { grid-template-columns: 1fr; } .site-nav { display: none; } .faq-intro { position: static; } .steps { grid-template-columns: 1fr; } .foot .wrap { grid-template-columns: 1fr; } }
+@media (max-width: 767px) { .hero h1 { font-size: 2.25rem; } .toolbar .a11y { display: none; } .site-head .btn { display: none; } }
+</style>
+</head>
+<body>
+<a class="sr-only" href="#content">Saltar al contenido</a>
+<div class="toolbar"><div class="wrap"><span>Orientación laboral en Chile · Gratis y sin registro</span><div class="a11y" role="group" aria-label="Accesibilidad">
+  <button type="button" data-font="0" aria-pressed="true" aria-label="Tamaño de texto normal">A</button>
+  <button type="button" data-font="1" aria-pressed="false" aria-label="Texto más grande">A+</button>
+  <button type="button" data-font="2" aria-pressed="false" aria-label="Texto aún más grande">A++</button>
+  <button type="button" data-contrast aria-pressed="false" aria-label="Alto contraste"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div></div></div>
+<header class="site-head"><div class="wrap">
+  <a class="logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a>
+  <nav class="site-nav" aria-label="Principal"><a href="onboarding.html" aria-current="page">Inicio</a><a href="assistant.html">Mi asistente</a><a href="profile.html">Mi perfil laboral</a><a href="privacy.html">Privacidad y datos</a></nav>
+  <a class="btn btn-primary" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></header>
+<main id="content">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+  <div>
+    <span class="kicker">Apoyo para tu vida laboral</span>
+    <h1 id="hero-title">Tus derechos, con claridad.</h1>
+    <p class="lead">Entiende tu contrato, resuelve tus dudas y conoce tus opciones, paso a paso. En lenguaje simple, con la ley que lo respalda y sin tecnicismos.</p>
+    <div class="ctas"><a class="btn btn-primary" href="assistant.html">Iniciar una consulta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-outline" href="#how">Cómo funciona</a></div>
+    <ul class="trust"><li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Sin registro</li><li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Sin RUT</li><li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Cita el Código del Trabajo</li></ul>
+  </div>
+  <div class="preview" aria-label="Ejemplo de respuesta" role="img">
+    <div class="pv-user">¿Qué debe incluir mi finiquito?</div>
+    <div class="pv-bot"><span class="avatar" aria-hidden="true">J</span><div>
+      <span class="badge badge-verified"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Respuesta citada</span>
+      <p>Tu finiquito debe constar por escrito y firmarse ante un ministro de fe. Revisa que detalle los días trabajados, las vacaciones pendientes y la indemnización, si corresponde.</p>
+      <span class="cite"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Código del Trabajo · <span class="art">Art. 177</span></span>
+      <div class="pv-foot"><span class="badge badge-check">! Revisa los montos con un profesional</span></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="band" id="how" aria-labelledby="how-title"><div class="wrap">
+  <div class="center"><h2 id="how-title">Cómo funciona.</h2><p class="lead">Tres pasos para pasar de la duda a una decisión informada.</p></div>
+  <ol class="steps">
+    <li><div class="n">01<span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span></div><h3>Pregunta con confianza</h3><p>Desde una duda sobre tu contrato hasta un cambio inesperado. Elige un tema o parte por lo que te preocupa.</p></li>
+    <li><div class="n">02<span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg></span></div><h3>Entiende tus opciones</h3><p>Recibe explicaciones simples y revisa la norma detrás de cada respuesta para entender mejor tu situación.</p></li>
+    <li><div class="n">03<span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6M2 21h20"/></svg></span></div><h3>Da tu siguiente paso</h3><p>Ordena lo importante y, cuando tu caso lo necesite, lleva un resumen a la Dirección del Trabajo.</p></li>
+  </ol>
+</div></section>
+
+<section class="band limits-band" aria-labelledby="limits-title"><div class="wrap">
+  <div class="center"><span class="kicker">La tranquilidad empieza por entender</span><h2 id="limits-title">Lo que Justiciano hace, y lo que no.</h2><p class="lead" style="margin-bottom:0">Conocer los límites de una herramienta es parte de confiar en ella.</p></div>
+  <div class="dd">
+    <div class="does"><h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Lo que hace</h3><ul>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Explica tus derechos laborales en lenguaje simple.</li>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Muestra el artículo de la ley detrás de cada respuesta.</li>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Marca lo que conviene revisar con un profesional.</li>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Te dice cuándo acudir a la Dirección del Trabajo.</li></ul></div>
+    <div class="doesnt"><h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Lo que no hace</h3><ul>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No te representa ni actúa como tu abogado.</li>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No presenta denuncias ni contacta a tu empleador.</li>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No pide tu RUT ni crea una cuenta.</li>
+      <li><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>No guarda tus datos cuando termina la sesión.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="cta-band" aria-labelledby="cta-title"><div class="wrap">
+  <div><h2 id="cta-title">No necesitas tenerlo todo claro para empezar.</h2><p>Cuéntanos qué pasa, con tus propias palabras.</p></div>
+  <a class="btn btn-inverse" href="assistant.html">Hacer mi primera pregunta <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></section>
+
+<section class="band" aria-labelledby="faq-title"><div class="wrap faq">
+  <div class="faq-intro"><h2 id="faq-title">Preguntas frecuentes.</h2><p class="lead">Preguntas sobre la vida laboral. Un punto de partida para seguir conversando.</p>
+    <div class="ask-box"><b>¿Tu pregunta es otra?</b><p style="margin:0 0 .75rem;font-size:.9375rem">El asistente puede seguir desde aquí, sin registro.</p><a href="assistant.html">Cuéntanos tu situación →</a></div></div>
+  <div>
+    <details open><summary><span><span class="cat">Jornada laboral</span><span class="q">¿Pueden cambiar mi horario sin aviso?</span></span><span class="tog" aria-hidden="true"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path class="v" d="M12 5v14"/></svg></span></summary><div class="a"><p>Para entender tu situación, partamos por lo que dice tu contrato, tu horario habitual y el cambio que te informaron.</p><a href="assistant.html">Preguntar por mi horario →</a></div></details>
+    <details><summary><span><span class="cat">Finiquito</span><span class="q">¿Qué debe incluir mi finiquito?</span></span><span class="tog" aria-hidden="true"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path class="v" d="M12 5v14"/></svg></span></summary><div class="a"><p>Debe constar por escrito, firmarse ante un ministro de fe y detallar cada monto que se te debe.</p><a href="conversation.html">Ver la respuesta completa →</a></div></details>
+    <details><summary><span><span class="cat">Para empezar</span><span class="q">¿Necesito registrarme para preguntar?</span></span><span class="tog" aria-hidden="true"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path class="v" d="M12 5v14"/></svg></span></summary><div class="a"><p>No. Puedes preguntar de inmediato. El perfil laboral es opcional y solo hace que las respuestas sean más específicas.</p><a href="assistant.html">Iniciar una consulta →</a></div></details>
+    <details><summary><span><span class="cat">Privacidad</span><span class="q">¿Puedo preguntar sin compartir mis datos personales?</span></span><span class="tog" aria-hidden="true"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path class="v" d="M12 5v14"/></svg></span></summary><div class="a"><p>Sí. No necesitas tu RUT y puedes usar un alias para tu empresa.</p><a href="privacy.html">Lee cómo usamos tus datos →</a></div></details>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div><a class="logo" href="onboarding.html"><span class="mark" aria-hidden="true">J</span>Justiciano</a><p style="margin-top:1rem;max-width:40ch">La claridad también es un derecho. Orientación con inteligencia artificial, no representación legal.</p></div>
+  <div><h2>Producto</h2><ul><li><a href="assistant.html">Mi asistente</a></li><li><a href="profile.html">Mi perfil laboral</a></li><li><a href="privacy.html">Privacidad y datos</a></li></ul></div>
+  <div><h2>Ayuda oficial</h2><ul><li><a href="https://www.dt.gob.cl">Dirección del Trabajo</a></li><li>Teléfono <a href="tel:6004504000">600 450 4000</a></li></ul></div>
+  <div class="legal"><span>© 2026 Justiciano · Concepto de diseño para el curso de HCI, Universidad de La Frontera. No es un servicio de gobierno.</span><a href="privacy.html">Política de privacidad</a></div>
+</div></footer>
+<script src="assets/justiciano.js"></script>
+</body>
+</html>

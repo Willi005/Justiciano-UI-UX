@@ -7,20 +7,25 @@ User experience design process for Justiciano: verified AI-assisted labor rights
 1. [Introduction](#1-introduction)
    - [1.1. The Problem](#11-the-problem)
    - [1.2. Our Solution](#12-our-solution)
+   - [1.3. Process and UX Elements](#13-process-and-ux-elements)
 2. [Team & Roles](#2-team--roles)
 3. [Strategy](#3-strategy)
    - [3.1. Value Proposition Canvas](#31-value-proposition-canvas)
    - [3.2. UX Personas](#32-ux-personas)
    - [3.3. Benchmarking](#33-benchmarking)
 4. [Scope](#4-scope)
-   - [4.1. Customer Journey Map](#41-customer-journey-map)
+   - [4.1. Scope Delimitation](#41-scope-delimitation)
+   - [4.2. Customer Journey Map](#42-customer-journey-map)
 5. [Structure](#5-structure)
    - [5.1. Navigation Flow](#51-navigation-flow)
 6. [Skeleton](#6-skeleton)
-   - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
+   - [6.1. Paper Sketches](#61-paper-sketches)
+   - [6.2. Low-Fi Wireframes](#62-low-fi-wireframes)
 7. [Surface](#7-surface)
    - [7.1. Style Guide](#71-style-guide)
+   - [7.2. High-Fi Views](#72-high-fi-views)
 8. [Annex](#8-annex)
+   - [8.1. AI Usage Log](#81-ai-usage-log)
 
 ## 1. Introduction
 
@@ -34,16 +39,35 @@ The representative scenario is a worker who receives a severance settlement they
 
 **Justiciano** is an assistant concept that explains labor rights in plain language, cites the applicable rules, communicates uncertainty and its own limits, and guides people to the Labor Inspectorate when their case requires official assistance. Workers can start from a topic or a free-text question without creating a profile or sharing an ID number.
 
-The assistant is a design concept: this repository documents the process and its low-fidelity wireframes, and nothing is implemented yet.
+The assistant is a design concept: this repository documents the process, from research to low-fidelity wireframes and a navigable high-fidelity prototype, and nothing is implemented yet.
+
+### 1.3. Process and UX Elements
+
+Each technique belongs to one layer of Garrett's Elements of User Experience, and the sections of this README follow the same order, from the most abstract layer to the most concrete.
+
+| Technique | Garrett layer | Why this layer | Deliverable |
+| --- | --- | --- | --- |
+| Value Proposition Canvas | Strategy | Defines user needs and the product's objectives. | [3.1](#31-value-proposition-canvas) |
+| UX Personas | Strategy | Describes who the users are and what they need. | [3.2](#32-ux-personas) |
+| Benchmarking | Strategy | Positions the product against existing services and their patterns. | [3.3](#33-benchmarking) |
+| Scope delimitation | Scope | Decides which flows and features the product includes, and which it leaves out. | [4.1](#41-scope-delimitation) |
+| Customer Journey Map | Scope | Turns the persona's needs into stages and requirements for the in-scope features. | [4.2](#42-customer-journey-map) |
+| Navigation flow | Structure | Defines how the screens connect, the interaction design and the information architecture. | [5.1](#51-navigation-flow) |
+| Paper sketches | Skeleton | First layout of each screen's elements, drawn by hand. | [6.1](#61-paper-sketches) |
+| Low-Fi wireframes | Skeleton | Interface, navigation and information design of each screen without visual style. | [6.2](#62-low-fi-wireframes) |
+| Style guide | Surface | Visual design: color, typography and components. | [7.1](#71-style-guide) |
+| High-Fi views | Surface | The final sensory design of each in-scope screen, as a navigable prototype. | [7.2](#72-high-fi-views) |
 
 ## 2. Team & Roles
 
-| Role | Name |
-| --- | --- |
-| Instructor | Jaime Ignacio Diaz |
-| Team leader | Guillermo Salgado |
-| Team member | Benjamin Fonseca |
-| Team member | Jose Villablanca |
+| Name | Course role | Responsibilities |
+| --- | --- | --- |
+| Jaime Ignacio Diaz | Instructor | Course instructor. |
+| Guillermo Salgado | Project Manager (*Jefe de Proyecto*) | Leads the project, coordinates visits, and is responsible for presentations, team cohesion and overall planning. |
+| *To do (team): Benjamin Fonseca or Jose Villablanca* | Analyst (*Analista*) | Runs the interviews, takes the notes and conceptualizes the users' needs. |
+| *To do (team): Benjamin Fonseca or Jose Villablanca* | Designer (*Diseñador*) | Produces the formal deliverable models and consolidates the [AI Usage Log](annex/ai-usage-log.md). |
+
+The course requires these three roles. Guillermo Salgado was listed as team leader, which corresponds to the Project Manager role; the team still has to assign the Analyst and Designer roles.
 
 ## 3. Strategy
 
@@ -58,6 +82,8 @@ We mapped workers' jobs, pains, and desired gains to the product's proposed feat
 ### 3.2. UX Personas
 
 We created three personas to describe distinct labor rights situations and the information each worker needs. Their goals and frustrations frame the language, trust cues, and referral paths the interface must support.
+
+**Data sources.** *To do (team): state the data each persona is based on, such as the number and profile of the people interviewed or surveyed, the dates, and the public sources used for the scenarios.* The course requires personas based on collected data, so this line should name real sources and not be left empty.
 
 | Persona | Situation | Main need |
 | --- | --- | --- |
@@ -91,9 +117,37 @@ The [full benchmarking report](strategy/benchmark/benchmark.pdf) follows APA 7 f
 
 Deliverables are in [`scope/`](scope/).
 
-### 4.1. Customer Journey Map
+### 4.1. Scope Delimitation
+
+Justiciano is limited to **one main flow and two secondary flows**. The main flow carries the brief's core challenge: a cited answer that states its confidence and limits, and a referral to the competent authority as part of the journey, not as an exit. The secondary flows are the two tasks that the personas and the Customer Journey show cannot be solved by a conversation alone.
+
+| Flow | Path | HD views | Who it serves | Why it is in scope |
+| --- | --- | --- | --- | --- |
+| **Main:** consultation to cited answer to referral | My assistant → Conversation → Referral to the Labor Directorate | [My assistant](surface/views/README.md#my-assistant), [Conversation](surface/views/README.md#conversation), [Referral](surface/views/README.md#referral-to-the-labor-directorate) | William (overtime), Benjamin (medical leave), Joseph | The brief asks to show the legal basis, state the limits, separate guidance from legal advice and make referral part of the main journey. William's Customer Journey follows this path from Search to Guidance. |
+| **Secondary 1:** settlement analysis | Document → Your data → Result, then Referral | [Settlement analysis](surface/views/README.md#settlement-analysis) | Joseph | The [representative user story](docs/project-brief.md#representative-user-story) is a worker who does not understand a settlement and must decide whether to sign. Comparing amounts item by item needs a structured flow, not a chat answer. |
+| **Secondary 2:** case tracking | Referral or settlement result → My case | [Case tracking](surface/views/README.md#case-tracking) | William, Joseph | The Follow-up stage of the Customer Journey asks for continuity, and the 60 business day deadline to claim after a dismissal (Labor Code, Art. 168) is easy to miss. |
+
+Three screens support these flows without being flows of their own. **Onboarding** is the entry point and states the limits before the first question. **My work profile** is optional context for the main flow. **Privacy and data** answers the brief's privacy needs and William's need for discretion. Medical leave and overtime are topics of the main flow, not separate flows: they open a consultation with a cited answer.
+
+**Out of scope, and why:**
+
+| Excluded | Reason |
+| --- | --- |
+| Accounts, sign-in and RUT | Anonymous use lowers the barrier to ask and protects workers who fear retaliation, such as William. The case is kept only on the device. |
+| Filing a complaint or claim inside the app | Only the Labor Directorate and the courts can receive them. Justiciano prepares the referral and links to the official channels. |
+| Legal representation, lawyers or live human chat | The brief asks to separate general guidance from legal advice. The referral points to the Labor Directorate and the Legal Aid Corporation (CAJ) instead. |
+| Dedicated flows for medical leave appeals, overtime calculation or other topics | Each would add a flow beyond the course limit of two secondary flows. They are covered as consultations in the main flow, and the settlement analysis was chosen because it is the representative user story. |
+| Referral to authorities other than the Labor Directorate, such as SUSESO or COMPIN for medical leave | The Labor Directorate is the authority in William's journey and the brief. Other authorities would need their own channels and requirements. |
+| Real document reading, calendar reminders and notifications | They depend on implementation and integrations, which Milestone 1 does not cover. The prototype shows them with sample content. |
+| Employer or HR features | The product is designed for workers; employers have different needs and incentives. |
+
+The [navigation flow](structure/README.md) draws every screen in scope, labeled by flow.
+
+### 4.2. Customer Journey Map
 
 We mapped William's journey from noticing potentially unpaid hours to preparing a consultation with the Labor Directorate. The definitive map contains twelve actions across Search, Verification, Guidance, and Follow-up, with an emotional curve, value, barriers, and opportunities. The proposed journey and emotions are hypotheses to validate; outcomes are not guaranteed.
+
+Each stage is supported by HD screens: **Search** by Onboarding and My assistant, **Verification** by the Conversation and My work profile, **Guidance** by the Referral, and **Follow-up** by the Referral summary and Case tracking. Read the [stage-by-stage mapping](scope/customer-journey/README.md#journey-stages-and-hd-screens).
 
 [View the definitive Customer Journey PDF](scope/customer-journey/Customer%20Journey%20%C2%B7%20William.pdf) or read its [brief explanation](scope/customer-journey/README.md).
 
@@ -105,7 +159,7 @@ Deliverables are in [`structure/`](structure/).
 
 ### 5.1. Navigation Flow
 
-The onboarding page leads to three sections: the assistant, the work profile, and privacy and data. The sidebar links them on every app screen. The diagram shows the screens and steps of each section and marks the one step the wireframes do not cover yet: referral to the Labor Directorate. Read the [open points](structure/README.md#open-points) or the [SVG version](structure/navigation-flow.svg).
+The onboarding page leads to four sections: My assistant, My case, My work profile, and Privacy and data. The tab bar on mobile and the sidebar on desktop link them on every app screen. The diagram covers every screen in scope and labels each column with its flow: the main flow from a consultation to a cited answer and the referral, the settlement analysis and case tracking as secondary flows, and the two supporting views. Blue pills mark the Customer Journey stage that each screen serves. Read the [diagram explanation](structure/README.md) or the [SVG version](structure/navigation-flow.svg).
 
 ![Navigation flow of Justiciano](structure/navigation-flow.png)
 
@@ -113,7 +167,13 @@ The onboarding page leads to three sections: the assistant, the work profile, an
 
 Deliverables are in [`skeleton/`](skeleton/).
 
-### 6.1. Low-Fi Wireframes
+### 6.1. Paper Sketches
+
+Our first low-fidelity proposal was drawn by hand on paper as phone screens: a guided consultation, a three-step settlement analysis, an analysis result, a referral to the competent authority, a case tracker and an intake form. Read the [description of each sketch and how it evolved to HD](skeleton/paper-sketches/README.md).
+
+![Paper sketch of the guided consultation start screen](skeleton/paper-sketches/01-guided-consultation-start.jpg)
+
+### 6.2. Low-Fi Wireframes
 
 The main view is **My assistant**, where a worker starts a consultation from one of four topics or from a free-text question. The permanent notice under the input states that Justiciano can make mistakes and does not replace professional advice.
 
@@ -136,9 +196,25 @@ To make Justiciano feel familiar to Chilean workers, the high-fidelity style fol
 
 ![My assistant in high fidelity](surface/style-guide/assistant-hd.png)
 
+### 7.2. High-Fi Views
+
+Justiciano is a mobile app with a desktop version, so the high-fidelity set has ten views, each designed for mobile (390 px) and desktop (1440 px). They cover the wireframes and every paper sketch, including the new settlement analysis, referral to the Labor Directorate and case tracking. The views are linked HTML pages, so they work as a navigable prototype: open [`mobile.html`](surface/views/mobile.html) to use the mobile set in phone frames, or [`onboarding.html`](surface/views/onboarding.html) on desktop. The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
+
+![Mobile HD views in phone frames](surface/views/mobile-gallery.png)
+
+The **Settlement analysis result** shows how Justiciano earns trust: amounts compared item by item, a stated confidence level, the legal bases, the limits of the analysis and a route to the Labor Directorate.
+
+![Settlement analysis result on desktop](surface/views/desktop/settlement-result.png)
+
+Every view, with its mobile and desktop images, is described in the [views directory](surface/views/README.md).
+
 ## 8. Annex
 
 Supporting material is in [`annex/`](annex/): the [research notes](annex/research-notes/), the [benchmarking report in Markdown](annex/reports/), and the [activity verification](annex/activity-verification.md). The [project brief](docs/project-brief.md) and the [scripts that reproduce the generated artifacts](scripts/README.md) are available in `docs/` and `scripts/`.
+
+### 8.1. AI Usage Log
+
+The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generative AI assistance, with the tool and the prompt summary, and records at least three justified decisions per HD artifact: what the team accepted, corrected or rejected, and why. The Designer keeps it up to date.
 
 ## Repository contents
 
@@ -149,9 +225,9 @@ Supporting material is in [`annex/`](annex/): the [research notes](annex/researc
 ├── strategy/        # Value proposition, UX personas, benchmarking
 ├── scope/           # Customer journey
 ├── structure/       # Navigation flow
-├── skeleton/        # Low-fidelity wireframes
-├── surface/         # High-fidelity style guide
-├── annex/           # Research notes, reports, activity verification
+├── skeleton/        # Paper sketches and low-fidelity wireframes
+├── surface/         # High-fidelity style guide and views
+├── annex/           # Research notes, reports, activity verification, AI Usage Log
 └── scripts/         # Reproducible artifact generators
 ```
 
