@@ -24,10 +24,14 @@ VIEW_PAGES = [
 ]
 # (folder, output name, page, query string, viewport, full page)
 SHOTS = [("desktop", v, f"{v}.html", "", DESKTOP, True) for v in VIEW_PAGES]
-SHOTS += [("desktop", "privacy-delete", "privacy.html", "?dialog=delete-dialog", DESKTOP, False)]
+SHOTS += [
+    ("desktop", "privacy-delete", "privacy.html", "?dialog=delete-dialog", DESKTOP, False),
+    ("desktop", "profile-clear", "profile.html", "?dialog=clear-dialog", DESKTOP, False),
+]
 SHOTS += [("mobile", v, f"{v}.html", "", MOBILE, True) for v in VIEW_PAGES]
 SHOTS += [
     ("mobile", "privacy-delete", "privacy.html", "?dialog=delete-dialog", MOBILE, False),
+    ("mobile", "profile-clear", "profile.html", "?dialog=clear-dialog", MOBILE, False),
     ("mobile", "menu", "conversation.html", "?drawer=1", MOBILE, False),
 ]
 
