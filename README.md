@@ -17,7 +17,8 @@ User experience design process for Justiciano: verified AI-assisted labor rights
 5. [Structure](#5-structure)
    - [5.1. Navigation Flow](#51-navigation-flow)
 6. [Skeleton](#6-skeleton)
-   - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
+   - [6.1. Paper Sketches](#61-paper-sketches)
+   - [6.2. Low-Fi Wireframes](#62-low-fi-wireframes)
 7. [Surface](#7-surface)
    - [7.1. Style Guide](#71-style-guide)
    - [7.2. High-Fi Views](#72-high-fi-views)
@@ -114,7 +115,13 @@ The onboarding page leads to three sections: the assistant, the work profile, an
 
 Deliverables are in [`skeleton/`](skeleton/).
 
-### 6.1. Low-Fi Wireframes
+### 6.1. Paper Sketches
+
+Our first low-fidelity proposal was drawn by hand on paper as phone screens: a guided consultation, a three-step settlement analysis, an analysis result, a referral to the competent authority, a case tracker and an intake form. Read the [description of each sketch and how it evolved to HD](skeleton/paper-sketches/README.md).
+
+![Paper sketch of the guided consultation start screen](skeleton/paper-sketches/01-guided-consultation-start.jpg)
+
+### 6.2. Low-Fi Wireframes
 
 The main view is **My assistant**, where a worker starts a consultation from one of four topics or from a free-text question. The permanent notice under the input states that Justiciano can make mistakes and does not replace professional advice.
 
@@ -139,20 +146,15 @@ To make Justiciano feel familiar to Chilean workers, the high-fidelity style fol
 
 ### 7.2. High-Fi Views
 
-We turned the five wireframes into high-fidelity views with the style guide and added one view, the referral to the Labor Directorate. The views are linked HTML pages, so they work as a navigable prototype on desktop and mobile: start at [`onboarding.html`](surface/views/onboarding.html). The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
+Justiciano is a mobile app with a desktop version, so the high-fidelity set has ten views, each designed for mobile (390 px) and desktop (1440 px). They cover the wireframes and every paper sketch, including the new settlement analysis, referral to the Labor Directorate and case tracking. The views are linked HTML pages, so they work as a navigable prototype: open [`mobile.html`](surface/views/mobile.html) to use the mobile set in phone frames, or [`onboarding.html`](surface/views/onboarding.html) on desktop. The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
 
-The **Conversation** view shows how Justiciano earns trust: a cited answer, a clear note on what it can't know, and a route to the Labor Directorate when the case needs it.
+![Mobile HD views in phone frames](surface/views/mobile-gallery.png)
 
-![Conversation in high fidelity](surface/views/conversation.png)
+The **Settlement analysis result** shows how Justiciano earns trust: amounts compared item by item, a stated confidence level, the legal bases, the limits of the analysis and a route to the Labor Directorate.
 
-The remaining views are available in the [views directory](surface/views/README.md):
+![Settlement analysis result on desktop](surface/views/desktop/settlement-result.png)
 
-- [Onboarding](surface/views/README.md#onboarding): the public page that explains the service and its limits.
-- [My assistant](surface/views/README.md#my-assistant): six topics, including medical leave, and a free-text question.
-- [Referral to the Labor Directorate](surface/views/README.md#referral-to-the-labor-directorate): a summary, a document checklist and contact channels. New in HD.
-- [My work profile](surface/views/README.md#my-work-profile): optional context with visible progress.
-- [Privacy and data](surface/views/README.md#privacy-and-data): what is shared and how to control or delete it.
-- [Mobile](surface/views/README.md#mobile): the same views at 390 px wide.
+Every view, with its mobile and desktop images, is described in the [views directory](surface/views/README.md).
 
 ## 8. Annex
 
@@ -167,7 +169,7 @@ Supporting material is in [`annex/`](annex/): the [research notes](annex/researc
 ├── strategy/        # Value proposition, UX personas, benchmarking
 ├── scope/           # Customer journey
 ├── structure/       # Navigation flow
-├── skeleton/        # Low-fidelity wireframes
+├── skeleton/        # Paper sketches and low-fidelity wireframes
 ├── surface/         # High-fidelity style guide and views
 ├── annex/           # Research notes, reports, activity verification
 └── scripts/         # Reproducible artifact generators
