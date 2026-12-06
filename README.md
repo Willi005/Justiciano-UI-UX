@@ -200,7 +200,7 @@ To make Justiciano feel familiar to Chilean workers, the high-fidelity style fol
 
 Justiciano is a mobile app with a desktop version, so the high-fidelity set has ten views, each designed for mobile (390 px) and desktop (1440 px). They cover the wireframes and every paper sketch, including the new settlement analysis, referral to the Labor Directorate and case tracking. The views are linked HTML pages, so they work as a navigable prototype: open [`mobile.html`](surface/views/mobile.html) to use the mobile set in iPhone-style frames, or [`onboarding.html`](surface/views/onboarding.html) on desktop. The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
 
-![Mobile HD views in iPhone-style frames](surface/views/mobile-gallery.png)
+![Mobile HD views in iPhone-style frames](surface/views/mobile-gallery-iphone.png)
 
 The **Settlement analysis result** shows how Justiciano earns trust: amounts compared item by item, a stated confidence level, the legal bases, the limits of the analysis and a route to the Labor Directorate.
 
