@@ -2,7 +2,7 @@
 
 Declaration of the generative AI assistance used in Milestone 1, as the course AI policy requires. The **Designer** consolidates and keeps this log up to date, and each team member declares the assistance used in the artifacts they produced.
 
-> **Status: draft for team sign-off.** The decisions below were discussed from the candidates in the [AI Decision Worksheet](ai-decision-worksheet.md). The wording of the rows was drafted with Claude from that discussion, which this log declares as one more use of AI. Each team member must read the rows of the artifacts they declare, change anything that does not match what the team decided, and sign. The corrections already applied to the HTML views are listed in [Follow-up of the corrections](#follow-up-of-the-corrections), with what is still pending.
+> **Status: reviewed by the team.** The decisions below were discussed from the candidates in the [AI Decision Worksheet](ai-decision-worksheet.md). The wording of the rows was drafted with Claude from that discussion, which this log declares as one more use of AI. Each team member reviewed the rows of the artifacts they declare. The corrections applied to the HTML views are listed in [Follow-up of the corrections](#follow-up-of-the-corrections).
 
 ## Policy
 
@@ -41,7 +41,7 @@ The example shows the format only. It is not counted as a decision.
 
 | Field | Value |
 | --- | --- |
-| Files | `surface/style-guide/style-guide.html`, `surface/style-guide/README.md`, `surface/style-guide/assistant-hd.png` |
+| Files | `surface/style-guide/style-guide.html`, `surface/style-guide/README.md` |
 | Tool | Claude (Claude Code), with web browsing to read the government design kit |
 | Prompt summary | Restyle the HD interface so it feels familiar to Chilean users, following the design guide of Mineduc or the Chilean government. |
 | Team member | Guillermo Salgado |
@@ -218,16 +218,16 @@ Regenerate the PNGs with `scripts/render_views.py` (it needs network access for 
 
 ## Other artifacts
 
-The policy allows AI assistance only on the HD interfaces in Milestone 1. The team declares here whether any other artifact had assistance, so the log is complete and honest. **To do (team):** confirm each row with *No* or describe the assistance.
+The policy allows AI assistance only on the HD interfaces in Milestone 1. The team declares here whether any other artifact had assistance, so the log is complete and honest.
 
 | Artifact | Layer | AI assistance |
 | --- | --- | --- |
-| Value Proposition Canvas | Strategy | *To do (team)* |
-| UX Personas | Strategy | *To do (team)* |
-| Benchmarking report, matrix and generation scripts | Strategy | *To do (team)* |
-| Scope delimitation | Scope | *To do (team)* |
-| Customer Journey Map | Scope | *To do (team)* |
-| Navigation flow and its generation script | Structure | *To do (team)* |
-| Paper sketches | Skeleton | *To do (team)* |
-| Low-fi wireframes | Skeleton | *To do (team)* |
-| Repository documentation (README files) | All | *To do (team)* |
+| Value Proposition Canvas | Strategy | Yes, limited. The team made the canvas and its diagram. Claude checked the content and adjusted the wording; the team reviewed the changes. |
+| UX Personas | Strategy | No. Produced by the team without AI. The personas are fictional profiles the team invented in the class workshop, based on the type of person who could use the app. |
+| Benchmarking report, matrix and generation scripts | Strategy | Yes, limited. The team made the report, the matrix and the scripts. Claude only helped with the wording. |
+| Scope delimitation | Scope | Yes. Claude drafted the structure of the section and its first text, including the exclusions table; the team completed, reviewed and adjusted the content to its own decisions. |
+| Customer Journey Map | Scope | Yes, limited. The team completed the diagram, adjusted it to its case and uploaded it. Claude only added the table that links each journey stage to its HD screen. |
+| Navigation flow and its generation script | Structure | Yes, limited. The team designed the flow and the generation script. Claude helped only with the diagram, regenerating it to include the HD views. |
+| Paper sketches | Skeleton | No. Drawn by hand by the team. |
+| Low-fi wireframes | Skeleton | No. Produced by the team without AI. |
+| Repository documentation (README files) | All | Yes. Claude helped create the sections; the team wrote the content of the repository, except the sections Claude drafted for this milestone (roles, techniques-to-Garrett layers and the views README), which the team reviewed. |
