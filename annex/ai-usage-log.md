@@ -25,7 +25,7 @@ The course rules for Milestone 1 are:
 | 7 | [Case tracking](#7-case-tracking) | `surface/views/case.html` | Claude (Claude Code) | Jose Villablanca | 3 of 3 |
 | 8 | [My work profile](#8-my-work-profile) | `surface/views/profile.html` | Claude (Claude Code) | Benjamin Fonseca | 3 of 3 |
 | 9 | [Privacy and data](#9-privacy-and-data) | `surface/views/privacy.html` | Claude (Claude Code) | Benjamin Fonseca | 3 of 3 |
-| 10 | [Figma prototype](#10-figma-prototype) | Figma file *To do (team): add link* | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 of 3 |
+| 10 | [Figma prototype](#10-figma-prototype) | [Figma file](https://www.figma.com/design/SNEOfKfuUR2SSU99PG6IjP/Justiciano-%C2%B7-Prototipo-HD?node-id=0-1) | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 of 3 |
 
 ## How to fill in a decision
 
@@ -185,7 +185,7 @@ The example shows the format only. It is not counted as a decision.
 
 | Field | Value |
 | --- | --- |
-| Files | Figma file with the desktop and mobile pages, the component page and two prototype flows. *To do (team): add the shared link.* |
+| Files | [Figma file](https://www.figma.com/design/SNEOfKfuUR2SSU99PG6IjP/Justiciano-%C2%B7-Prototipo-HD?node-id=0-1) with the desktop and mobile pages, the component page and two prototype flows. |
 | Tool | Claude (Claude Code) with the Figma connector |
 | Prompt summary | Move the HD views into Figma as a navigable prototype for desktop and mobile; then fix the fixed and scrolling layers that the team found while testing it. |
 | Team member | Guillermo Salgado |
@@ -204,15 +204,15 @@ The worksheet asks that every **Corrected** or **Rejected** decision be applied 
 | Decision | HTML and README | PNG previews | Figma |
 | --- | --- | --- | --- |
 | Style guide 3: mobile toolbar gap | Added to `surface/style-guide/README.md` | Not affected | Not affected |
-| Onboarding 2: storage item | `onboarding.html` | *To do (team)* | *To do (team)* |
-| Settlement analysis 1: medical leave option removed | `settlement-intake.html`, views README | *To do (team)* | *To do (team)* |
-| Settlement analysis 3: no recommended option | `settlement-result.html`, views README | *To do (team)* | *To do (team)* |
-| Referral 3: no recommended channel | `referral.html`, views README | *To do (team)* | *To do (team)* |
-| Case tracking 2: no-agreement warning | `case.html`, views README | *To do (team)* | *To do (team)* |
-| Case tracking 3: storage statements | `privacy.html` (*Sobre esta versión*), `onboarding.html` | *To do (team)* | *To do (team)* |
-| My work profile 3: clear confirmation | `profile.html`, views README | *To do (team)* | *To do (team)* |
-| Privacy and data 1 and Figma 3: Spanish sentence | `privacy.html` | *To do (team)* | Already in Spanish |
-| Figma 2: play both flows | Not affected | Not affected | *To do (team)* |
+| Onboarding 2: storage item | `onboarding.html` | Re-rendered | Updated on the desktop and mobile pages |
+| Settlement analysis 1: medical leave option removed | `settlement-intake.html`, views README | Re-rendered | Updated on the desktop and mobile pages |
+| Settlement analysis 3: no recommended option | `settlement-result.html`, views README | Re-rendered | Updated on the desktop and mobile pages |
+| Referral 3: no recommended channel | `referral.html`, views README | Re-rendered | Updated on the desktop and mobile pages |
+| Case tracking 2: no-agreement warning | `case.html`, views README | Re-rendered | Updated on the desktop and mobile pages |
+| Case tracking 3: storage statements | `privacy.html` (*Sobre esta versión*), `onboarding.html` | Re-rendered | Updated on the desktop and mobile pages |
+| My work profile 3: clear confirmation | `profile.html`, views README | Re-rendered | Updated on the desktop and mobile pages |
+| Privacy and data 1 and Figma 3: Spanish sentence | `privacy.html` | Re-rendered | Already in Spanish |
+| Figma 2: play both flows | Not affected | Not affected | Done: both flows played in the prototype player |
 
 Regenerate the PNGs with `scripts/render_views.py` (it needs network access for Google Fonts) and copy the same changes into the Figma file.
 
