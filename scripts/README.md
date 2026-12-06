@@ -30,7 +30,7 @@ Benchmark scripts do not generate or overwrite the Journey. Earlier copies were 
 
 ## Navigation flow
 
-`generate_structure.py` draws the [navigation flow](../structure/README.md) from the screens, steps, and proposals listed in the script, which follow the wireframes. It writes `structure/navigation-flow.svg` and `structure/navigation-flow.png` and needs only the dependencies installed above:
+`generate_structure.py` draws the [navigation flow](../structure/README.md) from the sections, screens, steps and Customer Journey stages listed in the script, which follow the HD views and the scope delimitation. It writes `structure/navigation-flow.svg` and `structure/navigation-flow.png` and needs only the dependencies installed above:
 
 ```bash
 .venv-artifacts/bin/python scripts/generate_structure.py
