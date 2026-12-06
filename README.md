@@ -20,6 +20,7 @@ User experience design process for Justiciano: verified AI-assisted labor rights
    - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
 7. [Surface](#7-surface)
    - [7.1. Style Guide](#71-style-guide)
+   - [7.2. High-Fi Views](#72-high-fi-views)
 8. [Annex](#8-annex)
 
 ## 1. Introduction
@@ -34,7 +35,7 @@ The representative scenario is a worker who receives a severance settlement they
 
 **Justiciano** is an assistant concept that explains labor rights in plain language, cites the applicable rules, communicates uncertainty and its own limits, and guides people to the Labor Inspectorate when their case requires official assistance. Workers can start from a topic or a free-text question without creating a profile or sharing an ID number.
 
-The assistant is a design concept: this repository documents the process and its low-fidelity wireframes, and nothing is implemented yet.
+The assistant is a design concept: this repository documents the process, from research to low-fidelity wireframes and a navigable high-fidelity prototype, and nothing is implemented yet.
 
 ## 2. Team & Roles
 
@@ -136,6 +137,23 @@ To make Justiciano feel familiar to Chilean workers, the high-fidelity style fol
 
 ![My assistant in high fidelity](surface/style-guide/assistant-hd.png)
 
+### 7.2. High-Fi Views
+
+We turned the five wireframes into high-fidelity views with the style guide and added one view, the referral to the Labor Directorate. The views are linked HTML pages, so they work as a navigable prototype on desktop and mobile: start at [`onboarding.html`](surface/views/onboarding.html). The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
+
+The **Conversation** view shows how Justiciano earns trust: a cited answer, a clear note on what it can't know, and a route to the Labor Directorate when the case needs it.
+
+![Conversation in high fidelity](surface/views/conversation.png)
+
+The remaining views are available in the [views directory](surface/views/README.md):
+
+- [Onboarding](surface/views/README.md#onboarding): the public page that explains the service and its limits.
+- [My assistant](surface/views/README.md#my-assistant): six topics, including medical leave, and a free-text question.
+- [Referral to the Labor Directorate](surface/views/README.md#referral-to-the-labor-directorate): a summary, a document checklist and contact channels. New in HD.
+- [My work profile](surface/views/README.md#my-work-profile): optional context with visible progress.
+- [Privacy and data](surface/views/README.md#privacy-and-data): what is shared and how to control or delete it.
+- [Mobile](surface/views/README.md#mobile): the same views at 390 px wide.
+
 ## 8. Annex
 
 Supporting material is in [`annex/`](annex/): the [research notes](annex/research-notes/), the [benchmarking report in Markdown](annex/reports/), and the [activity verification](annex/activity-verification.md). The [project brief](docs/project-brief.md) and the [scripts that reproduce the generated artifacts](scripts/README.md) are available in `docs/` and `scripts/`.
@@ -150,7 +168,7 @@ Supporting material is in [`annex/`](annex/): the [research notes](annex/researc
 ├── scope/           # Customer journey
 ├── structure/       # Navigation flow
 ├── skeleton/        # Low-fidelity wireframes
-├── surface/         # High-fidelity style guide
+├── surface/         # High-fidelity style guide and views
 ├── annex/           # Research notes, reports, activity verification
 └── scripts/         # Reproducible artifact generators
 ```
