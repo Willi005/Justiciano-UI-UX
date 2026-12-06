@@ -19,6 +19,8 @@
 .checks label { display: flex; gap: .875rem; padding: .75rem 0; border-bottom: 1px solid var(--neutral); cursor: pointer; }
 .checks input { width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--primary); flex: none; }
 .span-all { grid-column: 1 / -1; }
+.deadline-warn { border: 1px solid var(--orange); background: var(--orange-tint); padding: .875rem 1rem; display: flex; gap: .75rem; color: var(--tertiary); font-size: .9375rem; margin: 0; }
+.deadline-warn svg { color: var(--orange); margin-top: 2px; flex: none; }
 .case-actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: flex-end; }
 @media (max-width: 991px) { .layout { grid-template-columns: 1fr; } }
 @media (max-width: 767px) { .head h1 { font-size: 1.625rem; } .card { padding: 1.125rem; } .deadline .big { font-size: 2rem; } }
@@ -61,6 +63,7 @@
     <p style="margin:0"><span class="big">44</span> días hábiles para reclamar</p>
     <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="60" aria-valuenow="16" aria-label="Días hábiles usados"><i style="width:26.7%"></i></div>
     <p class="small" style="margin:0">Han pasado 16 de 60 días hábiles desde tu despido (art. 168). Es un cálculo estimado: confirma la fecha con la Dirección del Trabajo.</p>
+    <p class="deadline-warn" role="note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><span>Si no hay acuerdo con tu empleador, este es el plazo para demandar ante el tribunal. Reclamar en la Dirección del Trabajo suspende el plazo.</span></p>
   </section>
   <section class="card" aria-labelledby="c2"><h2 id="c2">Línea de tiempo</h2>
     <ol class="timeline">

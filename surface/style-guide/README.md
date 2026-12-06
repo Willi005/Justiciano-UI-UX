@@ -80,6 +80,7 @@ Chilean state websites must follow the technical standard approved by [Decree No
 - **Brand colors.** The source also defines brand colors (`#0F69B4`, `#E22C2C`, `#001C41`) that are not part of the component palette. We do not use them.
 - **Graphic standards manual.** The kit's graphic standards manual v3 and its 2025 visual communication manual could not be opened from our environment, so no value here is taken from them.
 - **WCAG level.** The requirement of WCAG 2.0 level AA comes from a [secondary summary](https://law.ungovr.org/accessibility/cl) of the decree, not from its text.
+- **Mobile accessibility controls.** The accessibility toolbar (text size and contrast) is only in the desktop header. The mobile views have no equivalent yet, which is an open gap against Decree No. 1 of 2015 and WCAG 1.4.4. The controls will be added to the mobile menu in the next milestone.
 - **Citation copy.** The wireframe chip reads *Labor Directorate · Art. 177*. Article 177 belongs to the Labor Code, so the guide reads *Labor Code · Art. 177*.
 
 ## Regenerate
