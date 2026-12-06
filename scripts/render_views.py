@@ -1,7 +1,8 @@
 """Render PNG previews of the surface HD views.
 
-Writes one desktop PNG per view into surface/views/, plus the delete
-confirmation state of Privacy and data and two mobile previews.
+Writes the desktop set to surface/views/desktop/ (1440 px wide), the mobile
+set to surface/views/mobile/ (390 px wide) and a phone-frame overview of the
+mobile set to surface/views/mobile-gallery.png.
 Fonts load from Google Fonts, so the renderer needs network access.
 Set CHROMIUM_PATH to use a specific Chromium binary.
 """
@@ -17,32 +18,50 @@ VIEWS = ROOT / "surface" / "views"
 DESKTOP = {"width": 1440, "height": 900}
 MOBILE = {"width": 390, "height": 844}
 
-# (output name, page, query string, viewport, full page)
-SHOTS = [
-    ("onboarding", "onboarding.html", "", DESKTOP, True),
-    ("assistant", "assistant.html", "", DESKTOP, True),
-    ("conversation", "conversation.html", "", DESKTOP, True),
-    ("referral", "referral.html", "", DESKTOP, True),
-    ("profile", "profile.html", "", DESKTOP, True),
-    ("privacy", "privacy.html", "", DESKTOP, True),
-    ("privacy-delete", "privacy.html", "?dialog=delete-dialog", DESKTOP, False),
-    ("assistant-mobile", "assistant.html", "", MOBILE, True),
-    ("conversation-mobile", "conversation.html", "", MOBILE, True),
-    ("menu-mobile", "conversation.html", "?drawer=1", MOBILE, False),
+VIEW_PAGES = [
+    "onboarding", "assistant", "conversation", "settlement-intake", "settlement-data",
+    "settlement-result", "referral", "case", "profile", "privacy",
 ]
+# (folder, output name, page, query string, viewport, full page)
+SHOTS = [("desktop", v, f"{v}.html", "", DESKTOP, True) for v in VIEW_PAGES]
+SHOTS += [("desktop", "privacy-delete", "privacy.html", "?dialog=delete-dialog", DESKTOP, False)]
+SHOTS += [("mobile", v, f"{v}.html", "", MOBILE, True) for v in VIEW_PAGES]
+SHOTS += [
+    ("mobile", "privacy-delete", "privacy.html", "?dialog=delete-dialog", MOBILE, False),
+    ("mobile", "menu", "conversation.html", "?drawer=1", MOBILE, False),
+]
+
+
+def settle(page) -> None:
+    page.wait_for_load_state("networkidle")
+    page.evaluate("document.fonts.ready")
 
 
 def main() -> None:
     with sync_playwright() as p:
         executable = os.environ.get("CHROMIUM_PATH")
         browser = p.chromium.launch(executable_path=executable) if executable else p.chromium.launch()
-        for name, page_file, query, viewport, full in SHOTS:
+        for folder, name, page_file, query, viewport, full in SHOTS:
+            out = VIEWS / folder / f"{name}.png"
+            out.parent.mkdir(exist_ok=True)
             page = browser.new_page(viewport=viewport, device_scale_factor=2)
             page.goto((VIEWS / page_file).as_uri() + query)
-            page.wait_for_load_state("networkidle")
-            page.evaluate("document.fonts.ready")
-            page.screenshot(path=str(VIEWS / f"{name}.png"), full_page=full)
+            settle(page)
+            if full and viewport is MOBILE:
+                # Grow the viewport to the page height so the fixed tab bar
+                # and sticky actions sit at the bottom, as on a phone.
+                height = page.evaluate("document.documentElement.scrollHeight")
+                page.set_viewport_size({"width": viewport["width"], "height": height})
+                page.wait_for_timeout(200)
+                page.screenshot(path=str(out))
+            else:
+                page.screenshot(path=str(out), full_page=full)
             page.close()
+        page = browser.new_page(viewport={"width": 2300, "height": 2200}, device_scale_factor=1)
+        page.goto((VIEWS / "mobile.html").as_uri())
+        settle(page)
+        page.wait_for_timeout(1500)
+        page.screenshot(path=str(VIEWS / "mobile-gallery.png"), full_page=True)
         browser.close()
 
 
