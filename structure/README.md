@@ -26,6 +26,8 @@ The line between the three sections is the sidebar, which links them on every ap
 
 ## Open points
 
+The [high-fidelity views](../surface/views/README.md#changes-from-lo-fi) resolve these four points. The diagram still shows the Lo-Fi structure.
+
 - **Referral.** The conversation ends at the cited answer. The dashed step marks where the brief expects the referral to the Labor Directorate. No wireframe covers it yet.
 - **Medical leave.** The assistant offers four topics and none is medical leave, so Benjamin's scenario has no visible entry point.
 - **Names.** The landing page says *Your assistant* and *Start a consultation*, while the app says *My assistant* and *New consultation*.
