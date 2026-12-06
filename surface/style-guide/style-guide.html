@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Justiciano · Surface style guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Tokens. Every value below comes from the gob.cl framework kit (MIT),
+   src/scss/abstracts/_variables.scss and framework.digital.gob.cl, unless
+   marked "Justiciano decision". See README.md for the source table. */
+:root {
+  --primary: #006FB3;      /* framework: primary */
+  --secondary: #FE6565;    /* framework: secondary (decorative only, 2.89:1) */
+  --tertiary: #0A132D;     /* framework: tertiary */
+  --accent: #A8B7C7;       /* framework: accent (borders only) */
+  --neutral: #EEEEEE;      /* framework: neutral */
+  --black: #111111;        /* framework: black (titles) */
+  --gray-a: #4A4A4A;       /* framework: gray-a (paragraphs) */
+  --gray-b: #8A8A8A;       /* framework: gray-b (icons only) */
+  --body: #212529;         /* framework: body default text */
+  --gray-100: #F8F9FA;     /* framework: gray-100 */
+  --white: #FFFFFF;
+  --green: #2D717C;        /* framework: other colors */
+  --orange: #E0701E;
+  --orange-light: #FFA11B;
+  --purple: #6633CC;
+  --font: "Roboto", sans-serif;          /* framework: primary font */
+  --font-accent: "Roboto Slab", serif;   /* framework: accent font, titles only */
+  --radius: 0;                            /* framework: $border-radius 0 */
+  --radius-pill: 1.25rem;                 /* framework: $button-pill-border-radius */
+  --button-height: 60px;                  /* framework: $button-height */
+  --container: 1140px;                    /* framework: container xl */
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+html.a11y-font-1 { font-size: 20px; }
+html.a11y-font-2 { font-size: 24px; }
+body { margin: 0; font-family: var(--font); font-size: 1rem; line-height: 1.375; color: var(--body); background: var(--white); }
+h1, h2, h3, h5, h6 { font-family: var(--font-accent); font-weight: 400; color: var(--black); }
+h1 { font-size: 2.4rem; line-height: 1.5; margin: 0 0 .5rem; }
+h2 { font-size: 1.6875rem; margin: 3rem 0 1rem; padding-bottom: .5rem; border-bottom: 1px solid var(--accent); }
+h3 { font-size: 1.4375rem; margin: 2rem 0 .75rem; }
+h4 { font-family: var(--font); font-size: 1.25rem; font-weight: 300; margin: 1.5rem 0 .5rem; }
+p { color: var(--gray-a); margin: 0 0 1rem; max-width: 72ch; }
+a { color: var(--primary); }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--orange-light); outline-offset: 2px; }
+code { font-size: .875em; background: var(--gray-100); padding: .1em .35em; }
+.container { max-width: var(--container); margin: 0 auto; padding: 0 1.5rem; }
+.small { font-size: .875rem; color: var(--gray-a); }
+.flag { display: inline-block; font-size: .75rem; font-weight: 500; padding: .1rem .5rem; border: 1px solid var(--orange); color: var(--tertiary); background: #FFF4EA; }
+
+/* Page chrome (not the government header: Justiciano is not a government service) */
+.toolbar { background: var(--tertiary); color: var(--white); }
+.toolbar .container { display: flex; justify-content: space-between; align-items: center; height: 48px; }
+.toolbar .brand { font-family: var(--font-accent); font-size: 1.125rem; }
+.a11y { display: flex; gap: 4px; }
+.a11y button { display: grid; place-items: center; width: 38px; height: 38px; border: 1.77px solid var(--white); background: transparent; color: var(--white); font: 500 .875rem var(--font); cursor: pointer; border-radius: var(--radius); }
+.a11y button[aria-pressed="true"] { background: var(--white); color: var(--tertiary); }
+html.a11y-contrast { filter: invert(1) hue-rotate(180deg); }
+.hero { background: var(--gray-100); border-bottom: 1px solid var(--neutral); padding: 3rem 0 2.5rem; }
+.hero p { font-size: 1.125rem; }
+.toc { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; padding: 0; list-style: none; }
+.toc a { display: inline-block; padding: .375rem 1.5rem; border: 2px solid var(--primary); border-radius: var(--radius-pill); text-decoration: none; font-weight: 500; }
+.toc a:hover { background: var(--primary); color: var(--white); }
+.notice { border-left: 4px solid var(--primary); background: var(--gray-100); padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.notice p { margin: 0; }
+
+/* Swatches */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.swatch { border: 1px solid var(--neutral); }
+.swatch .chip { height: 88px; }
+.swatch .meta { padding: .75rem; font-size: .875rem; color: var(--gray-a); }
+.swatch .meta strong { display: block; color: var(--black); font-size: 1rem; }
+.swatch .hex { font-family: ui-monospace, monospace; color: var(--body); }
+.pass { color: var(--green); font-weight: 500; }
+.fail { color: #B3261E; font-weight: 500; }
+
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; margin: 1rem 0; }
+th, td { text-align: left; padding: .625rem .75rem; border-bottom: 1px solid var(--neutral); vertical-align: top; }
+th { font-weight: 500; color: var(--black); border-bottom: 2px solid var(--accent); }
+
+/* Type specimens */
+.specimen { display: grid; grid-template-columns: 220px 1fr; gap: 1rem; align-items: baseline; padding: .75rem 0; border-bottom: 1px solid var(--neutral); }
+.specimen .spec { font-size: .8125rem; color: var(--gray-a); font-family: ui-monospace, monospace; }
+
+/* Components */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.panel { border: 1px solid var(--neutral); padding: 1.5rem; background: var(--white); }
+.panel-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gray-a); margin-bottom: 1rem; font-weight: 500; }
+.btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--button-height); padding: 0 1.5rem; font: 500 1rem var(--font); border: 2px solid var(--primary); border-radius: var(--radius); cursor: pointer; text-decoration: none; }
+.btn-primary { background: var(--primary); color: var(--white); }
+.btn-primary:hover { background: #005A92; border-color: #005A92; }
+.btn-outline { background: var(--white); color: var(--primary); }
+.btn-outline:hover { background: var(--gray-100); }
+.btn-pill { min-height: 0; padding: .375rem 1.5rem; border-radius: var(--radius-pill); }
+.btn-block { width: 100%; }
+.icon { width: 20px; height: 20px; flex: none; }
+
+.nav-item { display: flex; align-items: center; gap: .75rem; padding: .875rem 1rem; color: var(--gray-a); text-decoration: none; border-left: 4px solid transparent; }
+.nav-item:hover { background: var(--neutral); }
+.nav-item.active { background: var(--white); color: var(--primary); font-weight: 500; border-left-color: var(--primary); }
+
+.topic { display: block; border: 1px solid var(--accent); padding: 1.5rem; text-decoration: none; background: var(--white); transition: border-color .15s, box-shadow .15s; }
+.topic:hover { border-color: var(--primary); box-shadow: 0 2px 10px #E3E5EF; }
+.topic .top { display: flex; justify-content: space-between; color: var(--primary); margin-bottom: 1rem; }
+.topic .title { display: block; font-weight: 500; font-size: 1.125rem; color: var(--black); margin-bottom: .25rem; }
+.topic .desc { color: var(--gray-a); font-size: .9375rem; }
+
+.cite { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .875rem; border: 1px solid var(--accent); border-left: 4px solid var(--primary); color: var(--tertiary); font-size: .9375rem; text-decoration: none; background: var(--white); }
+.cite:hover { background: var(--gray-100); }
+.cite .art { color: var(--primary); font-weight: 500; }
+
+.badge { display: inline-flex; align-items: center; gap: .375rem; font-size: .8125rem; font-weight: 500; padding: .25rem .625rem; border-radius: var(--radius-pill); }
+.badge-verified { color: var(--green); border: 1px solid var(--green); }
+.badge-check { color: var(--tertiary); border: 1px solid var(--orange); background: #FFF4EA; }
+.badge-refer { color: var(--white); background: var(--tertiary); }
+
+.msg-user { margin-left: auto; max-width: 70%; background: var(--neutral); padding: .875rem 1.125rem; color: var(--body); }
+.msg-user b { display: block; font-size: .8125rem; color: var(--black); margin-bottom: .25rem; }
+.msg-bot { display: grid; grid-template-columns: 36px 1fr; gap: .875rem; margin-top: 1.5rem; }
+.avatar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--primary); color: var(--white); font: 400 1rem var(--font-accent); }
+.msg-bot .who { font-weight: 500; color: var(--black); font-size: .875rem; }
+.msg-bot p { color: var(--body); margin: .25rem 0 .875rem; }
+.meta-line { font-size: .8125rem; color: var(--gray-a); margin-top: .625rem; }
+
+.composer { border: 1px solid var(--accent); background: var(--white); }
+.composer:focus-within { border-color: var(--primary); box-shadow: 0 0 0 3px #CCE2F0; }
+.composer textarea { width: 100%; border: 0; resize: none; padding: 1rem 1.125rem; font: 1rem var(--font); color: var(--body); min-height: 72px; outline: none; }
+.composer textarea::placeholder { color: var(--gray-a); }
+.composer .bar { display: flex; justify-content: space-between; align-items: center; padding: .5rem .5rem .5rem 1.125rem; }
+.composer .attach { display: inline-flex; gap: .5rem; align-items: center; color: var(--primary); font-size: .9375rem; background: none; border: 0; cursor: pointer; font-family: var(--font); }
+.send { width: 48px; height: 48px; border: 0; background: var(--primary); color: var(--white); cursor: pointer; display: grid; place-items: center; }
+.disclaimer { text-align: center; font-size: .8125rem; color: var(--gray-a); margin-top: .625rem; }
+
+.callout { border: 1px solid var(--accent); border-top: 4px solid var(--green); padding: 1rem 1.25rem; }
+.callout b { color: var(--black); display: block; margin-bottom: .25rem; }
+.callout span { color: var(--gray-a); font-size: .9375rem; }
+
+/* Applied screen */
+.screen { border: 1px solid var(--accent); display: grid; grid-template-columns: 272px 1fr; min-height: 760px; background: var(--white); box-shadow: 0 4px 24px #E3E5EF; }
+.side { background: var(--gray-100); border-right: 1px solid var(--neutral); display: flex; flex-direction: column; padding: 1.25rem 1rem; gap: 1rem; }
+.logo { display: flex; align-items: center; gap: .625rem; font: 700 1.25rem var(--font-accent); color: var(--tertiary); padding: .25rem .25rem .75rem; }
+.logo .mark { width: 32px; height: 32px; background: var(--primary); color: var(--white); display: grid; place-items: center; font-size: 1rem; }
+.side .label { display: flex; justify-content: space-between; font-size: .8125rem; color: var(--gray-a); padding: 0 .25rem; margin-top: .5rem; }
+.side .empty { font-size: .8125rem; color: var(--gray-a); padding: 0 .25rem; }
+.side .spacer { flex: 1; }
+.profile { display: flex; align-items: center; gap: .75rem; padding-top: 1rem; border-top: 1px solid var(--neutral); font-size: .875rem; }
+.profile .you { width: 36px; height: 36px; border-radius: 50%; background: var(--neutral); display: grid; place-items: center; font-size: .75rem; color: var(--gray-a); }
+.progress { height: 4px; background: var(--neutral); margin-top: .375rem; }
+.progress i { display: block; height: 4px; width: 0; background: var(--primary); }
+.mainpane { display: flex; flex-direction: column; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; border-bottom: 1px solid var(--neutral); }
+.topbar .t { font-weight: 500; color: var(--black); }
+.topbar .t span { font-weight: 400; color: var(--gray-a); margin-left: .75rem; padding-left: .75rem; border-left: 1px solid var(--accent); }
+.topbar .ctrl { display: inline-flex; align-items: center; gap: .375rem; font-size: .875rem; color: var(--green); font-weight: 500; }
+.welcome { flex: 1; max-width: 860px; margin: 0 auto; padding: 2.5rem 2rem 1.5rem; width: 100%; text-align: center; }
+.welcome .hi { color: var(--gray-a); font-size: .9375rem; margin: 1rem auto 0; }
+.welcome h1 { font-size: 2.4rem; margin: .25rem 0 .5rem; }
+.welcome .lead { margin: 0 auto 2rem; text-align: center; }
+.topics { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; text-align: left; margin-bottom: 2rem; }
+.footer { background: var(--tertiary); color: #DDE3EA; padding: 2rem 0; margin-top: 4rem; font-size: .875rem; }
+.footer a { color: var(--white); }
+.footer p { color: #DDE3EA; }
+@media (max-width: 900px) { .grid-2, .topics, .screen { grid-template-columns: 1fr; } .specimen { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <div class="container">
+    <span class="brand">Justiciano · Surface</span>
+    <div class="a11y" role="group" aria-label="Accessibility toolbar">
+      <button type="button" data-font="0" aria-pressed="true" aria-label="Default text size">A</button>
+      <button type="button" data-font="1" aria-pressed="false" aria-label="Larger text">A+</button>
+      <button type="button" data-font="2" aria-pressed="false" aria-label="Largest text">A++</button>
+      <button type="button" id="contrast" aria-pressed="false" aria-label="High contrast mode"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <h1>Surface style guide</h1>
+    <p>High-fidelity visual language for Justiciano, built on the Chilean government's digital design kit so that the interface feels familiar to people who already use public services such as ChileAtiende or the Labor Directorate. It translates the <a href="../../skeleton/wireframes/README.md">low-fidelity wireframes</a> into colors, type and components.</p>
+    <p class="small">Proposal for the team to validate · December 2026 · Toolbar buttons above switch text size (16, 20, 24 px) and contrast mode, as the kit does.</p>
+    <ul class="toc">
+      <li><a href="#principles">Principles</a></li>
+      <li><a href="#color">Color</a></li>
+      <li><a href="#type">Typography</a></li>
+      <li><a href="#layout">Layout and shape</a></li>
+      <li><a href="#components">Components</a></li>
+      <li><a href="#applied">Applied screen</a></li>
+      <li><a href="#a11y">Accessibility</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+
+<section id="principles">
+  <h2>Principles</h2>
+  <div class="notice"><p><strong>Familiar, not official.</strong> Justiciano borrows the kit's palette, typefaces and component shapes, but it is not a government service. It never uses the Gobierno de Chile logo, the gobCL brand typeface, ministry names or the official header band, and every screen keeps the notice that its guidance does not replace professional advice.</p></div>
+  <table>
+    <thead><tr><th>Principle</th><th>What it means on screen</th></tr></thead>
+    <tbody>
+      <tr><td>Recognizable</td><td>Primary blue, Roboto body text, Roboto Slab titles and square corners, as on public service sites built with the kit.</td></tr>
+      <tr><td>Verifiable</td><td>Every answer shows its legal source as a citation chip with the primary blue edge, so the trust cue is the most consistent element of the interface.</td></tr>
+      <tr><td>Honest about limits</td><td>Status badges separate a cited answer, a point to double-check and a case for the Labor Directorate.</td></tr>
+      <tr><td>Accessible by default</td><td>Text colors meet WCAG AA; decorative colors never carry text. Text size and contrast controls follow the kit's toolbar.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="color">
+  <h2>Color</h2>
+  <p>Values are copied from the kit's source (<code>src/scss/abstracts/_variables.scss</code>) and its published color page. The contrast column is the ratio against white, computed for this guide with the WCAG 2.x formula; AA needs 4.5:1 for body text and 3:1 for large text and interface parts.</p>
+  <h3>Main palette</h3>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#006FB3"></div><div class="meta"><strong>Primary</strong><span class="hex">#006FB3</span> · <code>primary</code><br>Actions, links, active navigation, citation edge.<br><span class="pass">5.35:1 AA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#0A132D"></div><div class="meta"><strong>Tertiary</strong><span class="hex">#0A132D</span> · <code>tertiary</code><br>Toolbar, footer, referral badge, logo text.<br><span class="pass">18.36:1 AAA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#FE6565"></div><div class="meta"><strong>Secondary</strong><span class="hex">#FE6565</span> · <code>secondary</code><br>Decorative accents only. Never text or the only error cue.<br><span class="fail">2.89:1 fails</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#A8B7C7"></div><div class="meta"><strong>Accent</strong><span class="hex">#A8B7C7</span> · <code>accent</code><br>Borders of cards, inputs, chips and dividers.<br><span class="fail">2.05:1 borders only</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#EEEEEE"></div><div class="meta"><strong>Neutral</strong><span class="hex">#EEEEEE</span> · <code>neutral</code><br>Worker's message bubble, hover fills, separators.<br>Background</div></div>
+    <div class="swatch"><div class="chip" style="background:#111111"></div><div class="meta"><strong>Black</strong><span class="hex">#111111</span> · <code>black</code><br>Titles.<br><span class="pass">18.88:1 AAA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#4A4A4A"></div><div class="meta"><strong>Gray A</strong><span class="hex">#4A4A4A</span> · <code>gray-a</code><br>Paragraphs, secondary text.<br><span class="pass">8.86:1 AAA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#8A8A8A"></div><div class="meta"><strong>Gray B</strong><span class="hex">#8A8A8A</span> · <code>gray-b</code><br>Icons only, as the kit specifies.<br><span class="fail">3.45:1 not for text</span></div></div>
+  </div>
+  <h3>Other colors</h3>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#2D717C"></div><div class="meta"><strong>Green</strong><span class="hex">#2D717C</span> · <code>green</code><br>"Cited answer" badge and the privacy reassurance.<br><span class="pass">5.58:1 AA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#E0701E"></div><div class="meta"><strong>Orange</strong><span class="hex">#E0701E</span> · <code>orange</code><br>Border of the "check this" badge; text stays tertiary.<br><span class="fail">3.23:1 large text only</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#FFA11B"></div><div class="meta"><strong>Orange light</strong><span class="hex">#FFA11B</span> · <code>orange-light</code><br>Keyboard focus ring (Justiciano decision).<br>9.06:1 on tertiary</div></div>
+    <div class="swatch"><div class="chip" style="background:#F8F9FA"></div><div class="meta"><strong>Gray 100</strong><span class="hex">#F8F9FA</span> · <code>gray-100</code><br>Sidebar and page section backgrounds.<br>Background</div></div>
+  </div>
+  <p class="small" style="margin-top:1rem">The kit's own usage table assigns titles to black, paragraphs to gray-a, icons to gray-b, backgrounds to white and borders to accent. Justiciano follows it. <span class="flag">Flag</span> The published color page lists RGB values for tertiary and accent that do not match their hex codes; this guide uses the hex codes, which match the source files.</p>
+</section>
+
+<section id="type">
+  <h2>Typography</h2>
+  <p>The kit uses <strong>Roboto</strong> for all text and <strong>Roboto Slab</strong> only for titles, because Roboto was designed for screen reading and is the default typeface on Android phones. Both are free under the Open Font License and load from Google Fonts. The gobCL typeface is the government's brand font and is not used here.</p>
+  <div class="specimen"><div class="spec">H1 · Roboto Slab 400 · 2.4rem</div><div style="font:400 2.4rem/1.2 var(--font-accent);color:var(--black)">Let's talk about your labor rights.</div></div>
+  <div class="specimen"><div class="spec">H2 · Roboto Slab 400 · 1.6875rem</div><div style="font:400 1.6875rem var(--font-accent);color:var(--black)">Dismissal and severance</div></div>
+  <div class="specimen"><div class="spec">H3 · Roboto Slab 400 · 1.4375rem</div><div style="font:400 1.4375rem var(--font-accent);color:var(--black)">What your settlement must include</div></div>
+  <div class="specimen"><div class="spec">H4 · Roboto 300 · 1.25rem</div><div style="font:300 1.25rem var(--font);color:var(--black)">Your work profile is optional</div></div>
+  <div class="specimen"><div class="spec">Body · Roboto 400 · 1rem · #212529</div><div>Your severance must be in writing and signed before a notary or other authorized official.</div></div>
+  <div class="specimen"><div class="spec">Paragraph · Roboto 400 · 1rem · #4A4A4A</div><div style="color:var(--gray-a)">You don't need to know the law to start. Tell me what worries you and we'll go step by step.</div></div>
+  <div class="specimen"><div class="spec">Small · Roboto 400 · .8125rem</div><div style="font-size:.8125rem;color:var(--gray-a)">Justiciano can make mistakes. Its guidance does not replace professional advice.</div></div>
+  <p class="small" style="margin-top:1rem"><span class="flag">Adjusted</span> The kit's small text is .6875rem (11 px). Justiciano raises it to .8125rem (13 px) because the disclaimer and source notes carry legal meaning and must stay readable. The kit's H4 page lists weight 400 while its source sets 300; this guide follows the source.</p>
+</section>
+
+<section id="layout">
+  <h2>Layout and shape</h2>
+  <table>
+    <thead><tr><th>Token</th><th>Value</th><th>Origin</th></tr></thead>
+    <tbody>
+      <tr><td>Corner radius</td><td>0 for buttons, cards, inputs and chips</td><td>Kit <code>$border-radius: 0</code></td></tr>
+      <tr><td>Pill radius</td><td>1.25rem, 2 px border, .375rem × 1.5rem padding</td><td>Kit <code>button-pill</code>; used for badges and filter chips</td></tr>
+      <tr><td>Button height</td><td>60 px</td><td>Kit <code>$button-height</code></td></tr>
+      <tr><td>Container</td><td>1140 px at ≥1200 px, 960 px at ≥992 px</td><td>Kit <code>$container-max-widths</code></td></tr>
+      <tr><td>Breakpoints</td><td>375, 576, 768, 992, 1200 px</td><td>Kit <code>$grid-breakpoints</code></td></tr>
+      <tr><td>Sidebar width</td><td>272 px</td><td>Justiciano decision, from the wireframe proportions</td></tr>
+      <tr><td>Shadow color</td><td>#E3E5EF, used on hover only</td><td>Kit <code>$shadow-color</code></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="components">
+  <h2>Components</h2>
+  <p>Each component maps to an element of the wireframes. Shapes and colors come from the kit; the citation chip, status badges and composer are Justiciano patterns styled with kit tokens.</p>
+
+  <div class="grid-2">
+    <div class="panel">
+      <div class="panel-label">Buttons</div>
+      <p style="display:flex;flex-wrap:wrap;gap:.75rem;margin:0">
+        <button class="btn btn-primary">New consultation <span aria-hidden="true">+</span></button>
+        <button class="btn btn-outline">Save my profile</button>
+        <button class="btn btn-outline btn-pill">Your consultation today</button>
+      </p>
+      <p class="small" style="margin-top:1rem">One primary button per view. Outline for secondary actions. Pill only for low-emphasis labels.</p>
+    </div>
+    <div class="panel" style="background:var(--gray-100)">
+      <div class="panel-label">Sidebar navigation</div>
+      <a class="nav-item active" href="#components"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>My assistant</a>
+      <a class="nav-item" href="#components"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>My work profile</a>
+      <a class="nav-item" href="#components"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacy and data</a>
+      <p class="small" style="margin-top:1rem">Active item: primary text and a 4 px left edge, so state does not depend on color alone.</p>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:1.5rem">
+    <div class="panel">
+      <div class="panel-label">Topic card</div>
+      <a class="topic" href="#components">
+        <span class="top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg><span aria-hidden="true">→</span></span>
+        <span class="title">My employment contract</span>
+        <span class="desc">I want to understand what I'm signing.</span>
+      </a>
+      <p class="small" style="margin-top:1rem">Accent border at rest; primary border and kit shadow on hover and focus. The whole card is one link.</p>
+    </div>
+    <div class="panel">
+      <div class="panel-label">Citation chip and status badges</div>
+      <a class="cite" href="#components"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Labor Code · <span class="art">Art. 177</span> <span aria-hidden="true">↗</span></a>
+      <p style="display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0">
+        <span class="badge badge-verified">✓ Cited answer</span>
+        <span class="badge badge-check">! Check with a professional</span>
+        <span class="badge badge-refer">→ Labor Directorate case</span>
+      </p>
+      <p class="small" style="margin-top:1rem">Badges pair an icon and a word with color. The referral badge prepares the referral step that the <a href="../../structure/README.md#open-points">navigation flow</a> still marks as open.</p>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:1.5rem">
+    <div class="panel-label">Conversation and composer</div>
+    <div class="msg-user"><b>You</b>What should my severance include?</div>
+    <div class="msg-bot">
+      <div class="avatar" aria-hidden="true">J</div>
+      <div>
+        <div class="who">Justiciano <span class="badge badge-verified" style="margin-left:.5rem">✓ Cited answer</span></div>
+        <p>Your severance must be in writing and signed before a notary or other authorized official. Check that it itemizes every amount owed to you: days worked, pending vacation and severance pay, if applicable.</p>
+        <a class="cite" href="#components"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Labor Code · <span class="art">Art. 177</span> <span aria-hidden="true">↗</span></a>
+        <div class="meta-line">Demo response · Check the sources before deciding.</div>
+      </div>
+    </div>
+    <div style="margin-top:2rem">
+      <div class="composer">
+        <label for="q" style="position:absolute;left:-9999px">Your question</label>
+        <textarea id="q" placeholder="Tell me, what's going on at work?"></textarea>
+        <div class="bar">
+          <button class="attach" type="button"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12l-8.5 8.5a5 5 0 0 1-7-7L14 5a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 8"/></svg>Attach document</button>
+          <button class="send" type="button" aria-label="Send question">↑</button>
+        </div>
+      </div>
+      <div class="disclaimer">Justiciano can make mistakes. Its guidance does not replace professional advice.</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:1.5rem">
+    <div class="panel">
+      <div class="panel-label">Privacy reassurance</div>
+      <div class="callout"><b>This space is yours.</b><span>Share only what's necessary. We don't need your ID number.</span></div>
+    </div>
+    <div class="panel">
+      <div class="panel-label">Accessibility toolbar</div>
+      <p class="small">The kit offers text size levels of 16, 20 and 24 px and a contrast mode from a toolbar of 38 px square buttons. Try the toolbar at the top of this page.</p>
+    </div>
+  </div>
+</section>
+
+<section id="applied">
+  <h2>Applied screen: My assistant</h2>
+  <p>The <a href="../../skeleton/wireframes/assistant.png">My assistant wireframe</a> with the tokens and components above. Copy is unchanged from the wireframe.</p>
+  <div class="screen">
+    <aside class="side" aria-label="Sidebar">
+      <div class="logo"><span class="mark" aria-hidden="true">J</span>Justiciano</div>
+      <button class="btn btn-primary btn-block">New consultation <span aria-hidden="true">+</span></button>
+      <nav>
+        <a class="nav-item active" href="#applied"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>My assistant</a>
+        <a class="nav-item" href="#applied"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>My work profile</a>
+      </nav>
+      <div class="label"><span>Your conversations</span><span>0</span></div>
+      <div class="empty">Your consultations from this session will appear here.</div>
+      <div class="spacer"></div>
+      <div class="callout" style="background:var(--white)"><b>This space is yours.</b><span>Share only what's necessary. We don't need your ID number.</span></div>
+      <a class="nav-item" href="#applied"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacy and data</a>
+      <div class="profile"><span class="you">You</span><div style="flex:1"><b style="color:var(--black)">Your personal space</b><div class="small" style="font-size:.8125rem">0% of profile completed</div><div class="progress"><i></i></div></div><span aria-hidden="true" style="color:var(--gray-b)">›</span></div>
+    </aside>
+    <div class="mainpane">
+      <div class="topbar"><div class="t">My assistant<span>Labor guidance in Chile</span></div><span class="ctrl"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>You're in control</span></div>
+      <div class="welcome">
+        <div class="avatar" style="width:64px;height:64px;font-size:1.75rem;margin:0 auto" aria-hidden="true">J</div>
+        <p class="hi">Hi, I'm Justiciano.</p>
+        <h1>Let's talk about your labor rights.</h1>
+        <p class="lead">You don't need to know the law to start. Tell me what worries you and we'll go step by step.</p>
+        <div class="topics">
+          <a class="topic" href="#applied"><span class="top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg><span aria-hidden="true">→</span></span><span class="title">My employment contract</span><span class="desc">I want to understand what I'm signing.</span></a>
+          <a class="topic" href="#applied"><span class="top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 17l5-5-5-5M21 12H9M12 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/></svg><span aria-hidden="true">→</span></span><span class="title">Dismissal and severance</span><span class="desc">I need to know where to start.</span></a>
+          <a class="topic" href="#applied"><span class="top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span aria-hidden="true">→</span></span><span class="title">Working hours and breaks</span><span class="desc">I have questions about my schedule.</span></a>
+          <a class="topic" href="#applied"><span class="top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12"/><circle cx="12" cy="12" r="2.5"/></svg><span aria-hidden="true">→</span></span><span class="title">Pay and payments</span><span class="desc">I want to review my pay slip.</span></a>
+        </div>
+        <div class="composer" style="text-align:left">
+          <label for="q2" style="position:absolute;left:-9999px">Your question</label>
+          <textarea id="q2" placeholder="Tell me, what's going on at work?"></textarea>
+          <div class="bar">
+            <button class="attach" type="button"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12l-8.5 8.5a5 5 0 0 1-7-7L14 5a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 8"/></svg>Attach document</button>
+            <button class="send" type="button" aria-label="Send question">↑</button>
+          </div>
+        </div>
+        <div class="disclaimer">Justiciano can make mistakes. Its guidance does not replace professional advice.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="a11y">
+  <h2>Accessibility</h2>
+  <p>Chilean state websites must meet the technical standard approved by Decree No. 1 of 2015, which secondary sources summarize as WCAG 2.0 level AA. Justiciano is not a state site, but it adopts the same bar so it fits the services it refers people to.</p>
+  <table>
+    <thead><tr><th>Rule</th><th>How the guide applies it</th></tr></thead>
+    <tbody>
+      <tr><td>Text contrast ≥ 4.5:1</td><td>Text uses only primary, tertiary, black, body, gray-a or green. Secondary, accent, orange and gray-b never carry text.</td></tr>
+      <tr><td>Not by color alone</td><td>Active navigation adds a left edge; badges add an icon and a word; citation chips add a book icon.</td></tr>
+      <tr><td>Visible focus</td><td>3 px orange-light outline with 2 px offset on every interactive element.</td></tr>
+      <tr><td>Resizable text</td><td>All sizes in rem; the toolbar sets the root to 16, 20 or 24 px as in the kit.</td></tr>
+      <tr><td>Contrast mode</td><td>Available from the toolbar, following the kit's <code>a11y-contrast</code> theme.</td></tr>
+      <tr><td>Target size</td><td>Buttons are 60 px high, send is 48 px, toolbar buttons are 38 px.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="sources">
+  <h2>Sources</h2>
+  <ol class="small" style="max-width:80ch">
+    <li>Gobierno de Chile. <em>Framework kit Gobierno</em>, color, typography and accessibility pages. <a href="https://framework.digital.gob.cl/typography.html">framework.digital.gob.cl</a></li>
+    <li>División de Gobierno Digital. <em>@gobdigital-cl/gob.cl</em> 3.0.10, MIT license, <code>src/scss/abstracts/_variables.scss</code>. <a href="https://www.npmjs.com/package/@gobdigital-cl/gob.cl">npmjs.com/package/@gobdigital-cl/gob.cl</a></li>
+    <li>Gobierno de Chile. <em>Kit Digital</em>: graphic standards manual v3, UX/UI recommendations, gobCL typeface. <a href="https://kitdigital.gob.cl">kitdigital.gob.cl</a></li>
+    <li>Ministerio de Hacienda (2024). Launch of the government UI kit to standardize public web platforms. <a href="https://www.hacienda.cl/subsecretaria/noticias/subsecretaria-berner-encabezo-lanzamiento-de-kit-para-estandarizar-diseno-de">hacienda.cl</a></li>
+    <li>Decree No. 1 of 2015, technical standard for systems and websites of State bodies. <a href="https://www.bcn.cl/leychile/navegar?i=1078308">bcn.cl/leychile</a></li>
+  </ol>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>Justiciano · Human-Computer Interface Design, University of La Frontera. Design concept; not a government service and not legal representation.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.a11y [data-font]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var h = document.documentElement;
+    h.classList.remove('a11y-font-1', 'a11y-font-2');
+    if (b.dataset.font !== '0') h.classList.add('a11y-font-' + b.dataset.font);
+    document.querySelectorAll('.a11y [data-font]').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+  });
+});
+document.getElementById('contrast').addEventListener('click', function () {
+  var on = document.documentElement.classList.toggle('a11y-contrast');
+  this.setAttribute('aria-pressed', on);
+});
+</script>
+</body>
+</html>

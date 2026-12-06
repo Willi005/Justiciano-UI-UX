@@ -18,7 +18,9 @@ User experience design process for Justiciano: verified AI-assisted labor rights
    - [5.1. Navigation Flow](#51-navigation-flow)
 6. [Skeleton](#6-skeleton)
    - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
-7. [Annex](#7-annex)
+7. [Surface](#7-surface)
+   - [7.1. Style Guide](#71-style-guide)
+8. [Annex](#8-annex)
 
 ## 1. Introduction
 
@@ -124,7 +126,17 @@ The remaining views are available in the [wireframes directory](skeleton/wirefra
 - [My work profile](skeleton/wireframes/README.md#my-work-profile): optional context about the worker's job.
 - [Privacy and data](skeleton/wireframes/README.md#privacy-and-data): what is shared and how to control it.
 
-## 7. Annex
+## 7. Surface
+
+Deliverables are in [`surface/`](surface/).
+
+### 7.1. Style Guide
+
+To make Justiciano feel familiar to Chilean workers, the high-fidelity style follows the Chilean government's digital design kit, the open framework behind gob.cl sites: primary blue, Roboto body text, Roboto Slab titles, square corners and an accessibility toolbar. Justiciano is not a government service, so it does not use the government logo, brand typeface or header band. Every color and type value cites its source, and our deviations are listed. Open the [interactive style guide](surface/style-guide/style-guide.html) or read its [explanation](surface/style-guide/README.md).
+
+![My assistant in high fidelity](surface/style-guide/assistant-hd.png)
+
+## 8. Annex
 
 Supporting material is in [`annex/`](annex/): the [research notes](annex/research-notes/), the [benchmarking report in Markdown](annex/reports/), and the [activity verification](annex/activity-verification.md). The [project brief](docs/project-brief.md) and the [scripts that reproduce the generated artifacts](scripts/README.md) are available in `docs/` and `scripts/`.
 
@@ -138,6 +150,7 @@ Supporting material is in [`annex/`](annex/): the [research notes](annex/researc
 ├── scope/           # Customer journey
 ├── structure/       # Navigation flow
 ├── skeleton/        # Low-fidelity wireframes
+├── surface/         # High-fidelity style guide
 ├── annex/           # Research notes, reports, activity verification
 └── scripts/         # Reproducible artifact generators
 ```
