@@ -139,7 +139,7 @@ To make Justiciano feel familiar to Chilean workers, the high-fidelity style fol
 
 ### 7.2. High-Fi Views
 
-We turned the five wireframes into high-fidelity views with the style guide and added one view, the referral to the Labor Directorate. The views are linked HTML pages, so they work as a navigable prototype on desktop and mobile: start at [`onboarding.html`](surface/views/onboarding.html). The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
+We turned the five wireframes into high-fidelity views with the style guide and added one view, the referral to the Labor Directorate. The views are linked HTML pages, so they work as a navigable prototype on desktop and mobile: start at [`onboarding.html`](surface/views/onboarding.html). The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
 
 The **Conversation** view shows how Justiciano earns trust: a cited answer, a clear note on what it can't know, and a route to the Labor Directorate when the case needs it.
 
