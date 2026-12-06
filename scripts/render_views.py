@@ -61,7 +61,7 @@ def main() -> None:
             else:
                 page.screenshot(path=str(out), full_page=full)
             page.close()
-        page = browser.new_page(viewport={"width": 2300, "height": 2200}, device_scale_factor=1)
+        page = browser.new_page(viewport={"width": 2400, "height": 2200}, device_scale_factor=1)
         page.goto((VIEWS / "mobile.html").as_uri())
         settle(page)
         page.wait_for_timeout(1500)
