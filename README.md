@@ -37,7 +37,7 @@ The representative scenario is a worker who receives a severance settlement they
 
 ### 1.2. Our Solution
 
-**Justiciano** is an assistant concept that explains labor rights in plain language, cites the applicable rules, communicates uncertainty and its own limits, and guides people to the Labor Inspectorate when their case requires official assistance. Workers can start from a topic or a free-text question without creating a profile or sharing an ID number.
+**Justiciano** is an assistant concept that explains labor rights in plain language, cites the applicable rules, communicates uncertainty and its own limits, and guides people to the Labor Directorate when their case requires official assistance. Workers can start from a topic or a free-text question without creating a profile or sharing an ID number.
 
 The assistant is a design concept: this repository documents the process, from research to low-fidelity wireframes and a navigable high-fidelity prototype, and nothing is implemented yet.
 
@@ -194,7 +194,7 @@ Deliverables are in [`surface/`](surface/).
 
 To make Justiciano feel familiar to Chilean workers, the high-fidelity style follows the Chilean government's digital design kit, the open framework behind gob.cl sites: primary blue, Roboto body text, Roboto Slab titles, square corners and an accessibility toolbar. Justiciano is not a government service, so it does not use the government logo, brand typeface or header band. Every color and type value cites its source, and our deviations are listed. Open the [interactive style guide](surface/style-guide/style-guide.html) or read its [explanation](surface/style-guide/README.md).
 
-![My assistant in high fidelity](surface/style-guide/assistant-hd.png)
+![My assistant in high fidelity, styled with the guide](surface/views/desktop/assistant.png)
 
 ### 7.2. High-Fi Views
 
@@ -214,7 +214,7 @@ Supporting material is in [`annex/`](annex/): the [research notes](annex/researc
 
 ### 8.1. AI Usage Log
 
-The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generative AI assistance, with the tool and the prompt summary, and records at least three justified decisions per HD artifact: what the team accepted, corrected or rejected, and why. The Designer keeps it up to date.
+The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generative AI assistance, with the tool and the prompt summary, and records at least three justified decisions per HD artifact: what the team accepted, corrected or rejected, and why. The candidate decisions were first discussed in the [AI Decision Worksheet](annex/ai-decision-worksheet.md). The Designer keeps the log up to date.
 
 ## Repository contents
 
@@ -227,7 +227,7 @@ The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generativ
 ├── structure/       # Navigation flow
 ├── skeleton/        # Paper sketches and low-fidelity wireframes
 ├── surface/         # High-fidelity style guide and views
-├── annex/           # Research notes, reports, activity verification, AI Usage Log
+├── annex/           # Research notes, reports, activity verification, AI Usage Log and decision worksheet
 └── scripts/         # Reproducible artifact generators
 ```
 

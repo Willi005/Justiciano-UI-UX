@@ -102,7 +102,7 @@ form.sections { display: flex; flex-direction: column; gap: 1.25rem; }
       <div class="field"><label for="worry">¿Hay algo que te preocupe hoy?</label><textarea class="input" id="worry" rows="4" placeholder="Descríbelo con tus propias palabras."></textarea><span class="help">Evita nombres, RUT o datos de otras personas.</span></div>
     </section>
     <div class="actions sticky-actions">
-      <button class="btn-link" type="button" style="color:var(--danger)">Borrar información</button>
+      <button class="btn-link" type="button" style="color:var(--danger)" data-open="clear-dialog">Borrar información</button>
       <div style="display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap"><span class="saved"><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg>Guardado en esta sesión a las 20:14</span><button class="btn btn-primary" type="submit">Guardar mi perfil <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 12l5 5 9-9"/></svg></button></div>
     </div>
   </form>
@@ -128,6 +128,12 @@ form.sections { display: flex; flex-direction: column; gap: 1.25rem; }
 </div>
 <nav class="tabbar" aria-label="Secciones"><a href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Asistente</a><a href="case.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h7l2 2h9v12H3z"/></svg>Mi caso</a><a href="profile.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3"/></svg>Perfil</a><a href="privacy.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Privacidad</a></nav>
 
+<div class="scrim" id="clear-dialog"><div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="cd-title" aria-describedby="cd-desc">
+  <h2 id="cd-title">¿Borrar tu perfil laboral?</h2>
+  <p id="cd-desc">Se borran los datos que ingresaste en este formulario. No se puede deshacer.</p>
+  <p class="small" style="margin:0">Se mantienen tus conversaciones y el seguimiento de tu caso.</p>
+  <div class="actions"><button class="btn btn-outline btn-sm" type="button" data-close>Cancelar</button><button class="btn btn-danger btn-sm" type="button" data-close><svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/></svg>Borrar perfil</button></div>
+</div></div>
 <script src="assets/justiciano.js"></script>
 </body>
 </html>

@@ -11,13 +11,13 @@ High-fidelity (HD) views of **Justiciano**, built from the [paper sketches](../.
 | 3 | [Conversation](#conversation) | [`conversation.html`](conversation.html) | [PNG](mobile/conversation.png) | [PNG](desktop/conversation.png) | A cited answer with its confidence, limits and next steps. |
 | 4 | [Settlement analysis: document](#settlement-analysis) | [`settlement-intake.html`](settlement-intake.html) | [PNG](mobile/settlement-intake.png) | [PNG](desktop/settlement-intake.png) | **New.** Choose the case, attach the document and describe the situation. |
 | 5 | [Settlement analysis: your data](#settlement-analysis) | [`settlement-data.html`](settlement-data.html) | [PNG](mobile/settlement-data.png) | [PNG](desktop/settlement-data.png) | **New.** Review the data read from the settlement. |
-| 6 | [Settlement analysis: result](#settlement-analysis) | [`settlement-result.html`](settlement-result.html) | [PNG](mobile/settlement-result.png) | [PNG](desktop/settlement-result.png) | **New.** Offered versus possible amounts, a recommendation and the legal bases. |
+| 6 | [Settlement analysis: result](#settlement-analysis) | [`settlement-result.html`](settlement-result.html) | [PNG](mobile/settlement-result.png) | [PNG](desktop/settlement-result.png) | **New.** Offered versus possible amounts, the worker's options and the legal bases. |
 | 7 | [Referral to the Labor Directorate](#referral-to-the-labor-directorate) | [`referral.html`](referral.html) | [PNG](mobile/referral.png) | [PNG](desktop/referral.png) | **New.** A summary, a document checklist and contact channels. |
-| 8 | [Case tracking](#case-tracking) | [`case.html`](case.html) | [PNG](mobile/case.png) | [PNG](desktop/case.png) | **New.** Timeline, legal deadline and a checklist for the appointment. |
+| 8 | [Case tracking](#case-tracking) | [`case.html`](case.html) | [PNG](mobile/case.png) | [PNG](desktop/case.png) | **New.** Legal deadline, timeline and a checklist for the appointment. |
 | 9 | [My work profile](#my-work-profile) | [`profile.html`](profile.html) | [PNG](mobile/profile.png) | [PNG](desktop/profile.png) | Optional work context to make guidance more relevant. |
 | 10 | [Privacy and data](#privacy-and-data) | [`privacy.html`](privacy.html) | [PNG](mobile/privacy.png) | [PNG](desktop/privacy.png) | What is shared, why, and how to control or delete it. |
 
-Two extra states are rendered: the delete confirmation dialog ([mobile](mobile/privacy-delete.png), [desktop](desktop/privacy-delete.png)) and the open menu on mobile ([PNG](mobile/menu.png)).
+Three extra states are rendered: the delete confirmation dialog of Privacy and data ([mobile](mobile/privacy-delete.png), [desktop](desktop/privacy-delete.png)), the clear confirmation dialog of My work profile ([mobile](mobile/profile-clear.png), [desktop](desktop/profile-clear.png)) and the open menu on mobile ([PNG](mobile/menu.png)).
 
 Each page serves both sizes. Below 768 px it switches to the mobile layout: a bottom tab bar, a back button with the screen title on inner screens, one column, and the main actions fixed above the tab bar where the thumb reaches them. Above 992 px it shows the desktop layout with a 272 px sidebar. Styles live in [`assets/justiciano.css`](assets/justiciano.css) and use only the style guide tokens, plus four tints and a danger red that are marked as Justiciano decisions in the file. Prototype behavior (text size, contrast, switches, dialogs and the menu) is in [`assets/justiciano.js`](assets/justiciano.js).
 
@@ -67,13 +67,19 @@ Each change below is deliberate. The first four resolve the [open points](../../
 | New case tracking as the **Mi caso** tab | Case tracking | From the paper sketch. The 60 business day deadline to claim (Labor Code, Art. 168) is easy to miss after a dismissal. |
 | **Nivel de confianza** with dots, a word and a **¿Por qué?** explanation | Conversation, Settlement result | From the paper sketches. It communicates uncertainty, a requirement of the brief, without depending on color alone. |
 | **Revísalo con un profesional** callout, **Respuesta citada** badge and the assistant's limits | Conversation, Settlement result | States what the assistant can't know, such as unpaid pension contributions. |
-| Microphone button in the composer | My assistant, Conversation | From the paper sketch. Dictation helps people who find typing a long situation hard on a phone. |
+| Microphone button in the composer | My assistant, Conversation | From the paper sketch. Dictation helps people who find typing a long situation hard on a phone. It is a design intention and is not functional in the prototype. |
 | Several sources, suggested follow-ups and feedback buttons | Conversation | Shows that an answer may rest on more than one article, helps people continue, and collects a signal on answer quality. |
 | Citation reads **Código del Trabajo · Art. 177** | Conversation | Article 177 belongs to the Labor Code, as noted in the style guide. |
 | Product preview replaces the image placeholders, and the oversized wordmark is removed | Onboarding | The first screen shows what an answer looks like instead of a decorative image, and the headline states the value. |
-| **Lo que Justiciano hace, y lo que no** (what it does and doesn't do) section | Onboarding | States the limits before the first question: no legal representation, no complaints filed, no RUT. |
+| **Lo que Justiciano hace, y lo que no** (what it does and doesn't do) section | Onboarding | States the limits before the first question: no legal representation, no complaints filed, no RUT, and consultations that are not kept after the session. |
 | Numbered section states, a field-based progress meter, help text and a saved-state message | My work profile | Shows how far the person is, why each section matters, and that saving worked. |
 | **En resumen** (at a glance) summary, share and avoid lists, the saved case, and a delete confirmation dialog | Privacy and data | The key facts are readable in seconds. Case tracking is the only data kept after the session, so the page says where it is stored and the delete action includes it. |
+| Case types limited to **Propuesta de finiquito** and **Carta de despido** | Settlement analysis | The intake sketch also offered a rejected medical leave. SUSESO or COMPIN decide it, which the scope delimitation leaves out, and the settlement calculation does not apply to it. |
+| **¿Qué puedes hacer?** (what you can do) with three options, none recommended or preselected | Settlement result | A recommended option reads as legal advice, which the brief says the product must not give. The worker chooses. |
+| The three referral channels look equal, with Mi DT first | Referral | Marking one channel as recommended would decide for the worker, and workers prefer different channels. |
+| Warning for the case of no agreement under the legal deadline | Case tracking | From paper sketch 08. It says what the deadline is for and that a claim at the Labor Directorate suspends it (Art. 168). |
+| One statement about storage: consultations and the profile last the session, and only the case stays on the device if the worker turns it on | Onboarding, Case tracking, Privacy and data | The three views said different things about the same data. |
+| Confirmation dialog for **Borrar información** | My work profile | Clearing cannot be undone, and Privacy and data already asks for confirmation before deleting (consistency and standards). |
 | Accessibility toolbar in every desktop header | All | Text size and contrast controls from the government kit, kept between views. |
 | Interface copy in Spanish, with *RUT* instead of *ID number* | All | The wireframes used English placeholder copy; the product serves Chilean workers. |
 | Weekly hours example reads 42 | My work profile | The 40-hour law (Law 21,561) lowers the weekly limit to 42 hours from April 2026. |
@@ -110,9 +116,9 @@ A consultation about a severance settlement. The answer carries a **Respuesta ci
 
 A new three-step flow from the paper sketches, with a stepper that names the current step: **Documento**, **Tus datos** and **Resultado**.
 
-1. **Documento** (document) merges the intake sketch: the worker chooses the case type, sees the uploaded file with a **Legible** check, describes the situation and gives the dismissal date and whether they already signed anything.
+1. **Documento** (document) merges the intake sketch: the worker chooses the case type, a settlement proposal or a dismissal letter, sees the uploaded file with a **Legible** check, describes the situation and gives the dismissal date and whether they already signed anything.
 2. **Tus datos** (your data) shows the data read from the settlement: start and end dates, monthly salary, pending vacation days, the legal reason for termination and whether the 30-day notice was given. **Analizar mi finiquito** runs the analysis, and **Guardar para después** (save for later) keeps it.
-3. **Resultado** (result) opens with the confidence level and a callout with the possible missing amount. A table compares **Te ofrecen** (they offer) with **Podría corresponderte** (could correspond to you), marks the differences with a triangle and a tint, and expands into the step-by-step calculation. **¿Qué te recomendamos?** recommends consulting before signing, and the verified legal bases, the limits of the analysis and the remaining days to claim follow. The actions are **Llevar a la Dirección del Trabajo** and **Guardar resumen del caso**.
+3. **Resultado** (result) opens with the confidence level and a callout with the possible missing amount. A table compares **Te ofrecen** (they offer) with **Podría corresponderte** (could correspond to you), marks the differences with a triangle and a tint, and expands into the step-by-step calculation. **¿Qué puedes hacer?** (what you can do) lists three options, *Revisar y firmar*, *Firmar con reserva de derechos* and *Consultar antes de firmar*, with none recommended or preselected, so the worker decides. The verified legal bases, the limits of the analysis and the remaining days to claim follow. The actions are **Llevar a la Dirección del Trabajo** and **Guardar resumen del caso**.
 
 | | Mobile | Desktop |
 | --- | --- | --- |
@@ -132,7 +138,7 @@ The page explains that Justiciano doesn't file anything and guides three steps: 
 
 ## Case tracking
 
-The **Mi caso** tab, from the paper sketch. A status pill shows the current stage. **Tu plazo legal** (your legal deadline) shows the business days left to claim, with a bar of the 60 days in Art. 168 and a note that the count is an estimate. A timeline marks completed, current and pending steps, and a checklist prepares the appointment. The actions are **Agregar recordatorio al calendario** (add a calendar reminder) and **Actualizar estado** (update status). A note states that the case is stored only on this device.
+The **Mi caso** tab, from the paper sketch. A status pill shows the current stage. **Tu plazo legal** (your legal deadline) shows the business days left to claim, with a bar of the 60 days in Art. 168, a note that the count is an estimate and a warning: if there is no agreement with the employer, this is the deadline to sue in court, and a claim at the Labor Directorate suspends it. A timeline marks completed, current and pending steps, and a checklist prepares the appointment. The actions are **Agregar recordatorio al calendario** (add a calendar reminder) and **Actualizar estado** (update status). A note states that the case is stored only on this device, the one piece of data kept after the session.
 
 | Mobile | Desktop |
 | --- | --- |
@@ -140,15 +146,17 @@ The **Mi caso** tab, from the paper sketch. A status pill shows the current stag
 
 ## My work profile
 
-The optional form, shown with its first section completed. Each section has a number that turns into a check when it is complete, a one-line reason, and help text under fields that raise doubts, such as the company alias or approximate pay. The side panel, first on mobile, shows a 40 % meter based on filled fields, the state of each section and the **Comparte con tranquilidad** (share with peace of mind) tip. **Borrar información** (clear information) is a red text action, apart from the primary **Guardar mi perfil** (save my profile) button.
+The optional form, shown with its first section completed. Each section has a number that turns into a check when it is complete, a one-line reason, and help text under fields that raise doubts, such as the company alias or approximate pay. The side panel, first on mobile, shows a 40 % meter based on filled fields, the state of each section and the **Comparte con tranquilidad** (share with peace of mind) tip. **Borrar información** (clear information) is a red text action, apart from the primary **Guardar mi perfil** (save my profile) button. It opens a confirmation dialog, **¿Borrar tu perfil laboral?**, with **Cancelar** first and **Borrar perfil**, which says that the conversations and the case are kept.
 
 | Mobile | Desktop |
 | --- | --- |
 | ![My work profile on mobile](mobile/profile.png) | ![My work profile on desktop](desktop/profile.png) |
 
+![Clear confirmation on desktop](desktop/profile-clear.png)
+
 ## Privacy and data
 
-The plain-language policy. Three **En resumen** cards summarize it: no RUT, only on your device, delete anytime. On desktop, a sticky table of contents marks the current section. **Lo que eliges compartir** (what you choose to share) separates useful data from data better left out. **Tú tienes el control**, the destination of the header cue, holds the session history switch, shortcuts to the case and the profile, and a separate danger zone to delete all data. Deleting asks for confirmation in a dialog that lists what will be removed, keeps **Cancelar** first and names the action **Borrar todo** (delete everything).
+The plain-language policy. Three **En resumen** cards summarize it: no RUT, only on your device, delete anytime. Consultations and the profile last the session, and only the case is kept on the device if the worker turns it on. On desktop, a sticky table of contents marks the current section. **Lo que eliges compartir** (what you choose to share) separates useful data from data better left out. **Tú tienes el control**, the destination of the header cue, holds the session history switch, shortcuts to the case and the profile, and a separate danger zone to delete all data. Deleting asks for confirmation in a dialog that lists what will be removed, keeps **Cancelar** first and names the action **Borrar todo** (delete everything).
 
 | Mobile | Desktop |
 | --- | --- |
