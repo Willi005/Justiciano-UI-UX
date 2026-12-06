@@ -42,7 +42,7 @@
       var on = s.getAttribute('aria-checked') !== 'true';
       s.setAttribute('aria-checked', on);
       var label = document.getElementById(s.dataset.state);
-      if (label) label.textContent = on ? 'On' : 'Off';
+      if (label) label.textContent = on ? 'Activado' : 'Desactivado';
     });
   });
 
@@ -74,7 +74,7 @@
       var src = document.getElementById(b.dataset.copy);
       if (navigator.clipboard && src) navigator.clipboard.writeText(src.value || src.innerText);
       var old = b.innerHTML;
-      b.textContent = 'Copied';
+      b.textContent = 'Copiado';
       setTimeout(function () { b.innerHTML = old; }, 1600);
     });
   });
