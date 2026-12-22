@@ -25,6 +25,7 @@ User experience design process for Justiciano: verified AI-assisted labor rights
    - [7.1. Style Guide](#71-style-guide)
    - [7.2. High-Fi Views](#72-high-fi-views)
    - [7.3. Heuristic Evaluation](#73-heuristic-evaluation)
+   - [7.4. Corrected Views](#74-corrected-views)
 8. [Annex](#8-annex)
    - [8.1. AI Usage Log](#81-ai-usage-log)
 
@@ -211,7 +212,15 @@ Every view, with its mobile and desktop images, is described in the [views direc
 
 ### 7.3. Heuristic Evaluation
 
-Another course team inspected the design with Nielsen's heuristics and found twelve problems. Each one has a correction in the desktop views in Figma; the mobile views and the HTML prototype are pending. Read the [list of problems and corrections](surface/heuristic-evaluation/README.md).
+Another course team inspected the design with Nielsen's heuristics and found twelve problems. Each one has a correction in the [corrected views](#74-corrected-views); the HTML prototype still shows the previous design. Read the [list of problems and corrections](surface/heuristic-evaluation/README.md).
+
+### 7.4. Corrected Views
+
+The design after the evaluation is simpler: less text on each screen, shorter steps and one clear next action. It covers desktop and mobile.
+
+![My assistant after the corrections, on desktop](surface/corrected-views/desktop/assistant.png)
+
+See every corrected screen, including the mobile set in iPhone-style frames, in the [corrected views directory](surface/corrected-views/README.md), or try the [navigable desktop demo in Figma](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1).
 
 ## 8. Annex
 
