@@ -24,6 +24,7 @@ User experience design process for Justiciano: verified AI-assisted labor rights
 7. [Surface](#7-surface)
    - [7.1. Style Guide](#71-style-guide)
    - [7.2. High-Fi Views](#72-high-fi-views)
+   - [7.3. Heuristic Evaluation](#73-heuristic-evaluation)
 8. [Annex](#8-annex)
    - [8.1. AI Usage Log](#81-ai-usage-log)
 
@@ -207,6 +208,10 @@ The **Settlement analysis result** shows how Justiciano earns trust: amounts com
 ![Settlement analysis result on desktop](surface/views/desktop/settlement-result.png)
 
 Every view, with its mobile and desktop images, is described in the [views directory](surface/views/README.md).
+
+### 7.3. Heuristic Evaluation
+
+Another course team inspected the design with Nielsen's heuristics and found twelve problems. Each one has a correction in the desktop views in Figma; the mobile views and the HTML prototype are pending. Read the [list of problems and corrections](surface/heuristic-evaluation/README.md).
 
 ## 8. Annex
 
