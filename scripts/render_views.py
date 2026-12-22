@@ -2,7 +2,9 @@
 
 Writes the desktop set to surface/views/desktop/ (1440 px wide), the mobile
 set to surface/views/mobile/ (390 px wide) and a phone-frame overview of the
-mobile set to surface/views/mobile-gallery-iphone.png.
+mobile set to surface/views/mobile-gallery-iphone.png. It also renders the
+overview of the corrected mobile views, whose screens are Figma exports, to
+surface/corrected-views/corrected-mobile-gallery.png.
 Fonts load from Google Fonts, so the renderer needs network access.
 Set CHROMIUM_PATH to use a specific Chromium binary.
 """
@@ -14,6 +16,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 VIEWS = ROOT / "surface" / "views"
+CORRECTED = ROOT / "surface" / "corrected-views"
 
 DESKTOP = {"width": 1440, "height": 900}
 MOBILE = {"width": 390, "height": 844}
@@ -34,6 +37,8 @@ SHOTS += [
     ("mobile", "profile-clear", "profile.html", "?dialog=clear-dialog", MOBILE, False),
     ("mobile", "menu", "conversation.html", "?drawer=1", MOBILE, False),
 ]
+# (folder with mobile.html, output name)
+GALLERIES = [(VIEWS, "mobile-gallery-iphone.png"), (CORRECTED, "corrected-mobile-gallery.png")]
 
 
 def settle(page) -> None:
@@ -61,11 +66,13 @@ def main() -> None:
             else:
                 page.screenshot(path=str(out), full_page=full)
             page.close()
-        page = browser.new_page(viewport={"width": 2400, "height": 2200}, device_scale_factor=1)
-        page.goto((VIEWS / "mobile.html").as_uri())
-        settle(page)
-        page.wait_for_timeout(1500)
-        page.screenshot(path=str(VIEWS / "mobile-gallery-iphone.png"), full_page=True)
+        for folder, name in GALLERIES:
+            page = browser.new_page(viewport={"width": 2400, "height": 2200}, device_scale_factor=1)
+            page.goto((folder / "mobile.html").as_uri())
+            settle(page)
+            page.wait_for_timeout(1500)
+            page.screenshot(path=str(folder / name), full_page=True)
+            page.close()
         browser.close()
 
 
