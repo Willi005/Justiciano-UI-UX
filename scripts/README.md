@@ -47,7 +47,7 @@ Benchmark scripts do not generate or overwrite the Journey. Earlier copies were 
 
 ## Surface HD views
 
-`render_views.py` renders the [HD views](../surface/views/README.md) to PNG previews: the desktop set at 1440 px in `surface/views/desktop/`, the mobile set at 390 px in `surface/views/mobile/`, the delete and clear dialog states and the mobile menu state, and `surface/views/mobile-gallery-iphone.png`, the phone-frame overview built from `mobile.html`. Like the style guide renderer, it needs Playwright, Chromium and network access for Google Fonts, and it accepts `CHROMIUM_PATH`:
+`render_views.py` renders the [HD views](../surface/views/README.md) to PNG previews: the desktop set at 1440 px in `surface/views/desktop/`, the mobile set at 390 px in `surface/views/mobile/`, the delete and clear dialog states and the mobile menu state, and `surface/views/mobile-gallery-iphone.png`, the phone-frame overview built from `mobile.html`. It also renders `surface/corrected-views/corrected-mobile-gallery.png`, the same overview for the [corrected views](../surface/corrected-views/README.md); the screens in that folder are exported from Figma at 2x, not rendered by the script. Like the style guide renderer, it needs Playwright, Chromium and network access for Google Fonts, and it accepts `CHROMIUM_PATH`:
 
 ```bash
 .venv-artifacts/bin/python scripts/render_views.py
