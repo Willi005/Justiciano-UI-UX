@@ -36,7 +36,7 @@ The automatic covering is a design proposal: nothing is implemented yet. It prot
 We also reviewed the design ourselves and improved some aspects that were not in the evaluation. The main ones are:
 
 - Questions with a single answer use radio buttons instead of checkboxes.
-- Reading text is at least 14 px, and form fields have darker borders.
+- Reading text is at least 14 px, and form fields have darker borders. The [accessibility evaluation](../accessibility/README.md) has the measurements.
 - Legal terms such as *causal* and *feriado proporcional* were replaced with plain words in the chat answer.
 - The dismissal date is asked only once.
 - *My case* shows the days left to claim, and its main button leads to the next step.
