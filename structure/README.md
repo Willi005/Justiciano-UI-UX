@@ -40,7 +40,7 @@ The diagram used to show the Lo-Fi structure, with four open points. The [high-f
 
 | Lo-Fi open point | Resolution in the HD views |
 | --- | --- |
-| **Referral.** The conversation ended at the cited answer, and the referral was a dashed, proposed step. | The referral is a screen in the main flow, reached from the conversation, the settlement result and My assistant. |
+| **Referral.** The conversation ended at the cited answer, and the referral was a dashed, proposed step. | The referral is a screen in the main flow, reached from the settlement result and My case. On desktop, My assistant also links to it. In the settlement example, the conversation leads to the analysis first. |
 | **Medical leave.** None of the four topics was medical leave, so Benjamin's scenario had no entry point. | *Licencia médica* is one of the six topics on My assistant and opens a consultation in the main flow. |
 | **Names.** The landing page said *Your assistant* and *Start a consultation*, while the app said *My assistant* and *New consultation*. | One name per item: *Mi asistente* and *Iniciar una consulta*. |
 | **Assumed destinations.** *You're in control* and *Your personal space* had no destination. | *Tú tienes el control* opens the control section of Privacy and data, and the personal space became the work profile card. |

@@ -24,7 +24,7 @@ We checked the [settlement review](README.md) and the views it affects against t
 
 | # | Guideline | Judgement | Evidence |
 | --- | --- | --- | --- |
-| G7 | Support efficient invocation | **Complies** | The review starts with one button from [Conversation][conv], or from the *Finiquito* topic in [My assistant][assistant]. |
+| G7 | Support efficient invocation | **Complies** | The review starts with one button from [Conversation][conv], which the *Finiquito* topic in [My assistant][assistant] opens. |
 | G8 | Support efficient dismissal | **Complies** | The steps have a back button and *Guardar para después*, as in [Document 2][doc2] and [Your data][data]. The review is never required to keep asking questions. |
 | G9 | Support efficient correction | **Complies** | [Your data][data] lets the worker edit each value before the calculation, and [Referral][referral] has *Editar mi resumen*. |
 | G10 | Scope services when in doubt | **Complies** | With an unclear value it [asks][e2]. With an unreadable photo it [stops][e1]. Without a source it [does not answer][e4]. |
