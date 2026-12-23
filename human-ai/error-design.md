@@ -31,7 +31,7 @@ The images are exports of the Figma screens. The interface is in Spanish for Chi
 | <img src="../surface/corrected-views/mobile/settlement-document-2.png" alt="Preview of the settlement with the name, RUT and employer covered, and an option to cover another value" width="300"> |
 | The worker sees exactly what will be read, before it is read. |
 
-Figma: [E1][e1] · [E2][e2] · [E3][e3] · [E4][e4] · [E5][e5]
+Figma: [E1][e1], [E2][e2], [E3][e3], [E4][e4], [E5][e5]
 
 ## How uncertainty is shown
 
@@ -45,7 +45,7 @@ The [heuristic evaluation](../surface/heuristic-evaluation/README.md) (problem 1
 ## Limits
 
 - These screens exist for mobile only. On desktop the same content would use the layout of the matching corrected view.
-- They are part of the [mobile demo](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1). Each one also opens directly: [unreadable document](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3400&starting-point-node-id=224%3A3400&content-scaling=fixed&scaling=scale-down&hide-ui=1) · [value to confirm](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3450&starting-point-node-id=224%3A3450&content-scaling=fixed&scaling=scale-down&hide-ui=1) · [no differences](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3529&starting-point-node-id=224%3A3529&content-scaling=fixed&scaling=scale-down&hide-ui=1) · [no legal source](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3612&starting-point-node-id=224%3A3612&content-scaling=fixed&scaling=scale-down&hide-ui=1).
+- They are part of the [mobile demo](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1). Each one also opens directly: [unreadable document](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3400&starting-point-node-id=224%3A3400&content-scaling=fixed&scaling=scale-down&hide-ui=1) | [value to confirm](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3450&starting-point-node-id=224%3A3450&content-scaling=fixed&scaling=scale-down&hide-ui=1) | [no differences](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3529&starting-point-node-id=224%3A3529&content-scaling=fixed&scaling=scale-down&hide-ui=1) | [no legal source](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-3612&starting-point-node-id=224%3A3612&content-scaling=fixed&scaling=scale-down&hide-ui=1).
 - The system can also be wrong while being sure. The only defense against that case is the worker's own check in *Tus datos*, which the [evaluation plan](evaluation-plan.md) tests with a hidden error.
 
 [e1]: https://www.figma.com/design/SNEOfKfuUR2SSU99PG6IjP/?node-id=218-4064

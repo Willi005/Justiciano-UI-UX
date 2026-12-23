@@ -37,7 +37,7 @@ Write one row per decision. Use **Accepted** when the team kept a proposal after
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| Example | Corrected | A citation chip that read *Labor Directorate · Art. 177*. | Changed it to *Código del Trabajo · Art. 177*. | Article 177 belongs to the Labor Code, so the chip must name the right source to keep the answer verifiable. |
+| Example | Corrected | A citation chip that read *Labor Directorate, Art. 177*. | Changed it to *Código del Trabajo, Art. 177*. | Article 177 belongs to the Labor Code, so the chip must name the right source to keep the answer verifiable. |
 
 The example shows the format only. It is not counted as a decision.
 

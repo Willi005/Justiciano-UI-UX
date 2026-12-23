@@ -2,7 +2,7 @@
 
 The journey of **Joseph**, the [main persona](../../README.md#32-ux-personas): a warehouse worker who was dismissed and received a severance settlement he does not understand.
 
-[PDF version](customer-journey-joseph.pdf) · [UX persona](../../strategy/ux-personas/3.png)
+[PDF version](customer-journey-joseph.pdf) | [UX persona](../../strategy/ux-personas/3.png)
 
 [![Joseph's Customer Journey](customer-journey-joseph.png)](customer-journey-joseph.pdf)
 
@@ -25,7 +25,7 @@ The same stages are marked on the [navigation flow](../../structure/README.md) a
 
 ## Previous map
 
-In Milestone 1 the team mapped **William**, a cargo driver with unpaid overtime. The AI feature of Milestone 2 reviews settlements, which is Joseph's case, so the team replaced the map. The original files are kept without changes: [PDF](Customer%20Journey%20%C2%B7%20William.pdf) · [preview](william-milestone-1.png).
+In Milestone 1 the team mapped **William**, a cargo driver with unpaid overtime. The AI feature of Milestone 2 reviews settlements, which is Joseph's case, so the team replaced the map. The original files are kept without changes: [PDF](customer-journey-william.pdf) | [preview](william-milestone-1.png).
 
 ## Regenerate
 

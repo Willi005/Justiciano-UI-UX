@@ -146,11 +146,11 @@ Lo-Fi source: the HD views and the navigation flow; the prototype has no direct 
 
 | # | Before | Figma (AI) | Evidence to weigh | Question for the team |
 | --- | --- | --- | --- | --- |
-| 1 | HTML views linked by URLs. | Two prototype flows, *Justiciano · Escritorio* and *Justiciano · Móvil*, wired with the same routes as the HTML. | The navigation flow; the rubric's request for a navigable prototype. | Do the flows cover every path in the navigation flow? |
+| 1 | HTML views linked by URLs. | Two prototype flows, *Justiciano - Escritorio* and *Justiciano - Móvil*, wired with the same routes as the HTML. | The navigation flow; the rubric's request for a navigable prototype. | Do the flows cover every path in the navigation flow? |
 | 2 | Repeated sidebar and tab bar markup. | The sidebar and tab bar become component sets with variants, and each view uses instances. | Consistency and maintenance. After this change the instances lost their fixed position, which caused the scroll bug the team found. | Keep the components, given the bug they caused? |
 | 3 | HTML sticky header on Onboarding. | Figma cannot mark layers as sticky through the connector, so the dark toolbar and the header are fixed together; a manual step is given to use *Sticky*. | The team's test of the prototype; Figma's fixed-position limits. | Accept the approximation or apply the manual *Sticky* setting? |
 | 4 | Scroll behavior not specified. | Fixed: mobile header, tab bar and bottom actions; desktop sidebar and top bar. Scrolling: content, composer and notice. Extra space at the end of each mobile screen. | The team found the tab bar stuck mid-screen and the header floating; the fix was checked in the layer settings, not in the prototype player. | Has the team played each flow to confirm the fix? |
-| 5 | Delete dialog and mobile menu as interactive states in HTML. | Separate static frames (*Privacidad · Diálogo abierto*, *Mi asistente · Menú abierto*) plus overlays in the flow. | Reviewers can see states without navigating; duplicated frames can drift from the views. | Keep the static frames? |
+| 5 | Delete dialog and mobile menu as interactive states in HTML. | Separate static frames (*Privacidad - Diálogo abierto*, *Mi asistente - Menú abierto*) plus overlays in the flow. | Reviewers can see states without navigating; duplicated frames can drift from the views. | Keep the static frames? |
 | 6 | `privacy.html` line 110 has an English sentence. | The Figma file has the sentence in Spanish, so Figma and the repository differ. | The repository and the prototype should show the same content. | Which version is the source of truth? |
 
 ## Inconsistencies found while preparing this worksheet
