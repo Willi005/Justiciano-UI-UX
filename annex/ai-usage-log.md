@@ -238,17 +238,17 @@ The policy allows AI assistance only on the HD interfaces in Milestone 1. The te
 
 ## Milestone 2
 
-> **Status: partly reviewed.** The decisions of artifacts 11 and 12 were taken by the team during the work. The ones of artifacts 13 to 17 are marked **Proposed**: the text is a draft made with Claude, and it counts as a team decision only after the team confirms or changes it.
+> **Milestone 2: reviewed by the team.** The three members answered each decision in a form on December 22, 2026. The reasons of artifacts 13 to 17 are their answers, translated from Spanish and linked to their evidence with Claude, except decision 13.1, which was approved during the work. The text of the artifacts was drafted with Claude.
 
 | # | Artifact | Files | Tool | Declared by | Decisions |
 | --- | --- | --- | --- | --- | --- |
 | 11 | [Corrected desktop views](#11-corrected-desktop-views) | `surface/corrected-views/desktop/`, Figma page *Escritorio corregido* | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 4 |
 | 12 | [Corrected mobile views and demo](#12-corrected-mobile-views-and-demo) | `surface/corrected-views/mobile/`, Figma page *Móvil corregido*, desktop prototype | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 |
-| 13 | [AI feature and autonomy contract](#13-ai-feature-and-autonomy-contract) | `human-ai/README.md` | Claude (Claude Code) | Guillermo Salgado | 1, and 3 proposed |
-| 14 | [Error design and its screens](#14-error-design-and-its-screens) | `human-ai/error-design.md`, `human-ai/error-screens/` | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 proposed |
-| 15 | [HAI self-audit](#15-hai-self-audit) | `human-ai/hai-audit.md` | Claude (Claude Code) | Guillermo Salgado | 3 proposed |
-| 16 | [Accessibility evaluation](#16-accessibility-evaluation) | `surface/accessibility/README.md` | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 proposed |
-| 17 | [Evaluation plan](#17-evaluation-plan) | `human-ai/evaluation-plan.md` | Claude (Claude Code) | Guillermo Salgado | 3 proposed |
+| 13 | [AI feature and autonomy contract](#13-ai-feature-and-autonomy-contract) | `human-ai/README.md` | Claude (Claude Code) | Guillermo Salgado | 4 |
+| 14 | [Error design and its screens](#14-error-design-and-its-screens) | `human-ai/error-design.md`, `human-ai/error-screens/` | Claude (Claude Code) with the Figma connector | Benjamin Fonseca | 3 |
+| 15 | [HAI self-audit](#15-hai-self-audit) | `human-ai/hai-audit.md` | Claude (Claude Code) | Benjamin Fonseca | 3 |
+| 16 | [Accessibility evaluation](#16-accessibility-evaluation) | `surface/accessibility/README.md` | Claude (Claude Code) with the Figma connector | Jose Villablanca | 3 |
+| 17 | [Evaluation plan](#17-evaluation-plan) | `human-ai/evaluation-plan.md` | Claude (Claude Code) | Guillermo Salgado | 3 |
 
 All of them were made on December 22, 2026. The heuristic evaluation report was written by the reviewing team. Claude helped to turn it into the [table of problems and corrections](../surface/heuristic-evaluation/README.md).
 
@@ -270,7 +270,7 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
 | 1 | Accepted | Remove the side menu on mobile, because it repeated the tabs at the bottom. | Kept a single navigation. | The team asked for a mobile app that is simple to use, and repeated options add load (problem 5). |
-| 2 | Accepted | The main action fixed at the bottom of each screen, and an *Aa* button for text size and contrast. | Kept it after seeing the screens. | It solves problem 7 (no way back) and the accessibility gap declared in [Milestone 1](#1-style-guide). |
+| 2 | Accepted | The main action fixed at the bottom of each screen, and an *Aa* button for text size and contrast. | Kept both. The team asked to confirm that the *Aa* button was not missing, and it is in the 20 mobile screens. | It solves problem 7 (no way back) and the accessibility gap declared in [Milestone 1](#1-style-guide). |
 | 3 | Accepted | For the demo, a fixed sidebar, a top bar that stretches and centered content. | Kept it as the navigable version. | The team had seen the previous prototype stick to the left or leave black bands on a monitor. |
 
 ### 13. AI feature and autonomy contract
@@ -280,9 +280,9 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
 | 1 | Accepted | Use the settlement review as the only AI feature. | Kept it. | It is the representative user story and the flow with the most complete screens. |
-| 2 | Proposed | Leave the amounts to fixed rules and use AI only to read and explain. | Keep it. | A wrong figure looks the same as a right one, and Joseph decides with it. |
-| 3 | Proposed | Say openly that the journey is William's and that using it for Joseph is an assumption. | Keep it, instead of drawing a new map that nobody researched. | The research must not be made up to fit the feature. |
-| 4 | Proposed | Never let the app say that a settlement is correct. | Keep it, even if the answer feels less helpful. | The worker cannot notice this error before signing. |
+| 2 | Accepted | Leave the amounts to fixed rules and use AI only to read and explain. | Kept it. | The amounts must come from rules we can check, because Joseph cannot tell an invented figure from a correct one. |
+| 3 | Accepted | Say openly that the journey is William's and that using it for Joseph is an assumption. | Kept it, and left the map as it is. | We prefer to declare the assumption rather than present as researched a journey we did not study. |
+| 4 | Accepted | Never let the app say that a settlement is correct. | Kept it, even if the answer feels less helpful. | The app reviews only a part. Saying that everything is correct could lead someone to sign with an error we did not see. |
 
 ### 14. Error design and its screens
 
@@ -290,9 +290,9 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | Proposed | Block the review until the doubtful value is chosen, with no option preselected. | Keep the block, although it adds a step. | A default would be accepted without reading, and every amount depends on the salary. |
-| 2 | Proposed | Show *No encontramos diferencias* in gray and not in green. | Keep it. | Green already means *correct* in other views, and here it would invite the worker to sign. |
-| 3 | Proposed | Answer *Prefiero no adivinar* when there is no legal source. | Keep it, and offer to save the question for the consultation. | The brief asks to state the limits and to make the referral part of the journey. |
+| 1 | Accepted | Block the review until the doubtful value is chosen, with no option preselected. | Kept the block, although it adds a step. | One more step costs little compared with calculating everything on a salary that was read wrong. |
+| 2 | Corrected | Show *No encontramos diferencias* in gray and not in green. | Kept the gray, and added what was reviewed and what was not next to each other. | Color alone does not explain the limit. |
+| 3 | Corrected | Answer *Prefiero no adivinar* when there is no legal source. | Kept the answer and the referral. The question is saved only on the device, and only if the person asks for it. | It follows the rule of [case tracking](#7-case-tracking) (decision 3): something is kept only if the worker asks for it. |
 
 ### 15. HAI self-audit
 
@@ -300,9 +300,9 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | Proposed | Mark G18 as *does not comply*, and five guidelines as partial. | Keep the judgements without softening them. | An audit where everything complies would not help to improve the design. |
-| 2 | Proposed | Mark G13 as *not applicable* because we chose not to learn from users. | Keep it. | William fears retaliation, and learning would need to keep his data. |
-| 3 | Proposed | Put the warning about signing without a reservation first in the list of fixes. | Keep that order. | It is the gap with the highest cost, and signing cannot be undone. |
+| 1 | Accepted | Mark G18 as *does not comply*, and five guidelines as partial. | Kept the judgements without softening them. | The results show what is missing and give us a concrete list of improvements. |
+| 2 | Accepted | Mark G13 as *not applicable* because we chose not to learn from users. | Kept it. | Not learning from the user is a privacy decision, because William fears retaliation. |
+| 3 | Accepted | Put the warning about signing without a reservation first in the list of fixes. | Kept that order. | It goes first because signing without a reservation can cost money that is very hard to recover later. |
 
 ### 16. Accessibility evaluation
 
@@ -310,9 +310,9 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | Proposed | Darken the borders of the mobile form fields. | Keep the change. | They measured 2.05:1, under the 3:1 minimum. |
-| 2 | Proposed | Count Saturdays in the days left to claim: 40 instead of 44. | Keep the correction. | The Labor Directorate [counts Monday to Saturday](https://dt.gob.cl/portal/1628/w3-article-60507.html). Four extra days could make a worker miss the deadline. |
-| 3 | Proposed | Declare the keyboard and screen reader criteria as pending. | Keep them pending. | They cannot be tested in a design without code. |
+| 1 | Accepted | Darken the borders of the mobile form fields. | Kept the change. | The border did not reach the minimum contrast (2.05:1 against 3:1), and it was hard to see where to write. |
+| 2 | Accepted | Count Saturdays in the days left to claim: 40 instead of 44. | Kept the correction. | Saturday counts as a business day ([Labor Directorate](https://dt.gob.cl/portal/1628/w3-article-60507.html)), and showing extra days could make someone miss the deadline. |
+| 3 | Accepted | Declare the keyboard and screen reader criteria as pending. | Kept them pending. | We cannot mark as passed tests that we have not done. |
 
 ### 17. Evaluation plan
 
@@ -320,6 +320,6 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | Proposed | Hide a wrong value on purpose, and explain it at the end. | Keep it. | It is the only way to see whether people check the data. Explaining it afterwards protects the participant. |
-| 2 | Proposed | Reuse completion, efficiency and SEQ from the reviewers' report. | Keep them, and add error detection and false reassurance. | The first three measure the interface, not the trust in the AI. |
-| 3 | Proposed | Publish the plan without results. | Keep it as a plan until sessions are run. | Results that did not happen cannot be reported. |
+| 1 | Accepted | Hide a wrong value on purpose, and explain it at the end. | Kept it. | The error shows whether the person checks. We explain it at the end so that nobody leaves with false information. |
+| 2 | Accepted | Reuse completion, efficiency and SEQ from the reviewers' report. | Kept them, and added error detection and false reassurance. | The three measure the use, and the two new ones let us evaluate the trust in the AI. |
+| 3 | Accepted | Publish the plan without results. | Kept it as a plan until sessions are run. | We publish only the plan because there are no sessions or results yet. |
