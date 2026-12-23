@@ -1,6 +1,6 @@
 # Navigation flow
 
-Structure of **Justiciano**, drawn from the [high-fidelity views](../surface/views/README.md). The diagram covers every screen in the [scope delimitation](../README.md#41-scope-delimitation): the main flow, the two secondary flows and the two supporting views. It shows how the screens connect, which steps each one contains, and which stage of William's [Customer Journey](../scope/customer-journey/README.md#journey-stages-and-hd-screens) each screen serves. It is a proposal for the team to validate, not a tested flow.
+Structure of **Justiciano**, drawn from the [final views](../surface/corrected-views/README.md). The diagram covers every screen in the [scope delimitation](../README.md#41-scope-delimitation): the main flow, the two secondary flows and the two supporting views. It shows how the screens connect, which steps each one contains, and which stage of Joseph's [Customer Journey](../scope/customer-journey/README.md#journey-stages-and-final-screens) each screen serves. It is a proposal for the team to validate, not a tested flow.
 
 ![Navigation flow of Justiciano](navigation-flow.png)
 
@@ -15,7 +15,6 @@ The [SVG version](navigation-flow.svg) scales without loss.
 | Pink | A step or action inside a screen. |
 | Blue outlined pill | The Customer Journey stage that the screen serves. |
 | Gray caption above a column | The flow the column belongs to, as defined in the scope delimitation. |
-| Dashed arrow | An optional shortcut offered inside a screen. |
 
 The line between the four sections is the tab bar on mobile and the sidebar on desktop, which link them on every app screen. Each chain reads from top to bottom in the order the views suggest.
 
@@ -30,11 +29,10 @@ The line between the four sections is the tab bar on mobile and the sidebar on d
 
 ## Connections between flows
 
-- **Finiquito topic.** On My assistant, the *Finiquito* card opens the settlement analysis instead of a consultation. The other topics, including *Licencia médica* (medical leave) and *Horas extra* (overtime), open a conversation in the main flow.
-- **Analyze my settlement.** The conversation offers *Analizar mi finiquito* when the worker is unsure about the amounts. It is drawn dashed because it is optional.
+- **Topics.** On My assistant, every topic opens a conversation in the main flow, including *Finiquito*, *Licencia médica* (medical leave) and *Horas extra* (overtime).
+- **Analyze my settlement.** The *Finiquito* conversation offers *Analizar mi finiquito*, which opens the settlement analysis.
 - **Take it to the Labor Directorate.** The settlement result joins the main flow at the referral with *Llevar a la Dirección del Trabajo*.
 - **Track my case.** Both the referral (*Seguir mi caso*) and the settlement result (*Guardar resumen del caso*) open case tracking in the My case tab.
-- **Direct referral.** *Hablar con la Dirección del Trabajo* on My assistant also opens the referral. The diagram leaves this shortcut out to keep the main flow readable.
 
 ## Open points
 
