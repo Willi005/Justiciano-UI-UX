@@ -18,15 +18,15 @@ The main README's cover preview is rendered from the report PDF with Poppler. Re
 pdftoppm -f 1 -l 1 -png -singlefile -scale-to 1600 strategy/benchmark/benchmark.pdf strategy/benchmark/report-cover
 ```
 
-## Definitive Customer Journey
+## Customer Journey
 
-The [Customer Journey · William PDF](../scope/customer-journey/Customer%20Journey%20%C2%B7%20William.pdf) is the user's definitive submission and is preserved without modification. Generate its GitHub preview with Poppler from the repository root:
+`render_customer_journey.py` draws [Joseph's Customer Journey](../scope/customer-journey/README.md) from the actions, emotions and rows listed in the script. It needs Chromium, Poppler and network access for the Poppins font. Set `CHROMIUM_PATH` if Chromium has another name:
 
 ```bash
-pdftoppm -png -singlefile -scale-to 2800 'scope/customer-journey/Customer Journey · William.pdf' scope/customer-journey/definitive
+python3 scripts/render_customer_journey.py
 ```
 
-Benchmark scripts do not generate or overwrite the Journey. Earlier copies were removed from the current submission and remain recoverable in Git. [Submission description](../scope/customer-journey/README.md).
+The map of Milestone 1 is preserved without modification. Its preview was rendered from the PDF with Poppler.
 
 ## Navigation flow
 

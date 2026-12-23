@@ -12,7 +12,7 @@ The [heuristic evaluation](../surface/heuristic-evaluation/README.md) reviewed t
 | Q2 | Do they understand that the result is an estimate? | G2 in the [audit](hai-audit.md) |
 | Q3 | When no difference is found, do they think the settlement is correct? | [E3](error-design.md#error-matrix) |
 | Q4 | Do they feel that the decision is theirs? | [Autonomy contract](README.md#autonomy-contract) |
-| Q5 | Is checking the rule and the limits a critical moment for them, as it is in William's journey? | [Justification](README.md#the-journey-moment-verification) |
+| Q5 | Is checking the amounts before signing the critical moment for them, as our [journey](../scope/customer-journey/README.md) proposes? | [Justification](README.md#the-journey-moment-verification) |
 
 ## Method: Wizard of Oz
 

@@ -36,21 +36,21 @@ FLOWS = {
 }
 
 # Each chain reads top to bottom from its first row: (row, label, fill, journey stage or None).
-# Labels follow the HD views; stages follow William's Customer Journey.
+# Labels follow the HD views; stages follow Joseph's Customer Journey.
 CHAINS = {
     'main': [
         (0, 'My assistant', SCREEN, 'Search'),
         (1, 'Choose a topic or ask', STEP, None),
-        (2, 'Conversation', SCREEN, 'Verification'),
+        (2, 'Conversation', SCREEN, None),
         (3, 'Read the cited answer', STEP, None),
-        (4, 'Check confidence and limits', STEP, None),
+        (4, 'Check sources and limits', STEP, None),
         (5, 'Referral to the Labor Dir.', SCREEN, 'Guidance'),
         (6, 'Review the case summary', STEP, None),
         (7, 'Gather documents, pick channel', STEP, None),
         (8, 'Start tracking my case', STEP, None),
     ],
     'settlement': [
-        (0, 'Settlement: document', SCREEN, None),
+        (0, 'Settlement: document', SCREEN, 'Verification'),
         (1, 'Settlement: your data', SCREEN, None),
         (2, 'Settlement: result', SCREEN, None),
         (3, 'Compare offered and possible', STEP, None),
@@ -64,7 +64,7 @@ CHAINS = {
         (11, 'Update status or reminder', STEP, None),
     ],
     'profile': [
-        (0, 'Work history form', SCREEN, 'Verification'),
+        (0, 'Work history form', SCREEN, None),
         (1, 'Fill in the sections', STEP, None),
         (2, 'Save or clear the profile', STEP, None),
     ],
@@ -103,10 +103,9 @@ def stage_tag(left, top, label):
             + text(left + width / 2, top - 10.5, label, size=12.5, weight='600', fill=STAGE))
 
 
-def connector(path, arrow=True, dashed=False):
+def connector(path, arrow=True):
     marker = ' marker-end="url(#arrow)"' if arrow else ''
-    dash = ' stroke-dasharray="6 4"' if dashed else ''
-    return f'<path d="{path}" fill="none" stroke="{LINE}" stroke-width="2"{dash}{marker}/>'
+    return f'<path d="{path}" fill="none" stroke="{LINE}" stroke-width="2"{marker}/>'
 
 
 def legend(top):
@@ -165,15 +164,10 @@ def build_svg():
                 parts.append(connector(f'M{center} {top_of(row) + BOX_HEIGHT} V{top_of(row) + ROW}'))
 
     main, settle, case = COLUMNS['main'], COLUMNS['settlement'], COLUMNS['case']
-    # The Finiquito topic opens the settlement analysis.
-    parts.append(connector(f'M{main + half} {middle_of(1)} H{main + half + 20} Q{main + half + 34} {middle_of(1)} '
-                           f'{main + half + 34} {middle_of(1) - 14} V{middle_of(0) + 14} Q{main + half + 34} {middle_of(0)} '
-                           f'{main + half + 48} {middle_of(0)} H{settle - half}'))
-    parts.append(text(main + half + 40, middle_of(0) - 30, 'Finiquito topic', size=12.5, weight='400', fill=MUTED))
-    # The conversation offers "Analizar mi finiquito" when the worker doubts the amounts.
+    # The conversation offers "Analizar mi finiquito" to compare the amounts.
     parts.append(connector(f'M{main + half} {middle_of(2)} H{main + half + 48} Q{main + half + 62} {middle_of(2)} '
                            f'{main + half + 62} {middle_of(2) - 14} V{middle_of(0) + 14} Q{main + half + 62} {middle_of(0)} '
-                           f'{main + half + 76} {middle_of(0)}', arrow=False, dashed=True))
+                           f'{main + half + 76} {middle_of(0)} H{settle - half}'))
     parts.append(text(main + half + 72, middle_of(2) - 8, 'Analyze my settlement', size=12.5, weight='400', fill=MUTED,
                       anchor='start'))
     # "Llevar a la Dirección del Trabajo" joins the main flow at the referral.
