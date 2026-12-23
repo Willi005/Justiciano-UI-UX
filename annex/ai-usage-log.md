@@ -1,18 +1,22 @@
-# AI Usage Log: Milestone 1
+# AI Usage Log
 
-Declaration of the generative AI assistance used in Milestone 1, as the course AI policy requires. The **Designer** consolidates and keeps this log up to date, and each team member declares the assistance used in the artifacts they produced.
+Declaration of the generative AI assistance used in the project, as the course AI policy requires. The **Designer** consolidates and keeps this log up to date, and each team member declares the assistance used in the artifacts they produced.
 
-> **Status: reviewed by the team.** The decisions below were discussed from the candidates in the [AI Decision Worksheet](ai-decision-worksheet.md). The wording of the rows was drafted with Claude from that discussion, which this log declares as one more use of AI. Each team member reviewed the rows of the artifacts they declare. The corrections applied to the HTML views are listed in [Follow-up of the corrections](#follow-up-of-the-corrections).
+This log has two parts: [Milestone 1](#summary) and [Milestone 2](#milestone-2).
+
+> **Milestone 1: reviewed by the team.** The decisions of artifacts 1 to 10 were discussed from the candidates in the [AI Decision Worksheet](ai-decision-worksheet.md). The wording of the rows was drafted with Claude from that discussion, which this log declares as one more use of AI. Each team member reviewed the rows of the artifacts they declare. The corrections applied to the HTML views are listed in [Follow-up of the corrections](#follow-up-of-the-corrections).
 
 ## Policy
 
-The course rules for Milestone 1 are:
+The course rules are:
 
 1. **Mandatory declaration.** Every artifact with AI assistance is listed with its tool and its prompt or general instruction.
 2. **Decision trace.** For each assisted artifact, the team documents what it accepted, what it corrected and why, with **at least three justified decisions per artifact**. An artifact generated and accepted without documented judgment is evaluated as not done by the team.
-3. **Milestone restriction.** In Milestone 1, AI may only assist the iteration of the **HD interfaces**. Research, personas, canvas, flows and low-fi are the team's own production.
+3. **Milestone restriction.** In Milestone 1, AI may only assist the iteration of the **HD interfaces**. Research, personas, canvas, flows and low-fi are the team's own production. In Milestone 2, AI is also the object of the design.
 
 ## Summary
+
+Artifacts of Milestone 1. The ones of Milestone 2 have [their own summary](#milestone-2).
 
 | # | Artifact | Files | Tool | Declared by | Decisions |
 | --- | --- | --- | --- | --- | --- |
@@ -231,3 +235,91 @@ The policy allows AI assistance only on the HD interfaces in Milestone 1. The te
 | Paper sketches | Skeleton | No. Drawn by hand by the team. |
 | Low-fi wireframes | Skeleton | No. Produced by the team without AI. |
 | Repository documentation (README files) | All | Yes. Claude helped create the sections; the team wrote the content of the repository, except the sections Claude drafted for this milestone (roles, techniques-to-Garrett layers and the views README), which the team reviewed. |
+
+## Milestone 2
+
+> **Status: partly reviewed.** The decisions of artifacts 11 and 12 were taken by the team during the work. The ones of artifacts 13 to 17 are marked **Proposed**: the text is a draft made with Claude, and it counts as a team decision only after the team confirms or changes it.
+
+| # | Artifact | Files | Tool | Declared by | Decisions |
+| --- | --- | --- | --- | --- | --- |
+| 11 | [Corrected desktop views](#11-corrected-desktop-views) | `surface/corrected-views/desktop/`, Figma page *Escritorio corregido* | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 4 |
+| 12 | [Corrected mobile views and demo](#12-corrected-mobile-views-and-demo) | `surface/corrected-views/mobile/`, Figma page *Móvil corregido*, desktop prototype | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 |
+| 13 | [AI feature and autonomy contract](#13-ai-feature-and-autonomy-contract) | `human-ai/README.md` | Claude (Claude Code) | Guillermo Salgado | 1, and 3 proposed |
+| 14 | [Error design and its screens](#14-error-design-and-its-screens) | `human-ai/error-design.md`, `human-ai/error-screens/` | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 proposed |
+| 15 | [HAI self-audit](#15-hai-self-audit) | `human-ai/hai-audit.md` | Claude (Claude Code) | Guillermo Salgado | 3 proposed |
+| 16 | [Accessibility evaluation](#16-accessibility-evaluation) | `surface/accessibility/README.md` | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 proposed |
+| 17 | [Evaluation plan](#17-evaluation-plan) | `human-ai/evaluation-plan.md` | Claude (Claude Code) | Guillermo Salgado | 3 proposed |
+
+All of them were made on December 22, 2026. The heuristic evaluation report was written by the reviewing team. Claude helped to turn it into the [table of problems and corrections](../surface/heuristic-evaluation/README.md).
+
+### 11. Corrected desktop views
+
+**Prompt summary:** analyze the heuristic evaluation, look for our own mistakes, and correct all the views on a new Figma page.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Corrected | A first version of the main view that was rebuilt and lost visual quality. | Work on copies of the original views and keep their composition, colors and components. | The evaluation asked to correct problems, not to change the identity defined in the [style guide](../surface/style-guide/README.md). |
+| 2 | Corrected | A *Conversación* view with suggested questions, *¿te sirvió?* buttons and a notice about the RUT. | Removed the three, and the RUT is handled in the background. | The view was still overloaded, which is problem 5 of the evaluation (criticality 7). The cost is a lost feedback channel, recorded in [G15 of the audit](../human-ai/hai-audit.md#over-time). |
+| 3 | Rejected | A *Recomendado* label and a blue background on *Consultar antes de firmar*. | Removed both, so the three options look the same. | It repeated a proposal already rejected in [Milestone 1](#5-settlement-analysis): a recommended option reads as legal advice. |
+| 4 | Accepted | Four extra processes for dismissal, overtime, medical leave and contract. | Kept them in Figma as exploration, outside the product and this repository. | The course limits the scope to one main flow and two secondary ones ([4.1](../README.md#41-scope-delimitation)). |
+
+### 12. Corrected mobile views and demo
+
+**Prompt summary:** design the mobile app only for the settlement flow, simple and consistent with desktop. Then build a responsive desktop demo.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Corrected | Mobile versions for all the processes explored on desktop. | Designed only the settlement flow. | One complete flow is easier to understand and to evaluate, and it is the [representative user story](../docs/project-brief.md#representative-user-story). |
+| 2 | Accepted | A layout of its own for mobile: main action at the bottom, tab bar and the *Aa* button. | Kept it after seeing the screens. | It solves problem 7 (no way back) and the accessibility gap declared in [Milestone 1](#1-style-guide). |
+| 3 | Accepted | A desktop demo that adapts to the width of the window. | Kept it as the navigable version. | The original prototype still shows the design before the evaluation. |
+
+### 13. AI feature and autonomy contract
+
+**Prompt summary:** choose one bounded AI feature, justify it from the personas and the journey, and define what it does alone and what it never does.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Accepted | Use the settlement review as the only AI feature. | Kept it. | It is the representative user story and the flow with the most complete screens. |
+| 2 | Proposed | Leave the amounts to fixed rules and use AI only to read and explain. | Keep it. | A wrong figure looks the same as a right one, and Joseph decides with it. |
+| 3 | Proposed | Say openly that the journey is William's and that using it for Joseph is an assumption. | Keep it, instead of drawing a new map that nobody researched. | The research must not be made up to fit the feature. |
+| 4 | Proposed | Never let the app say that a settlement is correct. | Keep it, even if the answer feels less helpful. | The worker cannot notice this error before signing. |
+
+### 14. Error design and its screens
+
+**Prompt summary:** design the errors the AI can make, their cost and their screens, starting from the corrected mobile views.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Proposed | Block the review until the doubtful value is chosen, with no option preselected. | Keep the block, although it adds a step. | A default would be accepted without reading, and every amount depends on the salary. |
+| 2 | Proposed | Show *No encontramos diferencias* in gray and not in green. | Keep it. | Green already means *correct* in other views, and here it would invite the worker to sign. |
+| 3 | Proposed | Answer *Prefiero no adivinar* when there is no legal source. | Keep it, and offer to save the question for the consultation. | The brief asks to state the limits and to make the referral part of the journey. |
+
+### 15. HAI self-audit
+
+**Prompt summary:** evaluate our own design with the 18 guidelines, with visible evidence for each judgement.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Proposed | Mark G18 as *does not comply*, and five guidelines as partial. | Keep the judgements without softening them. | An audit where everything complies would not help to improve the design. |
+| 2 | Proposed | Mark G13 as *not applicable* because we chose not to learn from users. | Keep it. | William fears retaliation, and learning would need to keep his data. |
+| 3 | Proposed | Put the warning about signing without a reservation first in the list of fixes. | Keep that order. | It is the gap with the highest cost, and signing cannot be undone. |
+
+### 16. Accessibility evaluation
+
+**Prompt summary:** measure contrast, text size and touch targets in all the corrected views, and fix what can be fixed.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Proposed | Darken the borders of the mobile form fields. | Keep the change. | They measured 2.05:1, under the 3:1 minimum. |
+| 2 | Proposed | Count Saturdays in the days left to claim: 40 instead of 44. | Keep the correction. | The Labor Directorate [counts Monday to Saturday](https://dt.gob.cl/portal/1628/w3-article-60507.html). Four extra days could make a worker miss the deadline. |
+| 3 | Proposed | Declare the keyboard and screen reader criteria as pending. | Keep them pending. | They cannot be tested in a design without code. |
+
+### 17. Evaluation plan
+
+**Prompt summary:** plan how to test the AI behavior with users through a Wizard of Oz simulation.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Proposed | Hide a wrong value on purpose, and explain it at the end. | Keep it. | It is the only way to see whether people check the data. Explaining it afterwards protects the participant. |
+| 2 | Proposed | Reuse completion, efficiency and SEQ from the reviewers' report. | Keep them, and add error detection and false reassurance. | The first three measure the interface, not the trust in the AI. |
+| 3 | Proposed | Publish the plan without results. | Keep it as a plan until sessions are run. | Results that did not happen cannot be reported. |
