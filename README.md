@@ -8,6 +8,7 @@ User experience design process for Justiciano: verified AI-assisted labor rights
    - [1.1. The Problem](#11-the-problem)
    - [1.2. Our Solution](#12-our-solution)
    - [1.3. Process and UX Elements](#13-process-and-ux-elements)
+   - [1.4. Changes since Milestone 1](#14-changes-since-milestone-1)
 2. [Team & Roles](#2-team--roles)
 3. [Strategy](#3-strategy)
    - [3.1. Value Proposition Canvas](#31-value-proposition-canvas)
@@ -26,8 +27,15 @@ User experience design process for Justiciano: verified AI-assisted labor rights
    - [7.2. High-Fi Views](#72-high-fi-views)
    - [7.3. Heuristic Evaluation](#73-heuristic-evaluation)
    - [7.4. Corrected Views](#74-corrected-views)
-8. [Annex](#8-annex)
-   - [8.1. AI Usage Log](#81-ai-usage-log)
+   - [7.5. Accessibility](#75-accessibility)
+8. [Human-AI Layer](#8-human-ai-layer)
+   - [8.1. The AI Feature](#81-the-ai-feature)
+   - [8.2. Errors and Uncertainty](#82-errors-and-uncertainty)
+   - [8.3. Autonomy Contract](#83-autonomy-contract)
+   - [8.4. HAI Self-Audit](#84-hai-self-audit)
+   - [8.5. Evaluation Plan](#85-evaluation-plan)
+9. [Annex](#9-annex)
+   - [9.1. AI Usage Log](#91-ai-usage-log)
 
 ## 1. Introduction
 
@@ -41,7 +49,7 @@ The representative scenario is a worker who receives a severance settlement they
 
 **Justiciano** is an assistant concept that explains labor rights in plain language, cites the applicable rules, communicates uncertainty and its own limits, and guides people to the Labor Directorate when their case requires official assistance. Workers can start from a topic or a free-text question without creating a profile or sharing an ID number.
 
-The assistant is a design concept: this repository documents the process, from research to low-fidelity wireframes and a navigable high-fidelity prototype, and nothing is implemented yet.
+The assistant is a design concept: this repository documents the process, from research to low-fidelity wireframes, a navigable high-fidelity prototype and the [design of its AI behavior](#8-human-ai-layer). Nothing is implemented yet.
 
 ### 1.3. Process and UX Elements
 
@@ -59,6 +67,25 @@ Each technique belongs to one layer of Garrett's Elements of User Experience, an
 | Low-Fi wireframes | Skeleton | Interface, navigation and information design of each screen without visual style. | [6.2](#62-low-fi-wireframes) |
 | Style guide | Surface | Visual design: color, typography and components. | [7.1](#71-style-guide) |
 | High-Fi views | Surface | The final sensory design of each in-scope screen, as a navigable prototype. | [7.2](#72-high-fi-views) |
+| Heuristic and accessibility evaluation | Surface | Finds the problems of the finished screens, which are then corrected. | [7.3](#73-heuristic-evaluation), [7.5](#75-accessibility) |
+
+### 1.4. Changes since Milestone 1
+
+Another course team evaluated the design in a cross-review. The comments we received on Milestone 1 pointed to the same problems, so both are answered together.
+
+| What was observed | What changed | Where |
+| --- | --- | --- |
+| Too much text and long screens | Shorter copy, a three-step form and collapsible sections | [Problems 1, 2, 4 and 5](surface/heuristic-evaluation/README.md#problems-and-corrections) |
+| No way back, and unclear location | Back button, breadcrumbs and one menu for all views | [Problems 7 and 12](surface/heuristic-evaluation/README.md#problems-and-corrections) |
+| A *high confidence* level that contradicted the warnings | The levels were replaced with plain statements of what is not known | [Problem 10](surface/heuristic-evaluation/README.md#problems-and-corrections), [uncertainty rules](human-ai/error-design.md#how-uncertainty-is-shown) |
+| Personal data asked for and forbidden at the same time | Names and RUT are covered before the document is read | [Problem 11](surface/heuristic-evaluation/README.md#problems-and-corrections) |
+| Colors and labels that could be misread | One color per meaning, always with text, and no labels that look like buttons | [Problems 3, 6, 8 and 9](surface/heuristic-evaluation/README.md#problems-and-corrections) |
+
+We also corrected three points that we found ourselves:
+
+- **Text size and contrast on mobile.** Milestone 1 declared this gap. The *Aa* button now solves it. See the [accessibility evaluation](surface/accessibility/README.md).
+- **Days left to claim.** The example showed 44 business days because it did not count Saturdays. The Labor Directorate [counts Monday to Saturday](https://dt.gob.cl/portal/1628/w3-article-60507.html), so the corrected views show 40.
+- **Team roles and persona sources.** Both were pending in this README and are now stated in sections [2](#2-team--roles) and [3.2](#32-ux-personas).
 
 ## 2. Team & Roles
 
@@ -66,10 +93,8 @@ Each technique belongs to one layer of Garrett's Elements of User Experience, an
 | --- | --- | --- |
 | Jaime Ignacio Diaz | Instructor | Course instructor. |
 | Guillermo Salgado | Project Manager (*Jefe de Proyecto*) | Leads the project, coordinates visits, and is responsible for presentations, team cohesion and overall planning. |
-| *To do (team): Benjamin Fonseca or Jose Villablanca* | Analyst (*Analista*) | Runs the interviews, takes the notes and conceptualizes the users' needs. |
-| *To do (team): Benjamin Fonseca or Jose Villablanca* | Designer (*Diseñador*) | Produces the formal deliverable models and consolidates the [AI Usage Log](annex/ai-usage-log.md). |
-
-The course requires these three roles. Guillermo Salgado was listed as team leader, which corresponds to the Project Manager role; the team still has to assign the Analyst and Designer roles.
+| Jose Villablanca | Analyst (*Analista*) | Runs the interviews, takes the notes and conceptualizes the users' needs. |
+| Benjamin Fonseca | Designer (*Diseñador*) | Produces the formal deliverable models and consolidates the [AI Usage Log](annex/ai-usage-log.md). |
 
 ## 3. Strategy
 
@@ -85,7 +110,7 @@ We mapped workers' jobs, pains, and desired gains to the product's proposed feat
 
 We created three personas to describe distinct labor rights situations and the information each worker needs. Their goals and frustrations frame the language, trust cues, and referral paths the interface must support.
 
-**Data sources.** *To do (team): state the data each persona is based on, such as the number and profile of the people interviewed or surveyed, the dates, and the public sources used for the scenarios.* The course requires personas based on collected data, so this line should name real sources and not be left empty.
+**Data sources.** The personas are fictional profiles that the team created in the class workshop, based on the kind of worker who could use the product. They are not based on interviews or surveys, so their needs are hypotheses. The [evaluation plan](human-ai/evaluation-plan.md) is the first step to test them with real people.
 
 | Persona | Situation | Main need |
 | --- | --- | --- |
@@ -140,7 +165,7 @@ Three screens support these flows without being flows of their own. **Onboarding
 | Legal representation, lawyers or live human chat | The brief asks to separate general guidance from legal advice. The referral points to the Labor Directorate and the Legal Aid Corporation (CAJ) instead. |
 | Dedicated flows for medical leave appeals, overtime calculation or other topics | Each would add a flow beyond the course limit of two secondary flows. They are covered as consultations in the main flow, and the settlement analysis was chosen because it is the representative user story. |
 | Referral to authorities other than the Labor Directorate, such as SUSESO or COMPIN for medical leave | The Labor Directorate is the authority in William's journey and the brief. Other authorities would need their own channels and requirements. |
-| Real document reading, calendar reminders and notifications | They depend on implementation and integrations, which Milestone 1 does not cover. The prototype shows them with sample content. |
+| Real document reading, calendar reminders and notifications | They depend on implementation and integrations, which this design project does not cover. The prototype shows them with sample content, and the [Human-AI layer](human-ai/README.md) defines how they should behave. |
 | Employer or HR features | The product is designed for workers; employers have different needs and incentives. |
 
 The [navigation flow](structure/README.md) draws every screen in scope, labeled by flow.
@@ -222,13 +247,55 @@ The design after the evaluation is simpler: less text on each screen, shorter st
 
 See every corrected screen, including the mobile set in iPhone-style frames, in the [corrected views directory](surface/corrected-views/README.md), or try the [navigable desktop demo in Figma](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1).
 
-## 8. Annex
+### 7.5. Accessibility
+
+We measured contrast, text size and touch targets in the 34 corrected screens. All text passes the AA contrast level. The review also found a weak border in the mobile form fields, now fixed, and three open points. Tests with a keyboard and a screen reader need a coded version. Read the [accessibility evaluation](surface/accessibility/README.md).
+
+## 8. Human-AI Layer
+
+Deliverables are in [`human-ai/`](human-ai/).
+
+### 8.1. The AI Feature
+
+Justiciano has one AI feature: **settlement review**. It reads the settlement, asks the worker to confirm the data, and shows what could be missing. AI reads and explains. Fixed rules calculate the amounts, so the AI never produces a figure.
+
+It serves [Joseph](#joseph), who does not know whether his settlement is fair, at the **Verification** stage of the journey, where a plausible but wrong answer does the most harm. Read the [behavior step by step and its justification](human-ai/README.md).
+
+### 8.2. Errors and Uncertainty
+
+We designed the response to five errors. The most serious ones are those the worker cannot notice, such as a review that finds nothing wrong when something is.
+
+| The document cannot be read | A value needs confirmation | No differences found | No legal source found |
+| --- | --- | --- | --- |
+| <img src="human-ai/error-screens/unreadable-document.png" alt="Unreadable document" width="200"> | <img src="human-ai/error-screens/uncertain-value.png" alt="Value to confirm" width="200"> | <img src="human-ai/error-screens/no-differences.png" alt="No differences found" width="200"> | <img src="human-ai/error-screens/no-legal-source.png" alt="No legal source found" width="200"> |
+
+Read the [error matrix](human-ai/error-design.md) with the cost of each error and the reason for each response.
+
+### 8.3. Autonomy Contract
+
+The closer an action is to a signature, the less the AI does by itself.
+
+| Does alone | Does and notifies | Asks permission | Never does |
+| --- | --- | --- | --- |
+| Reads the document, and calculates once the data is confirmed | Covers personal data, deletes the document, estimates the days left | Uses a doubtful value, saves the case, adds a reminder, deletes data | Signs, contacts anyone, recommends an option, says a settlement is correct |
+
+Each action is justified by the cost of a mistake and whether it can be undone in the [full contract](human-ai/README.md#autonomy-contract).
+
+### 8.4. HAI Self-Audit
+
+Against the 18 guidelines of Amershi et al., the design complies with 10, partially with 5, and does not comply with 1. Two do not apply. The main gaps are explaining what is lost by signing without a reservation, and warning when the law changes. Read the [audit with its evidence](human-ai/hai-audit.md).
+
+### 8.5. Evaluation Plan
+
+A Wizard of Oz simulation would test whether people trust the AI the right amount, including a wrong value placed on purpose. It is planned and has not been run. Read the [plan and its script](human-ai/evaluation-plan.md).
+
+## 9. Annex
 
 Supporting material is in [`annex/`](annex/): the [research notes](annex/research-notes/), the [benchmarking report in Markdown](annex/reports/), and the [activity verification](annex/activity-verification.md). The [project brief](docs/project-brief.md) and the [scripts that reproduce the generated artifacts](scripts/README.md) are available in `docs/` and `scripts/`.
 
-### 8.1. AI Usage Log
+### 9.1. AI Usage Log
 
-The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generative AI assistance, with the tool and the prompt summary, and records at least three justified decisions per HD artifact: what the team accepted, corrected or rejected, and why. The candidate decisions were first discussed in the [AI Decision Worksheet](annex/ai-decision-worksheet.md). The Designer keeps the log up to date.
+The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generative AI assistance, with the tool and the prompt summary, and records the justified decisions for each assisted artifact: what the team accepted, corrected or rejected, and why. The candidate decisions were first discussed in the [AI Decision Worksheet](annex/ai-decision-worksheet.md). The Designer keeps the log up to date.
 
 ## Repository contents
 
@@ -240,7 +307,8 @@ The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generativ
 ├── scope/           # Customer journey
 ├── structure/       # Navigation flow
 ├── skeleton/        # Paper sketches and low-fidelity wireframes
-├── surface/         # High-fidelity style guide and views
+├── surface/         # Style guide, views, heuristic evaluation, corrected views and accessibility
+├── human-ai/        # AI feature, autonomy contract, error design, HAI audit and evaluation plan
 ├── annex/           # Research notes, reports, activity verification, AI Usage Log and decision worksheet
 └── scripts/         # Reproducible artifact generators
 ```
