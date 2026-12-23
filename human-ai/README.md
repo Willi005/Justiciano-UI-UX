@@ -2,6 +2,8 @@
 
 Justiciano has one AI feature: **settlement review** (*Análisis de finiquito*). This page describes what it does, why the project needs it, and what it may do without asking. The feature is designed, not implemented: the prototype shows it with sample data.
 
+**Try it in the Figma demo:** [mobile, on a phone](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=responsive&scaling=min-zoom&hide-ui=1) · [mobile, on a computer](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1) · [desktop](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1)
+
 | Document | Content |
 | --- | --- |
 | This page | [The feature](#the-feature), [its justification](#why-this-feature) and the [autonomy contract](#autonomy-contract) |

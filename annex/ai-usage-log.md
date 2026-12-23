@@ -243,7 +243,7 @@ The policy allows AI assistance only on the HD interfaces in Milestone 1. The te
 | # | Artifact | Files | Tool | Declared by | Decisions |
 | --- | --- | --- | --- | --- | --- |
 | 11 | [Corrected desktop views](#11-corrected-desktop-views) | `surface/corrected-views/desktop/`, Figma page *Escritorio corregido* | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 4 |
-| 12 | [Corrected mobile views and demo](#12-corrected-mobile-views-and-demo) | `surface/corrected-views/mobile/`, Figma page *Móvil corregido*, desktop prototype | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 |
+| 12 | [Corrected mobile views and demo](#12-corrected-mobile-views-and-demo) | `surface/corrected-views/mobile/`, Figma pages *Móvil corregido*, *Móvil demo corregido* and *Escritorio demo corregido* | Claude (Claude Code) with the Figma connector | Guillermo Salgado | 3 |
 | 13 | [AI feature and autonomy contract](#13-ai-feature-and-autonomy-contract) | `human-ai/README.md` | Claude (Claude Code) | Guillermo Salgado | 4 |
 | 14 | [Error design and its screens](#14-error-design-and-its-screens) | `human-ai/error-design.md`, `human-ai/error-screens/` | Claude (Claude Code) with the Figma connector | Benjamin Fonseca | 3 |
 | 15 | [HAI self-audit](#15-hai-self-audit) | `human-ai/hai-audit.md` | Claude (Claude Code) | Benjamin Fonseca | 3 |
@@ -265,7 +265,7 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 ### 12. Corrected mobile views and demo
 
-**Prompt summary:** design the mobile app only for the settlement flow, simple and consistent with desktop. Then build a responsive desktop demo.
+**Prompt summary:** design the mobile app only for the settlement flow, simple and consistent with desktop. Then build a responsive desktop demo and, later, a mobile demo that works on a phone.
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |

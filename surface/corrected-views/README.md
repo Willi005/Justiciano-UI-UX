@@ -3,7 +3,9 @@
 These are the Justiciano views after the [heuristic evaluation](../heuristic-evaluation/README.md), for desktop (1440 px) and mobile (390 px). They were designed in Figma on copies of the [original high-fidelity views](../views/README.md), which are kept to compare before and after. The interface copy is in Spanish for Chilean workers.
 
 - **What changed and why:** [problems and corrections](../heuristic-evaluation/README.md#problems-and-corrections).
-- **Navigable demo:** [desktop prototype in Figma](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1). It covers the settlement flow and adapts to the width of the browser window.
+- **Mobile demo:** open it [on a phone](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=responsive&scaling=min-zoom&hide-ui=1) to use the full screen, or [on a computer](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1) to see it at phone size.
+- **Desktop demo:** [open it in a browser](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1). It adapts to the width of the window.
+- **What the demos cover:** the settlement flow, from the home page to the referral. The mobile one also includes the four situations of the [error design](../../human-ai/error-design.md). The data is an example: typing, dictation, the larger text sizes, high contrast and the PDF download do not work yet.
 - **Figma source:** [desktop views](https://www.figma.com/design/SNEOfKfuUR2SSU99PG6IjP/?node-id=177-361) and [mobile views](https://www.figma.com/design/SNEOfKfuUR2SSU99PG6IjP/?node-id=193-361).
 
 ## Mobile views
