@@ -2,6 +2,25 @@
 
 User experience design process for Justiciano: verified AI-assisted labor rights guidance, developed for the Human-Computer Interface Design course at the University of La Frontera (UFRO), Temuco, Chile.
 
+## Milestone 2 at a glance
+
+**Try the demo in Figma, no account needed:** [mobile, on a phone](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=responsive&scaling=min-zoom&hide-ui=1) | [mobile, on a computer](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1) | [desktop](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1)
+
+| To review | Go to |
+| --- | --- |
+| Final interfaces, on mobile and desktop | [Corrected views](surface/corrected-views/README.md) |
+| What changed since Milestone 1 | [Summary of changes](#14-changes-since-milestone-1), [twelve problems and their corrections](surface/heuristic-evaluation/README.md#problems-and-corrections) |
+| AI feature and its behavior | [Settlement review, step by step](human-ai/README.md#intelligent-behavior-step-by-step) |
+| Why it is needed | [Persona, journey moment and why AI](human-ai/README.md#why-this-feature) |
+| Audit with the 18 guidelines | [HAI self-audit](human-ai/hai-audit.md) |
+| Errors and uncertainty | [Error matrix](human-ai/error-design.md#error-matrix) and [its screens](human-ai/error-design.md#screens) |
+| Autonomy | [Autonomy contract](human-ai/README.md#autonomy-contract) |
+| Evaluation of the product | [Heuristic evaluation](surface/heuristic-evaluation/README.md) and [accessibility](surface/accessibility/README.md) |
+| Evaluation of the AI | [Wizard of Oz plan](human-ai/evaluation-plan.md), planned and not run |
+| Use of AI by the team | [AI Usage Log](annex/ai-usage-log.md#milestone-2) |
+| Milestone 1 deliverables | [Strategy](#3-strategy), [Scope](#4-scope), [Structure](#5-structure), [Skeleton](#6-skeleton) and [Surface](#7-surface) |
+| Annexes in PDF | [List of annexes](#9-annex) |
+
 ## Index
 
 1. [Introduction](#1-introduction)
