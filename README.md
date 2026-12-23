@@ -84,10 +84,11 @@ Another course team evaluated the design in a cross-review. The comments we rece
 | Personal data asked for and forbidden at the same time | Names and RUT are covered before the document is read | [Problem 11](surface/heuristic-evaluation/README.md#problems-and-corrections) |
 | Colors and labels that could be misread | One color per meaning, always with text, and no labels that look like buttons | [Problems 3, 6, 8 and 9](surface/heuristic-evaluation/README.md#problems-and-corrections) |
 
-We also corrected three points that we found ourselves:
+We also corrected four points that we found ourselves:
 
 - **Text size and contrast on mobile.** Milestone 1 declared this gap. The *Aa* button now solves it. See the [accessibility evaluation](surface/accessibility/README.md).
 - **Days left to claim.** The example showed 44 business days because it did not count Saturdays. The Labor Directorate [counts Monday to Saturday](https://dt.gob.cl/portal/1628/w3-article-60507.html), so the corrected views show 40.
+- **One main persona.** The Customer Journey followed William, but the AI feature serves Joseph. The [new map](#42-customer-journey-map) follows Joseph.
 - **Team roles and persona sources.** Both were pending in this README and are now stated in sections [2](#2-team--roles) and [3.2](#32-ux-personas).
 
 ## 2. Team & Roles
@@ -114,6 +115,8 @@ The canvas proposed to show a confidence level. After the evaluation, the design
 ### 3.2. UX Personas
 
 We created three personas to describe distinct labor rights situations and the information each worker needs. Their goals and frustrations frame the language, trust cues, and referral paths the interface must support.
+
+**Joseph is the main persona.** The [Customer Journey](#42-customer-journey-map), the [AI feature](#81-the-ai-feature) and the demo follow his case. Benjamin and William are secondary: they explain why the assistant also covers medical leave and overtime.
 
 **Data sources.** The personas were created in the second workshop of the course. The activity asked for invented profiles aimed at the focus of the application, so each one represents a labor problem that Justiciano covers: medical leave, overtime and a severance settlement. There were no interviews or surveys. Their needs are design hypotheses.
 
@@ -155,9 +158,9 @@ Justiciano is limited to **one main flow and two secondary flows**. The main flo
 
 | Flow | Path | HD views | Who it serves | Why it is in scope |
 | --- | --- | --- | --- | --- |
-| **Main:** consultation to cited answer to referral | My assistant → Conversation → Referral to the Labor Directorate | [My assistant](surface/corrected-views/README.md#my-assistant), [Conversation](surface/corrected-views/README.md#conversation), [Referral](surface/corrected-views/README.md#referral-to-the-labor-directorate) | William (overtime), Benjamin (medical leave), Joseph | The brief asks to show the legal basis, state the limits, separate guidance from legal advice and make referral part of the main journey. William's Customer Journey follows this path from Search to Guidance. |
+| **Main:** consultation to cited answer to referral | My assistant → Conversation → Referral to the Labor Directorate | [My assistant](surface/corrected-views/README.md#my-assistant), [Conversation](surface/corrected-views/README.md#conversation), [Referral](surface/corrected-views/README.md#referral-to-the-labor-directorate) | Joseph, and also William (overtime) and Benjamin (medical leave) | The brief asks to show the legal basis, state the limits, separate guidance from legal advice and make referral part of the main journey. Joseph's Customer Journey starts here, in Search, and returns to it in Guidance. |
 | **Secondary 1:** settlement analysis | Document → Your data → Result, then Referral | [Document](surface/corrected-views/README.md#settlement-analysis-document), [Your data](surface/corrected-views/README.md#settlement-analysis-your-data), [Result](surface/corrected-views/README.md#settlement-analysis-result) | Joseph | The [representative user story](docs/project-brief.md#representative-user-story) is a worker who does not understand a settlement and must decide whether to sign. Comparing amounts item by item needs a structured flow, not a chat answer. |
-| **Secondary 2:** case tracking | Referral or settlement result → My case | [My case](surface/corrected-views/README.md#my-case) | William, Joseph | The Follow-up stage of the Customer Journey asks for continuity, and the 60 business day deadline to claim after a dismissal (Labor Code, Art. 168) is easy to miss. |
+| **Secondary 2:** case tracking | Referral or settlement result → My case | [My case](surface/corrected-views/README.md#my-case) | Joseph, William | The Follow-up stage of the Customer Journey asks for continuity, and the 60 business day deadline to claim after a dismissal (Labor Code, Art. 168) is easy to miss. |
 
 Three screens support these flows without being flows of their own. **Onboarding** is the entry point and states the limits before the first question. **My work profile** is optional context for the main flow. **Privacy and data** answers the brief's privacy needs and William's need for discretion. Medical leave and overtime are topics of the main flow, not separate flows: they open a consultation with a cited answer.
 
@@ -169,7 +172,7 @@ Three screens support these flows without being flows of their own. **Onboarding
 | Filing a complaint or claim inside the app | Only the Labor Directorate and the courts can receive them. Justiciano prepares the referral and links to the official channels. |
 | Legal representation, lawyers or live human chat | The brief asks to separate general guidance from legal advice. The referral points to the Labor Directorate and the Legal Aid Corporation (CAJ) instead. |
 | Dedicated flows for medical leave appeals, overtime calculation or other topics | Each would add a flow beyond the course limit of two secondary flows. They are covered as consultations in the main flow, and the settlement analysis was chosen because it is the representative user story. |
-| Referral to authorities other than the Labor Directorate, such as SUSESO or COMPIN for medical leave | The Labor Directorate is the authority in William's journey and the brief. Other authorities would need their own channels and requirements. |
+| Referral to authorities other than the Labor Directorate, such as SUSESO or COMPIN for medical leave | The Labor Directorate is the authority in Joseph's journey and the brief. Other authorities would need their own channels and requirements. |
 | Real document reading, calendar reminders and notifications | They depend on implementation and integrations, which this design project does not cover. The prototype shows them with sample content, and the [Human-AI layer](human-ai/README.md) defines how they should behave. |
 | Employer or HR features | The product is designed for workers; employers have different needs and incentives. |
 
@@ -177,13 +180,15 @@ The [navigation flow](structure/README.md) draws every screen in scope, labeled 
 
 ### 4.2. Customer Journey Map
 
-We mapped William's journey from noticing potentially unpaid hours to preparing a consultation with the Labor Directorate. The definitive map contains twelve actions across Search, Verification, Guidance, and Follow-up, with an emotional curve, value, barriers, and opportunities. The proposed journey and emotions are hypotheses to validate; outcomes are not guaranteed.
+We mapped Joseph's journey from the day he receives his settlement to the day he decides what to do with it. The map has twelve actions across Search, Verification, Guidance and Follow-up, with an emotional curve, value, barriers and opportunities. The journey is a proposal and its emotions are hypotheses to validate.
 
-Each stage is supported by HD screens: **Search** by Onboarding and My assistant, **Verification** by the Conversation and My work profile, **Guidance** by the Referral, and **Follow-up** by the Referral summary and Case tracking. Read the [stage-by-stage mapping](scope/customer-journey/README.md#journey-stages-and-hd-screens).
+The **key moment** is in Verification: he is asked to sign and cannot check the amounts. This is where the [AI feature](#81-the-ai-feature) helps.
 
-[View the definitive Customer Journey PDF](scope/customer-journey/Customer%20Journey%20%C2%B7%20William.pdf) or read its [brief explanation](scope/customer-journey/README.md).
+Each stage is supported by final screens: **Search** by Home, My assistant and the Conversation, **Verification** by the settlement analysis, **Guidance** by its three options and the Referral, and **Follow-up** by My case. Read the [stage-by-stage mapping](scope/customer-journey/README.md#journey-stages-and-final-screens).
 
-[![William's definitive Customer Journey](scope/customer-journey/definitive.png)](scope/customer-journey/Customer%20Journey%20%C2%B7%20William.pdf)
+[![Joseph's Customer Journey](scope/customer-journey/customer-journey-joseph.png)](scope/customer-journey/customer-journey-joseph.pdf)
+
+In Milestone 1 the map followed William and his unpaid overtime. We changed it so that the persona, the journey and the AI feature tell the same case. The [previous map](scope/customer-journey/README.md#previous-map) is kept for reference.
 
 ## 5. Structure
 
