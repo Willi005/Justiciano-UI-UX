@@ -32,7 +32,7 @@ The line between the four sections is the tab bar on mobile and the sidebar on d
 - **Topics.** On My assistant, every topic opens a conversation in the main flow, including *Finiquito*, *Licencia médica* (medical leave) and *Horas extra* (overtime).
 - **Analyze my settlement.** The *Finiquito* conversation offers *Analizar mi finiquito*, which opens the settlement analysis.
 - **Take it to the Labor Directorate.** The settlement result joins the main flow at the referral with *Llevar a la Dirección del Trabajo*.
-- **Track my case.** Both the referral (*Seguir mi caso*) and the settlement result (*Guardar resumen del caso*) open case tracking in the My case tab.
+- **Track my case.** The settlement result (*Guardar resumen del caso*) opens case tracking in the My case tab. On desktop, the referral also has a button for it (*Seguir mi caso*). On mobile, the worker opens it from the tab bar.
 
 ## Open points
 

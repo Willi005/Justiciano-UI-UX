@@ -1,48 +1,40 @@
-# Benchmarking and Customer Journey verification
+# Milestone 1 activity verification
 
-Benchmark observation: **October 5, 2026**. Journey and report revision: **October 8, 2026**. Original work used `feature/benchmark-customer-journey` from `develop`; the English correction uses `hotfix/restore-english-content`, following Gitflow.
+How the two research activities of Milestone 1, the benchmark and the Customer Journey, meet their assignments. The benchmark was observed on **October 5, 2026**, and both were reviewed on **October 8, 2026**.
 
-## Benchmark assignment
+For Milestone 2, start with the [guide at the top of the main README](../README.md#milestone-2-at-a-glance).
 
-| Requirement | Prepared evidence |
+## Benchmark
+
+| Requirement | Where it is |
 | --- | --- |
-| Initial ecosystem with platforms and links | Five-candidate inventory in `strategy/benchmark/README.md`. |
-| Direct comparison, analogue, and reference; justified selection | DT, SUSESO, and ChileAtiende, with categories and comparison limits. |
-| Ten comparable base dimensions | Four thematic tables in `strategy/benchmark/comparison-matrix.md`. |
-| Two to four domain dimensions | Four: traceability, limits, competent referral, and privacy/control. |
-| Two strengths and two problems per tool | Analyses with heuristics and images supporting interpretation. |
-| Three annotated screenshots per tool | Nine PNGs with English headings and two annotations; originals preserved. |
-| Feature map | PNG/SVG/PDF distinguishes sample baselines, differences, and hypothesized opportunities. |
-| Team proposal as a complete row | A row in each of the four tables, explicitly not yet implemented. |
-| Adopted/rejected patterns and constraints | Analysis priorities; at least three links to personas and prototype. |
-| Garrett connection | Strategy and Scope explicitly discussed. |
-| Sources and temporal context | Official links beside claims; screenshot records with date, URL, and viewport. |
+| Initial ecosystem with platforms and links | Inventory of five candidates in the [analysis](../strategy/benchmark/README.md) |
+| Direct comparison, analogue and reference, with a justified selection | DT, SUSESO and ChileAtiende, with their categories and the limits of the comparison |
+| Ten comparable base dimensions | Four thematic tables in the [comparison matrix](../strategy/benchmark/comparison-matrix.md) |
+| Two to four domain dimensions | Four: traceability, limits, competent referral, and privacy and control |
+| Two strengths and two problems per tool | [Analysis](../strategy/benchmark/README.md) with heuristics and images |
+| Three annotated screenshots per tool | Nine PNGs with two annotations each, and the [originals](../strategy/benchmark/screenshots/) |
+| Feature map | [PNG](../strategy/benchmark/feature-map.png), [SVG](../strategy/benchmark/feature-map.svg) and [PDF](../strategy/benchmark/feature-map.pdf) |
+| Team proposal as a complete row | One row in each of the four tables, marked as not implemented |
+| Adopted and rejected patterns, and constraints | Priorities in the analysis, linked to the personas and the prototype |
+| Connection with Garrett's layers | Strategy and Scope |
+| Sources and dates | Official links next to each claim, and a record of each screenshot with its date, URL and viewport |
 
-**Scope pending validation:** authenticated accounts/procedures, case errors/confirmations, and user reviews were not explored. The assignment recommends this exploration; the document declares the limitation and does not simulate evidence. The map requires collaborative team review, and no such meeting is claimed. Benchmarking provides documentary research and public inspection for further exploration, rather than performance evaluation or an accessibility audit.
+**Limits.** We did not explore signed-in accounts, procedures inside them or user reviews, and the document says so. The benchmark is documentary research and public inspection. It is not a performance evaluation or an accessibility audit.
 
-## Definitive Customer Journey
+The [report in PDF](../strategy/benchmark/benchmark.pdf) follows APA 7, with an adapted UFRO cover. Its [LaTeX sources](../strategy/benchmark/latex/README.md) explain the format.
 
-The user replaced the previous journey with `scope/customer-journey/customer-journey-william.pdf` and declared it definitive. The PDF remains unmodified. Its preview is now `william-milestone-1.png`. Milestone 2 replaced this map with [Joseph's journey](../scope/customer-journey/README.md).
+## Customer Journey
 
-| Content | Evidence in definitive PDF |
+In Milestone 1 the map followed [William](../scope/customer-journey/customer-journey-william.pdf).
+
+| Requirement | In the map |
 | --- | --- |
-| Persona | William, the cargo driver in the UX persona. |
-| Language | English throughout the map. |
-| Stages | Search, Verification, Guidance, and Follow-up. |
-| Actions | Twelve numbered actions, three per stage. |
-| Emotions | Twelve labels and a qualitative curve, explicitly hypotheses. |
-| Lower rows | Value, barriers, and opportunities for each stage. |
-| Key moment | Identify the applicable working time rule with citation and confidence before interpreting payments. |
-| Submission | Definitive single-page PDF and GitHub PNG. |
+| Persona | William, the cargo driver of the [UX personas](../README.md#32-ux-personas) |
+| Stages | Search, Verification, Guidance and Follow-up |
+| Actions | Twelve, three per stage |
+| Emotions | Twelve labels and a curve, presented as hypotheses |
+| Lower rows | Value, barriers and opportunities for each stage |
+| Key moment | Find the working time rule that applies before interpreting the payments |
 
-The complete page, text, and preview were reviewed; local links and PDF hash preservation were checked during publication. Earlier versions are removed from the current tree but remain in Git history. The main README provides a brief explanation and an image linked to the PDF.
-
-Benchmark observations are dated October 5, 2026. The Journey proposes an experience; it does not establish interviews, measured emotions, or favorable case outcomes. PDFs are not presented as PDF/UA certified.
-
-## LaTeX and APA 7 report
-
-The report compiles from `strategy/benchmark/latex/`. The cover reuses UFRO identity from the Networks report and updates team, instructor, and course; the institutional adaptation is documented. Formatting includes double spacing, one-inch margins, half-inch indents, 12-point Times family, page numbers, author-date citations, and alphabetical references with hanging indents. Matrix cells use 10-point single-spaced text for legibility.
-
-The English report contains 27 cited bibliographic references, resolved cross-references, five tables, and ten figures: nine screenshots plus the feature map. Table notes are reserved within their tables to avoid orphan notes. The build rejects compilation errors, unresolved references, and overflow greater than one point. Scripts and local links are checked; HTML generation does not overwrite the LaTeX PDF. English report text, captions, map labels, and annotations preserve the research's observation date and scope.
-
-The original README text and `docs/project-brief.md` are restored from commit `da7f382`, preceding the activity publication. Only the two new activity sections are inserted into the README. Original persona and Canvas images, original screenshot evidence, and the user's definitive Journey remain unchanged. The main README displays the regenerated English report cover, feature map, and definitive Journey, with brief explanations and links to full documents.
+Milestone 2 replaced it with [Joseph's journey](../scope/customer-journey/README.md), which has the same structure and follows the case of the AI feature. The original map is kept without changes.
