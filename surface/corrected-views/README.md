@@ -65,7 +65,7 @@ The images are exports at double resolution. Click one to see it in full size.
 
 ### Settlement analysis: result
 
-*Resultado*. The possible difference first, then where it comes from, what to do, and what could not be reviewed.
+*Resultado*. The possible difference first, then where it comes from, what to do, and what could not be reviewed. The three options have the same visual weight, because a recommended one would read as legal advice.
 
 | Mobile | Desktop |
 | --- | --- |
@@ -104,6 +104,10 @@ The images are exports at double resolution. Click one to see it in full size.
 | --- | --- |
 | <img src="mobile/privacy.png" alt="Privacy and data on mobile" width="260"> | <img src="desktop/privacy.png" alt="Privacy and data on desktop" width="620"> |
 
+### When the AI is not sure
+
+Four more mobile screens show what happens when the AI cannot read, doubts, finds nothing or has no source. They are in the [error design](../../human-ai/error-design.md#screens).
+
 ### Mobile dialogs
 
 | Reading settings | Delete confirmation |
@@ -114,4 +118,4 @@ The images are exports at double resolution. Click one to see it in full size.
 
 - The topics other than settlement appear in *My assistant*, but their flows are [out of scope](../../README.md#41-scope-delimitation).
 - The [HTML prototype](../views/README.md) still shows the previous design.
-- The amounts, dates and documents are examples.
+- The amounts, dates and documents are examples. The days left to claim are 40 here and 44 in the previous design, which did not count Saturdays.
