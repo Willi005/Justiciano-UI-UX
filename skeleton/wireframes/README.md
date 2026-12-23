@@ -20,7 +20,7 @@ The sidebar carries the product's recurring elements: **New consultation**, navi
 
 ## Conversation
 
-A consultation in progress. The assistant's answer is followed by a source chip (**Labor Directorate · Art. 177**) that opens the cited rule, and a note marks the answer as a demo response and asks the worker to check the sources before deciding. The conversation is added to the sidebar list.
+A consultation in progress. The assistant's answer is followed by a source chip (**Labor Directorate, Art. 177**) that opens the cited rule, and a note marks the answer as a demo response and asks the worker to check the sources before deciding. The conversation is added to the sidebar list.
 
 ![Conversation wireframe](chat.png)
 
