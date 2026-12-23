@@ -99,7 +99,7 @@ def build_html():
         for i, items in enumerate(columns):
             cells += (f'<ul style="left:{stage_left(i)}px;top:{top}px">'
                       + ''.join(f'<li>{item}</li>' for item in items) + '</ul>')
-    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Customer Journey · Joseph</title>
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Customer Journey - Joseph</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=block" rel="stylesheet"><style>
 @page{{size:{WIDTH}px {HEIGHT}px;margin:0}}*{{box-sizing:border-box;margin:0}}
 body{{width:{WIDTH}px;height:{HEIGHT}px;background:#f7f7fc;font-family:Poppins,sans-serif;color:#1e1b4b;position:relative;overflow:hidden;-webkit-print-color-adjust:exact}}
@@ -111,7 +111,7 @@ svg,.emoji,.action,.key,.stage,.side,ul,footer{{position:absolute}}svg{{left:0;t
 .side{{left:44px;width:30px;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;line-height:30px;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px}}
 ul{{width:{COLUMN}px;height:160px;background:#fff;border:1px solid #1e1b4b;border-radius:5px;padding:12px 14px 8px 28px;font-size:11.2px;line-height:1.5}}li{{margin-bottom:5px}}
 footer{{left:{LEFT}px;top:1330px;width:{RIGHT - LEFT}px;background:#eef2ff;border:1px solid #1e1b4b;border-radius:5px;padding:9px 16px;font-size:11.5px}}footer b{{color:#047857}}</style></head><body>
-<header><b>Verified AI-assisted labor rights guidance</b><h1>Customer Journey · Joseph</h1><p>Scenario: Joseph was dismissed and received a severance settlement. He needs to know if the amounts are right before signing.</p><p>Proposed journey. Emotions are hypotheses; outcomes are not guaranteed.</p></header>
+<header><b>Verified AI-assisted labor rights guidance</b><h1>Customer Journey: Joseph</h1><p>Scenario: Joseph was dismissed and received a severance settlement. He needs to know if the amounts are right before signing.</p><p>Proposed journey. Emotions are hypotheses; outcomes are not guaranteed.</p></header>
 <svg width="{WIDTH}" height="{HEIGHT}">{''.join(svg)}</svg>{''.join(labels)}
 <div class="side" style="top:210px;height:70px">Emotions</div><div class="side" style="top:{TOP}px;height:{BOTTOM - TOP}px">Actions &amp; activities</div>{stages}{titles}{cells}
 <footer><b>Key moment:</b> knowing if the amounts are right, with the law behind them and what is still unknown, before signing.</footer></body></html>'''

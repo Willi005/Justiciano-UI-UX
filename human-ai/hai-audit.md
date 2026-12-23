@@ -2,7 +2,7 @@
 
 We checked the [settlement review](README.md) and the views it affects against the 18 *Guidelines for Human-AI Interaction* of [Amershi et al. (2019)][paper]. Each judgement points to something visible in the design. Since nothing is implemented, *complies* means that **the design** complies.
 
-**Result:** 10 comply · 5 partial · 1 does not comply · 2 not applicable
+**Result:** 10 comply, 5 partial, 1 does not comply, 2 not applicable
 
 ## Initially
 

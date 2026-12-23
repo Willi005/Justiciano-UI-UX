@@ -29,10 +29,10 @@ The views are written in neutral Chilean Spanish with the informal *tú*, the re
 
 | Spanish label | English meaning |
 | --- | --- |
-| Mi asistente · Asistente | My assistant |
+| Mi asistente / Asistente | My assistant |
 | Mi caso | My case |
-| Mi perfil laboral · Perfil | My work profile |
-| Privacidad y datos · Privacidad | Privacy and data |
+| Mi perfil laboral / Perfil | My work profile |
+| Privacidad y datos / Privacidad | Privacy and data |
 | Iniciar una consulta | Start a consultation |
 | Tú tienes el control | You're in control |
 | Respuesta citada | Cited answer |
@@ -49,7 +49,7 @@ Onboarding ─► My assistant ─► Conversation ─► Settlement analysis �
                    │  Finiquito topic ─────────►  (document, your data, result)
                    └─ Hablar con la Dirección del Trabajo ─────────► Referral
 
-Tabs on mobile, sidebar on desktop: Asistente · Mi caso · Perfil · Privacidad
+Tabs on mobile, sidebar on desktop: Asistente, Mi caso, Perfil, Privacidad
 ```
 
 The **Finiquito** topic opens the settlement analysis directly, and the conversation offers it when the worker is unsure about the amounts. The result leads to the referral or saves the case, and the referral offers **Seguir mi caso** (track my case). The header's **Tú tienes el control** cue opens the control section of Privacy and data, and the work profile card in the desktop sidebar opens My work profile.
@@ -71,7 +71,7 @@ Each change below is deliberate. The first four resolve the [open points](../../
 | **Revísalo con un profesional** callout, **Respuesta citada** badge and the assistant's limits | Conversation, Settlement result | States what the assistant can't know, such as unpaid pension contributions. |
 | Microphone button in the composer | My assistant, Conversation | From the paper sketch. Dictation helps people who find typing a long situation hard on a phone. It is a design intention and is not functional in the prototype. |
 | Several sources, suggested follow-ups and feedback buttons | Conversation | Shows that an answer may rest on more than one article, helps people continue, and collects a signal on answer quality. |
-| Citation reads **Código del Trabajo · Art. 177** | Conversation | Article 177 belongs to the Labor Code, as noted in the style guide. |
+| Citation reads **Código del Trabajo, Art. 177** | Conversation | Article 177 belongs to the Labor Code, as noted in the style guide. |
 | Product preview replaces the image placeholders, and the oversized wordmark is removed | Onboarding | The first screen shows what an answer looks like instead of a decorative image, and the headline states the value. |
 | **Lo que Justiciano hace, y lo que no** (what it does and doesn't do) section | Onboarding | States the limits before the first question: no legal representation, no complaints filed, no RUT, and consultations that are not kept after the session. |
 | Numbered section states, a field-based progress meter, help text and a saved-state message | My work profile | Shows how far the person is, why each section matters, and that saving worked. |
