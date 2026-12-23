@@ -21,7 +21,7 @@ Each table has the same columns:
 | Evidence to weigh | Process evidence that bears on the change: persona, Customer Journey stage, heuristic, style guide, scope, legal source or benchmark. Some evidence points in more than one direction. |
 | Question for the team | The decision the team must take. |
 
-The personas are **Benjamin** (first medical leave), **William** (unpaid overtime, the Customer Journey persona) and **Joseph** (severance settlement after dismissal). The journey stages are **Search**, **Verification**, **Guidance** and **Follow-up**, as in the [Customer Journey README](../scope/customer-journey/README.md#journey-stages-and-hd-screens).
+The personas are **Benjamin** (first medical leave), **William** (unpaid overtime, the Customer Journey persona) and **Joseph** (severance settlement after dismissal). The journey stages are **Search**, **Verification**, **Guidance** and **Follow-up**, as in the [Customer Journey README](../scope/customer-journey/README.md#previous-map).
 
 ## 1. Style guide
 

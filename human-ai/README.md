@@ -56,15 +56,15 @@ His situation is also the [representative user story](../docs/project-brief.md#r
 
 ### The journey moment: Verification
 
-Our [Customer Journey](../scope/customer-journey/README.md) follows **William** and his unpaid overtime, not Joseph. We did not map a journey for Joseph. We use William's map because both share the same critical stage: before acting, they need to know which rule applies and what is still unknown. The map marks this as its key moment, and names its main barrier: *a plausible but wrong answer could push him toward a wrong decision*.
+Our [Customer Journey](../scope/customer-journey/README.md) follows Joseph from the day he receives the settlement. Its key moment is in **Verification**: he is asked to sign and cannot check the amounts. The map also names the main barrier of this stage: *a plausible but wrong answer could push him toward a wrong decision*.
 
 | Verification action in the map | Without the feature | With the feature |
 | --- | --- | --- |
-| 4. Describes his situation | Has to know which facts matter and type them | The facts are read from the document, and he only checks them |
-| 5. Sees the cited rule and confidence | Gets a general answer that does not use his amounts | Sees his own amounts, the article and the word *estimación* |
-| 6. Spots missing information and limits | Does not know what he does not know | *Lo que no podemos revisar* names it and says where to get it |
+| 4. Is asked to sign without being sure | Has to sign or refuse without knowing if the amounts are right | Can review the document before he decides |
+| 5. Checks the data read from his document | Has to find each value and know which ones matter | The values are read for him, and he checks and corrects them |
+| 6. Compares each amount and sees the limits | Finds general answers that do not use his amounts | Sees his own amounts, the articles, the word *estimación*, and *Lo que no podemos revisar* |
 
-Using William's map for Joseph is an assumption. The [evaluation plan](evaluation-plan.md) includes a question to test it.
+The journey is a proposal, not research. The [evaluation plan](evaluation-plan.md) includes a question to test its key moment.
 
 ### Why AI is the right means
 

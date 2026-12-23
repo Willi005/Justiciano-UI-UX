@@ -238,7 +238,7 @@ The policy allows AI assistance only on the HD interfaces in Milestone 1. The te
 
 ## Milestone 2
 
-> **Milestone 2: reviewed by the team.** The three members answered each decision in a form on December 22, 2026. The reasons of artifacts 13 to 17 are their answers, translated from Spanish and linked to their evidence with Claude, except decision 13.1, which was approved during the work. The text of the artifacts was drafted with Claude.
+> **Milestone 2: reviewed by the team.** The three members answered each decision in a form on December 22, 2026. The reasons of artifacts 13 to 17 are their answers, translated from Spanish and linked to their evidence with Claude, except decision 13.1, which was approved during the work. Decision 13.3 and artifact 18 came after the form: the team reviewed the new map and approved it. The text of the artifacts was drafted with Claude.
 
 | # | Artifact | Files | Tool | Declared by | Decisions |
 | --- | --- | --- | --- | --- | --- |
@@ -249,6 +249,7 @@ The policy allows AI assistance only on the HD interfaces in Milestone 1. The te
 | 15 | [HAI self-audit](#15-hai-self-audit) | `human-ai/hai-audit.md` | Claude (Claude Code) | Benjamin Fonseca | 3 |
 | 16 | [Accessibility evaluation](#16-accessibility-evaluation) | `surface/accessibility/README.md` | Claude (Claude Code) with the Figma connector | Jose Villablanca | 3 |
 | 17 | [Evaluation plan](#17-evaluation-plan) | `human-ai/evaluation-plan.md` | Claude (Claude Code) | Guillermo Salgado | 3 |
+| 18 | [Joseph's Customer Journey](#18-josephs-customer-journey) | `scope/customer-journey/customer-journey-joseph.pdf` | Claude (Claude Code) | Guillermo Salgado | 3 |
 
 All of them were made on December 22, 2026. The heuristic evaluation report was written by the reviewing team. Claude helped to turn it into the [table of problems and corrections](../surface/heuristic-evaluation/README.md).
 
@@ -281,7 +282,7 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 | --- | --- | --- | --- | --- |
 | 1 | Accepted | Use the settlement review as the only AI feature. | Kept it. | It is the representative user story and the flow with the most complete screens. |
 | 2 | Accepted | Leave the amounts to fixed rules and use AI only to read and explain. | Kept it. | The amounts must come from rules we can check, because Joseph cannot tell an invented figure from a correct one. |
-| 3 | Accepted | Say openly that the journey is William's and that using it for Joseph is an assumption. | Kept it, and left the map as it is. | We prefer to declare the assumption rather than present as researched a journey we did not study. |
+| 3 | Corrected | Say openly that the journey is William's and that using it for Joseph is an assumption. | Accepted at first. Then we asked to focus on one persona, and replaced the map with [Joseph's journey](../scope/customer-journey/README.md). | The feature reviews Joseph's settlement, so mixing two personas made the case hard to follow. |
 | 4 | Accepted | Never let the app say that a settlement is correct. | Kept it, even if the answer feels less helpful. | The app reviews only a part. Saying that everything is correct could lead someone to sign with an error we did not see. |
 
 ### 14. Error design and its screens
@@ -323,3 +324,13 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 | 1 | Accepted | Hide a wrong value on purpose, and explain it at the end. | Kept it. | The error shows whether the person checks. We explain it at the end so that nobody leaves with false information. |
 | 2 | Accepted | Reuse completion, efficiency and SEQ from the reviewers' report. | Kept them, and added error detection and false reassurance. | The three measure the use, and the two new ones let us evaluate the trust in the AI. |
 | 3 | Accepted | Publish the plan without results. | Kept it as a plan until sessions are run. | We publish only the plan because there are no sessions or results yet. |
+
+### 18. Joseph's Customer Journey
+
+**Prompt summary:** focus the project on one persona, and make the journey match the case of the AI feature.
+
+| # | Type | What the AI proposed | What the team decided | Why (evidence) |
+| --- | --- | --- | --- | --- |
+| 1 | Corrected | Keep William's map and declare its use for Joseph as an assumption (decision 13.3). | Asked for a single persona, Joseph, in the journey, the repository and the presentation. | Two personas in one case were confusing, and the feature reviews Joseph's settlement. |
+| 2 | Accepted | Draw the new map with the format and the four stages of [William's map](../scope/customer-journey/README.md#previous-map). | Kept it. | The journey of the previous map can still be recognized, now with Joseph's case. |
+| 3 | Accepted | Place the key moment when he is asked to sign, and end with Joseph deciding, without saying if he signs. | Reviewed both points and kept the map as it was. | It follows the [autonomy contract](../human-ai/README.md#autonomy-contract): the app never recommends signing or not signing. |
