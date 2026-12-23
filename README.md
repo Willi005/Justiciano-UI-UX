@@ -110,7 +110,7 @@ We mapped workers' jobs, pains, and desired gains to the product's proposed feat
 
 We created three personas to describe distinct labor rights situations and the information each worker needs. Their goals and frustrations frame the language, trust cues, and referral paths the interface must support.
 
-**Data sources.** The personas are fictional profiles that the team created in the class workshop, based on the kind of worker who could use the product. They are not based on interviews or surveys, so their needs are hypotheses. The [evaluation plan](human-ai/evaluation-plan.md) is the first step to test them with real people.
+**Data sources.** The personas were created in the second workshop of the course. The activity asked for invented profiles aimed at the focus of the application, so each one represents a labor problem that Justiciano covers: medical leave, overtime and a severance settlement. There were no interviews or surveys. Their needs are design hypotheses.
 
 | Persona | Situation | Main need |
 | --- | --- | --- |
