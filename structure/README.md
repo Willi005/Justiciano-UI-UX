@@ -21,12 +21,12 @@ The line between the four sections is the tab bar on mobile and the sidebar on d
 
 | Section | Flow | HD views |
 | --- | --- | --- |
-| Onboarding | Entry point | [`onboarding.html`](../surface/views/onboarding.html) |
-| My assistant | Main flow | [`assistant.html`](../surface/views/assistant.html), [`conversation.html`](../surface/views/conversation.html) and [`referral.html`](../surface/views/referral.html) |
-| My assistant | Secondary flow 1: settlement analysis | [`settlement-intake.html`](../surface/views/settlement-intake.html), [`settlement-data.html`](../surface/views/settlement-data.html) and [`settlement-result.html`](../surface/views/settlement-result.html) |
-| My case | Secondary flow 2: case tracking | [`case.html`](../surface/views/case.html) |
-| My work profile | Supporting view | [`profile.html`](../surface/views/profile.html) |
-| Privacy and data | Supporting view | [`privacy.html`](../surface/views/privacy.html) |
+| Onboarding | Entry point | [Home](../surface/corrected-views/README.md#home) |
+| My assistant | Main flow | [My assistant](../surface/corrected-views/README.md#my-assistant), [Conversation](../surface/corrected-views/README.md#conversation) and [Referral](../surface/corrected-views/README.md#referral-to-the-labor-directorate) |
+| My assistant | Secondary flow 1: settlement analysis | [Document](../surface/corrected-views/README.md#settlement-analysis-document), [Your data](../surface/corrected-views/README.md#settlement-analysis-your-data) and [Result](../surface/corrected-views/README.md#settlement-analysis-result) |
+| My case | Secondary flow 2: case tracking | [My case](../surface/corrected-views/README.md#my-case) |
+| My work profile | Supporting view | [Work profile](../surface/corrected-views/README.md#work-profile) |
+| Privacy and data | Supporting view | [Privacy and data](../surface/corrected-views/README.md#privacy-and-data) |
 
 ## Connections between flows
 
