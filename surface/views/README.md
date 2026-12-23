@@ -166,7 +166,7 @@ The plain-language policy. Three **En resumen** cards summarize it: no RUT, only
 
 ## Accessibility
 
-The views follow the style guide's accessibility rules. Text uses colors that reach 4.5:1, badges and confidence levels pair a shape and a word with color, every interactive element shows a 3 px orange focus ring, and sizes are in rem so the toolbar can scale them. Touch targets on mobile are at least 44 px. The views also add a skip link, landmarks and labels, a stepper that announces the current step, a `role="switch"` for session history, an `alertdialog` that closes with Escape, and links that announce when they open a new tab. No audit with assistive technology has been done yet.
+The views follow the style guide's accessibility rules. Text uses colors that reach 4.5:1, badges and confidence levels pair a shape and a word with color, every interactive element shows a 3 px orange focus ring, and sizes are in rem so the toolbar can scale them. Touch targets on mobile are at least 44 px. The views also add a skip link, landmarks and labels, a stepper that announces the current step, a `role="switch"` for session history, an `alertdialog` that closes with Escape, and links that announce when they open a new tab. No audit with assistive technology has been done yet. The [accessibility evaluation](../accessibility/README.md) covers the corrected views.
 
 ## Regenerate
 
