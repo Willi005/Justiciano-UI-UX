@@ -9,7 +9,7 @@ The [settlement review](README.md) will make mistakes. For each one we ask what 
 | **E1** | The document cannot be read | Input failure | **Low.** Loses time and may give up. | Yes | Says so, explains how to take a better photo, and offers to type the data. It never fills in a guess. |
 | **E2** | A value is read wrong, such as a salary of $850.000 instead of $650.000 | Wrong reading | **High.** Every amount changes, and the worker could claim too much or accept too little. | Hardly, if it looks normal | When unsure, it shows the possible values with none selected, and the review cannot continue until the worker chooses. When it is sure, the worker still checks every value. |
 | **E3** | It finds no difference, but there is one | False reassurance | **Very high.** The worker signs and may lose the right to claim. | **No** | Never says that the settlement is correct. It says what was compared, what was not, and keeps the option to consult. |
-| **E4** | It has no reliable legal source, or could invent one | Unsupported answer | **High.** The worker acts on a rule that does not exist or does not apply. | **No** | Articles come only from a reviewed list. Without a match, it says it did not find one and offers to save the question for the Labor Directorate. |
+| **E4** | It has no reliable legal source, or could invent one | Unsupported answer | **High.** The worker acts on a rule that does not exist or does not apply. | **No** | Articles come only from a reviewed list. Without a match, it says it did not find one and offers to save the question, on the device, for the consultation. |
 | **E5** | It leaves a name or RUT uncovered | Missed detection | **Medium.** Personal data is exposed. | Yes, in the preview | Shows the document as it will be read before continuing, with *Tapar otro dato* to cover more. |
 
 ## Screens
@@ -24,7 +24,7 @@ The images are exports of the Figma screens. The interface is in Spanish for Chi
 | E3. No differences found | E4. No legal source found |
 | --- | --- |
 | <img src="error-screens/no-differences.png" alt="Result that found no differences and warns that this does not mean everything is correct" width="300"> | <img src="error-screens/no-legal-source.png" alt="Chat answer that says it did not find an article and offers to add the question to the summary" width="300"> |
-| The notice is gray, not green, so it does not look like an approval. The three options stay the same as in any other result. | It says why it cannot answer and turns the doubt into a question for the consultation. |
+| The notice is gray, not green, so it does not look like an approval. Color does not explain the limit, so what was compared and what was not appear together, before the options. | It says why it cannot answer and turns the doubt into a question for the consultation. The question is saved only on the device, and only if the worker wants. |
 
 | E5. Personal data left uncovered |
 | --- |
