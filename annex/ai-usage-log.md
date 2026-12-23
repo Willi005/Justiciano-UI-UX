@@ -281,7 +281,7 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 | --- | --- | --- | --- | --- |
 | 1 | Accepted | Use the settlement review as the only AI feature. | Kept it. | It is the representative user story and the flow with the most complete screens. |
 | 2 | Accepted | Leave the amounts to fixed rules and use AI only to read and explain. | Kept it. | The amounts must come from rules we can check, because Joseph cannot tell an invented figure from a correct one. |
-| 3 | Accepted | Say openly that the journey is William's and that using it for Joseph is an assumption. | Kept it, and left the map as it is. | We prefer to declare the assumption rather than present as researched a journey we did not study. |
+| 3 | Corrected | Say openly that the journey is William's and that using it for Joseph is an assumption. | Accepted at first. Then we asked to focus on one persona, and replaced the map with [Joseph's journey](../scope/customer-journey/README.md). | The feature reviews Joseph's settlement, so mixing two personas made the case hard to follow. |
 | 4 | Accepted | Never let the app say that a settlement is correct. | Kept it, even if the answer feels less helpful. | The app reviews only a part. Saying that everything is correct could lead someone to sign with an error we did not see. |
 
 ### 14. Error design and its screens

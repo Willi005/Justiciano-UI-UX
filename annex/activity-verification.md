@@ -22,7 +22,7 @@ Benchmark observation: **October 5, 2026**. Journey and report revision: **Octob
 
 ## Definitive Customer Journey
 
-The user replaced the previous journey with `scope/customer-journey/Customer Journey · William.pdf` and declared it definitive. The PDF remains unmodified; `definitive.png` is rendered from it for display in the main README.
+The user replaced the previous journey with `scope/customer-journey/Customer Journey · William.pdf` and declared it definitive. The PDF remains unmodified. Its preview is now `william-milestone-1.png`. Milestone 2 replaced this map with [Joseph's journey](../scope/customer-journey/README.md).
 
 | Content | Evidence in definitive PDF |
 | --- | --- |
