@@ -81,7 +81,7 @@ Chilean state websites must follow the technical standard approved by [Decree No
 - **Graphic standards manual.** The kit's graphic standards manual v3 and its 2025 visual communication manual could not be opened from our environment, so no value here is taken from them.
 - **WCAG level.** The requirement of WCAG 2.0 level AA comes from a [secondary summary](https://law.ungovr.org/accessibility/cl) of the decree, not from its text.
 - **Mobile accessibility controls.** The original mobile views have no control for text size and contrast. The [corrected views](../corrected-views/README.md#mobile-dialogs) add it with the *Aa* button. What is still open is in the [accessibility evaluation](../accessibility/README.md).
-- **Citation copy.** The wireframe chip reads *Labor Directorate · Art. 177*. Article 177 belongs to the Labor Code, so the guide reads *Labor Code · Art. 177*.
+- **Citation copy.** The wireframe chip reads *Labor Directorate, Art. 177*. Article 177 belongs to the Labor Code, so the guide reads *Labor Code, Art. 177*.
 
 ## Regenerate
 
