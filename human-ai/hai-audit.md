@@ -37,7 +37,7 @@ We checked the [settlement review](README.md) and the views it affects against t
 | G12 | Remember recent interactions | **Complies** | [My assistant][assistant] has *Sigue donde quedaste*, and [My case][case] keeps the review and its next step. |
 | G13 | Learn from user behavior | **Not applicable** | We decided not to do it. Learning would need to keep data from people who may fear retaliation, and the review is normally used once. |
 | G14 | Update and adapt cautiously | **Not applicable** | The system does not adapt to each person, so there is nothing to adapt cautiously. Changes to the legal content are covered by G18. |
-| G15 | Encourage granular feedback | **Partial** | The worker can correct each value. **Missing:** a way to report a wrong explanation. We removed the *¿te sirvió?* buttons to reduce the load on the screen, and did not replace them. |
+| G15 | Encourage granular feedback | **Partial** | The worker can correct each value. **Missing:** a way to report a wrong explanation. We removed the *¿te sirvió?* buttons to reduce the load on the screen. Asking it only from time to time is an idea for a future version. |
 | G16 | Convey the consequences of user actions | **Partial** | [Value to confirm][e2] says *Con él calculamos todos los montos*, and [deleting][delete] lists what will be lost. **Missing:** [Result][result] does not explain what a worker may lose by signing without a reservation. |
 | G17 | Provide global controls | **Complies** | [Privacy][privacy] lets the worker stop saving conversations, see what is stored and delete everything. |
 | G18 | Notify users about changes | **Does not comply** | If a law or a formula changes, a saved result stays the same without a warning. |

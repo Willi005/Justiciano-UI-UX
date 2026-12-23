@@ -258,10 +258,10 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | Corrected | A first version of the main view that was rebuilt and lost visual quality. | Work on copies of the original views and keep their composition, colors and components. | The evaluation asked to correct problems, not to change the identity defined in the [style guide](../surface/style-guide/README.md). |
-| 2 | Corrected | A *Conversación* view with suggested questions, *¿te sirvió?* buttons and a notice about the RUT. | Removed the three, and the RUT is handled in the background. | The view was still overloaded, which is problem 5 of the evaluation (criticality 7). The cost is a lost feedback channel, recorded in [G15 of the audit](../human-ai/hai-audit.md#over-time). |
+| 1 | Corrected | A first set of desktop views rebuilt from scratch, which lost visual quality. | Work on copies of the original views and keep their composition, colors and components. | The evaluation asked to correct problems, not to change the identity defined in the [style guide](../surface/style-guide/README.md). |
+| 2 | Corrected | A *Conversación* view with suggested questions, *¿te sirvió?* buttons and a notice about the RUT. | Removed the three. The RUT is handled in the background, and *¿te sirvió?* stays as an idea for the future, asked only from time to time. | The view was still overloaded, which is problem 5 of the evaluation (criticality 7). The cost is a lost feedback channel, recorded in [G15 of the audit](../human-ai/hai-audit.md#over-time). |
 | 3 | Rejected | A *Recomendado* label and a blue background on *Consultar antes de firmar*. | Removed both, so the three options look the same. | It repeated a proposal already rejected in [Milestone 1](#5-settlement-analysis): a recommended option reads as legal advice. |
-| 4 | Accepted | Four extra processes for dismissal, overtime, medical leave and contract. | Kept them in Figma as exploration, outside the product and this repository. | The course limits the scope to one main flow and two secondary ones ([4.1](../README.md#41-scope-delimitation)). |
+| 4 | Accepted | Leave out of the repository the screens for dismissal, overtime, medical leave and contract, which the team had asked to explore. | Kept them only in Figma, as exploration. | The course limits the scope to one main flow and two secondary ones ([4.1](../README.md#41-scope-delimitation)). |
 
 ### 12. Corrected mobile views and demo
 
@@ -269,9 +269,9 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
-| 1 | Corrected | Mobile versions for all the processes explored on desktop. | Designed only the settlement flow. | One complete flow is easier to understand and to evaluate, and it is the [representative user story](../docs/project-brief.md#representative-user-story). |
-| 2 | Accepted | A layout of its own for mobile: main action at the bottom, tab bar and the *Aa* button. | Kept it after seeing the screens. | It solves problem 7 (no way back) and the accessibility gap declared in [Milestone 1](#1-style-guide). |
-| 3 | Accepted | A desktop demo that adapts to the width of the window. | Kept it as the navigable version. | The original prototype still shows the design before the evaluation. |
+| 1 | Accepted | Remove the side menu on mobile, because it repeated the tabs at the bottom. | Kept a single navigation. | The team asked for a mobile app that is simple to use, and repeated options add load (problem 5). |
+| 2 | Accepted | The main action fixed at the bottom of each screen, and an *Aa* button for text size and contrast. | Kept it after seeing the screens. | It solves problem 7 (no way back) and the accessibility gap declared in [Milestone 1](#1-style-guide). |
+| 3 | Accepted | For the demo, a fixed sidebar, a top bar that stretches and centered content. | Kept it as the navigable version. | The team had seen the previous prototype stick to the left or leave black bands on a monitor. |
 
 ### 13. AI feature and autonomy contract
 
