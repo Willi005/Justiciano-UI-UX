@@ -4,7 +4,7 @@ High-fidelity visual language for **Justiciano**, built on the Chilean governmen
 
 | File | Purpose |
 | --- | --- |
-| [`style-guide.html`](style-guide.html) | Interactive guide: palette, typography, layout tokens, components, the applied screen and accessibility rules. Open it in a browser. |
+| [`style-guide.html`](style-guide.html) | Interactive guide: palette, typography, layout tokens, components, the applied screen and accessibility rules. GitHub shows the code of an HTML file, not the page. To use one, download the repository and open the file in a browser. |
 | [`style-guide.png`](style-guide.png) | Full-page preview of the guide. |
 | [`assistant-hd.png`](assistant-hd.png) | The **My assistant** wireframe rendered with the guide. |
 
