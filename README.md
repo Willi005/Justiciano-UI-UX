@@ -68,8 +68,9 @@ Each technique belongs to one layer of Garrett's Elements of User Experience, an
 | Paper sketches | Skeleton | First layout of each screen's elements, drawn by hand. | [6.1](#61-paper-sketches) |
 | Low-Fi wireframes | Skeleton | Interface, navigation and information design of each screen without visual style. | [6.2](#62-low-fi-wireframes) |
 | Style guide | Surface | Visual design: color, typography and components. | [7.1](#71-style-guide) |
-| High-Fi views | Surface | The final sensory design of each in-scope screen, as a navigable prototype. | [7.2](#72-high-fi-views) |
+| High-Fi views | Surface | The sensory design of each in-scope screen: a first version, and the final one corrected after the evaluation. | [7.2](#72-high-fi-views), [7.4](#74-corrected-views) |
 | Heuristic and accessibility evaluation | Surface | Finds the problems of the finished screens, which are then corrected. | [7.3](#73-heuristic-evaluation), [7.5](#75-accessibility) |
+| Human-AI layer | Scope, Structure and Surface | Extends the product: what the AI may do (Scope), how it behaves and responds to errors (Structure), and the screens that show it (Surface). | [8](#8-human-ai-layer) |
 
 ### 1.4. Changes since Milestone 1
 
@@ -95,7 +96,7 @@ We also corrected three points that we found ourselves:
 | --- | --- | --- |
 | Jaime Ignacio Diaz | Instructor | Course instructor. |
 | Guillermo Salgado | Project Manager (*Jefe de Proyecto*) | Leads the project, coordinates visits, and is responsible for presentations, team cohesion and overall planning. |
-| Jose Villablanca | Analyst (*Analista*) | Runs the interviews, takes the notes and conceptualizes the users' needs. |
+| Jose Villablanca | Analyst (*Analista*) | Conceptualizes the users' needs and keeps the notes. The course also assigns interviews to this role; this project has [not run any](#32-ux-personas). |
 | Benjamin Fonseca | Designer (*Diseñador*) | Produces the formal deliverable models and consolidates the [AI Usage Log](annex/ai-usage-log.md). |
 
 ## 3. Strategy
@@ -104,7 +105,9 @@ Deliverables are in [`strategy/`](strategy/).
 
 ### 3.1. Value Proposition Canvas
 
-We mapped workers' jobs, pains, and desired gains to the product's proposed features, pain relievers, and benefits. The canvas links needs such as understanding a settlement, handling medical leave, and knowing when to contact the Labor Inspectorate to plain-language guidance, legal citations, visible confidence levels, and referral to the competent authority.
+We mapped workers' jobs, pains, and desired gains to the product's proposed features, pain relievers, and benefits. The canvas links needs such as understanding a settlement, handling medical leave, and knowing when to contact the Labor Inspectorate to plain-language guidance, legal citations, honesty about uncertainty, and referral to the competent authority.
+
+The canvas proposed to show a confidence level. After the evaluation, the design replaced it with plain statements of what is not known ([1.4](#14-changes-since-milestone-1)).
 
 ![Value Proposition Canvas for verified AI-assisted labor rights guidance](strategy/value-proposition/value-proposition.png)
 
@@ -148,13 +151,13 @@ Deliverables are in [`scope/`](scope/).
 
 ### 4.1. Scope Delimitation
 
-Justiciano is limited to **one main flow and two secondary flows**. The main flow carries the brief's core challenge: a cited answer that states its confidence and limits, and a referral to the competent authority as part of the journey, not as an exit. The secondary flows are the two tasks that the personas and the Customer Journey show cannot be solved by a conversation alone.
+Justiciano is limited to **one main flow and two secondary flows**. The main flow carries the brief's core challenge: a cited answer that states its limits, and a referral to the competent authority as part of the journey, not as an exit. The secondary flows are the two tasks that the personas and the Customer Journey show cannot be solved by a conversation alone.
 
 | Flow | Path | HD views | Who it serves | Why it is in scope |
 | --- | --- | --- | --- | --- |
-| **Main:** consultation to cited answer to referral | My assistant → Conversation → Referral to the Labor Directorate | [My assistant](surface/views/README.md#my-assistant), [Conversation](surface/views/README.md#conversation), [Referral](surface/views/README.md#referral-to-the-labor-directorate) | William (overtime), Benjamin (medical leave), Joseph | The brief asks to show the legal basis, state the limits, separate guidance from legal advice and make referral part of the main journey. William's Customer Journey follows this path from Search to Guidance. |
-| **Secondary 1:** settlement analysis | Document → Your data → Result, then Referral | [Settlement analysis](surface/views/README.md#settlement-analysis) | Joseph | The [representative user story](docs/project-brief.md#representative-user-story) is a worker who does not understand a settlement and must decide whether to sign. Comparing amounts item by item needs a structured flow, not a chat answer. |
-| **Secondary 2:** case tracking | Referral or settlement result → My case | [Case tracking](surface/views/README.md#case-tracking) | William, Joseph | The Follow-up stage of the Customer Journey asks for continuity, and the 60 business day deadline to claim after a dismissal (Labor Code, Art. 168) is easy to miss. |
+| **Main:** consultation to cited answer to referral | My assistant → Conversation → Referral to the Labor Directorate | [My assistant](surface/corrected-views/README.md#my-assistant), [Conversation](surface/corrected-views/README.md#conversation), [Referral](surface/corrected-views/README.md#referral-to-the-labor-directorate) | William (overtime), Benjamin (medical leave), Joseph | The brief asks to show the legal basis, state the limits, separate guidance from legal advice and make referral part of the main journey. William's Customer Journey follows this path from Search to Guidance. |
+| **Secondary 1:** settlement analysis | Document → Your data → Result, then Referral | [Document](surface/corrected-views/README.md#settlement-analysis-document), [Your data](surface/corrected-views/README.md#settlement-analysis-your-data), [Result](surface/corrected-views/README.md#settlement-analysis-result) | Joseph | The [representative user story](docs/project-brief.md#representative-user-story) is a worker who does not understand a settlement and must decide whether to sign. Comparing amounts item by item needs a structured flow, not a chat answer. |
+| **Secondary 2:** case tracking | Referral or settlement result → My case | [My case](surface/corrected-views/README.md#my-case) | William, Joseph | The Follow-up stage of the Customer Journey asks for continuity, and the 60 business day deadline to claim after a dismissal (Labor Code, Art. 168) is easy to miss. |
 
 Three screens support these flows without being flows of their own. **Onboarding** is the entry point and states the limits before the first question. **My work profile** is optional context for the main flow. **Privacy and data** answers the brief's privacy needs and William's need for discretion. Medical leave and overtime are topics of the main flow, not separate flows: they open a consultation with a cited answer.
 
@@ -221,17 +224,19 @@ Deliverables are in [`surface/`](surface/).
 
 ### 7.1. Style Guide
 
-To make Justiciano feel familiar to Chilean workers, the high-fidelity style follows the Chilean government's digital design kit, the open framework behind gob.cl sites: primary blue, Roboto body text, Roboto Slab titles, square corners and an accessibility toolbar. Justiciano is not a government service, so it does not use the government logo, brand typeface or header band. Every color and type value cites its source, and our deviations are listed. Open the [interactive style guide](surface/style-guide/style-guide.html) or read its [explanation](surface/style-guide/README.md).
+To make Justiciano feel familiar to Chilean workers, the high-fidelity style follows the Chilean government's digital design kit, the open framework behind gob.cl sites: primary blue, Roboto body text, Roboto Slab titles, square corners and an accessibility toolbar. Justiciano is not a government service, so it does not use the government logo, brand typeface or header band. Every color and type value cites its source, and our deviations are listed. See the [full guide as an image](surface/style-guide/style-guide.png) or read its [explanation](surface/style-guide/README.md).
 
 ![My assistant in high fidelity, styled with the guide](surface/views/desktop/assistant.png)
 
 ### 7.2. High-Fi Views
 
-Justiciano is a mobile app with a desktop version, so the high-fidelity set has ten views, each designed for mobile (390 px) and desktop (1440 px). They cover the wireframes and every paper sketch, including the new settlement analysis, referral to the Labor Directorate and case tracking. The views are linked HTML pages, so they work as a navigable prototype: open [`mobile.html`](surface/views/mobile.html) to use the mobile set in iPhone-style frames, or [`onboarding.html`](surface/views/onboarding.html) on desktop. The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
+> **First version.** These are the views of Milestone 1, kept to compare before and after. The final design is in [7.4](#74-corrected-views).
+
+Justiciano is a mobile app with a desktop version, so the high-fidelity set has ten views, each designed for mobile (390 px) and desktop (1440 px). They cover the wireframes and every paper sketch, including the new settlement analysis, referral to the Labor Directorate and case tracking. The views are linked HTML pages. GitHub shows their code, so to use them download the repository and open `surface/views/mobile.html` or `surface/views/onboarding.html` in a browser. The interface copy is in Spanish for Chilean workers; the documentation stays in English. The redesign also resolves the four [open points](structure/README.md#open-points) of the navigation flow, and every deliberate change from Lo-Fi is listed with its reason in the [views explanation](surface/views/README.md#changes-from-lo-fi).
 
 ![Mobile HD views in iPhone-style frames](surface/views/mobile-gallery-iphone.png)
 
-The **Settlement analysis result** shows how Justiciano earns trust: amounts compared item by item, a stated confidence level, the legal bases, the limits of the analysis and a route to the Labor Directorate.
+The **Settlement analysis result** compares the amounts item by item and shows the legal bases, the limits of the analysis and a route to the Labor Directorate. This version also showed a confidence level, which the evaluation found contradictory and the final design removed.
 
 ![Settlement analysis result on desktop](surface/views/desktop/settlement-result.png)
 
@@ -243,11 +248,13 @@ Another course team inspected the design with Nielsen's heuristics and found twe
 
 ### 7.4. Corrected Views
 
-The design after the evaluation is simpler: less text on each screen, shorter steps and one clear next action. It covers desktop and mobile.
+This is the **final design**. After the evaluation it is simpler: less text on each screen, shorter steps and one clear next action. It covers mobile and desktop.
+
+![Corrected mobile views in iPhone-style frames](surface/corrected-views/corrected-mobile-gallery.png)
 
 ![My assistant after the corrections, on desktop](surface/corrected-views/desktop/assistant.png)
 
-See every corrected screen, including the mobile set in iPhone-style frames, in the [corrected views directory](surface/corrected-views/README.md), or try the navigable demo in Figma: [mobile, on a phone](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=responsive&scaling=min-zoom&hide-ui=1), [mobile, on a computer](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1) or [desktop](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1).
+See every corrected screen in the [corrected views directory](surface/corrected-views/README.md), or try the navigable demo in Figma: [mobile, on a phone](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=responsive&scaling=min-zoom&hide-ui=1), [mobile, on a computer](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1) or [desktop](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1).
 
 ### 7.5. Accessibility
 
@@ -260,6 +267,8 @@ Deliverables are in [`human-ai/`](human-ai/).
 ### 8.1. The AI Feature
 
 Justiciano has one AI feature: **settlement review**. It reads the settlement, asks the worker to confirm the data, and shows what could be missing. AI reads and explains. Fixed rules calculate the amounts, so the AI never produces a figure.
+
+The *Conversation* view leads to this feature and follows the same rule for its sources: it cites only reviewed articles, and says so when it finds none. The behavior, the autonomy contract and the evaluation plan focus on the settlement review; the audit also covers the views it affects.
 
 It serves [Joseph](#joseph), who does not know whether his settlement is fair, at the **Verification** stage of the journey, where a plausible but wrong answer does the most harm. Read the [behavior step by step and its justification](human-ai/README.md).
 

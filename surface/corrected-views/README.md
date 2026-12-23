@@ -12,7 +12,7 @@ These are the Justiciano views after the [heuristic evaluation](../heuristic-eva
 
 ![Corrected mobile views in iPhone-style frames](corrected-mobile-gallery.png)
 
-Open [`mobile.html`](mobile.html) in a browser to scroll inside each phone. The mobile views apply the corrections with their own layout:
+To scroll inside each phone, download the repository and open [`mobile.html`](mobile.html) in a browser, because GitHub shows only its code. The mobile views apply the corrections with their own layout:
 
 - The main action stays at the bottom of the screen, within reach of the thumb.
 - Inner views have a back button. The four main sections use a bottom tab bar instead.

@@ -15,6 +15,8 @@ Justiciano has one AI feature: **settlement review** (*Análisis de finiquito*).
 
 The worker attaches a severance settlement. Justiciano reads it, asks the worker to check what it read, and compares the amounts offered with the amounts that could correspond by law. The result is an estimate with its legal bases and its limits, never an instruction to sign or not to sign.
 
+The [Conversation](../surface/corrected-views/README.md#conversation) view is the way in. It follows the same rule for its sources ([E4](error-design.md#error-matrix)), but this layer focuses on the settlement review. The audit also covers the views it affects.
+
 | | |
 | --- | --- |
 | **Input** | A settlement as a PDF or photo, plus two short questions about the situation |
