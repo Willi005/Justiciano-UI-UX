@@ -87,7 +87,7 @@ Two questions decide each level: **how much does a mistake cost the worker**, an
 | **Does alone** | Calculates and explains, after confirmation | Medium: it can influence the decision | Yes, by correcting a value and repeating | *Resultado* |
 | **Does and notifies** | Covers names and RUT | Medium: something may stay visible | Yes, before continuing | *Así lo leeremos*, *Tapar otro dato* |
 | **Does and notifies** | Deletes the document when the session ends | Low: the worker has the original | Yes, by attaching it again | *Se borra al cerrar la sesión* |
-| **Does and notifies** | Estimates the days left to claim | High: a missed deadline can end the claim | Only if noticed in time, so it always asks to confirm with the Labor Directorate | *Mi caso* |
+| **Does and notifies** | Estimates the days left to claim | High: a missed deadline can end the claim | Only if noticed in time, so *Mi caso* asks to confirm it with the Labor Directorate | *Mi caso* |
 | **Asks permission** | Uses a value it could not read well | High: every amount depends on it | Yes, but the worker may not notice | [Value to confirm](error-screens/uncertain-value.png) |
 | **Asks permission** | Saves the case or a question, only on the device | Medium: someone else may see the phone | Yes, from *Privacidad* | *Guardar resumen del caso* |
 | **Asks permission** | Adds a reminder to the calendar | Medium: it leaves the app and may be visible | Yes, but outside the app | *Agregar recordatorio* |
