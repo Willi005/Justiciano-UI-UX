@@ -28,6 +28,14 @@ python3 scripts/render_customer_journey.py
 
 The map of Milestone 1 is preserved without modification. Its preview was rendered from the PDF with Poppler.
 
+## Annexes in PDF
+
+`render_annexes.py` writes the [AI Usage Log](../annex/ai-usage-log.md), the [HAI self-audit](../human-ai/hai-audit.md) and the [evaluation plan](../human-ai/evaluation-plan.md) as PDF files in `annex/pdf/`. The Markdown files are the source, so run it again after changing them. It needs Chromium and network access for the fonts, and it accepts `CHROMIUM_PATH`:
+
+```bash
+.venv-artifacts/bin/python scripts/render_annexes.py
+```
+
 ## Navigation flow
 
 `generate_structure.py` draws the [navigation flow](../structure/README.md) from the sections, screens, steps and Customer Journey stages listed in the script, which follow the HD views and the scope delimitation. It writes `structure/navigation-flow.svg` and `structure/navigation-flow.png` and needs only the dependencies installed above:

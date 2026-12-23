@@ -309,7 +309,16 @@ A Wizard of Oz simulation would test whether people trust the AI the right amoun
 
 ## 9. Annex
 
-Supporting material is in [`annex/`](annex/): the [research notes](annex/research-notes/), the [benchmarking report in Markdown](annex/reports/), and the [activity verification](annex/activity-verification.md). The [project brief](docs/project-brief.md) and the [scripts that reproduce the generated artifacts](scripts/README.md) are available in `docs/` and `scripts/`.
+| Annex in PDF | Source |
+| --- | --- |
+| [AI Usage Log](annex/pdf/ai-usage-log.pdf) | [Markdown](annex/ai-usage-log.md) |
+| [HAI self-audit](annex/pdf/hai-audit.pdf) | [Markdown](human-ai/hai-audit.md) |
+| [Evaluation plan](annex/pdf/evaluation-plan.pdf) | [Markdown](human-ai/evaluation-plan.md) |
+| [Heuristic evaluation report](surface/heuristic-evaluation/heuristic-evaluation-report.pdf), in Spanish | Written by the reviewing team |
+| [Customer Journey](scope/customer-journey/customer-journey-joseph.pdf) | [Explanation](scope/customer-journey/README.md) |
+| [Benchmarking report](strategy/benchmark/benchmark.pdf) | [LaTeX](strategy/benchmark/latex/README.md) |
+
+Supporting material is in [`annex/`](annex/): the [research notes](annex/research-notes/), the [benchmarking report in Markdown](annex/reports/), and the [Milestone 1 activity verification](annex/activity-verification.md). The [project brief](docs/project-brief.md) and the [scripts that reproduce the generated artifacts](scripts/README.md) are available in `docs/` and `scripts/`.
 
 ### 9.1. AI Usage Log
 
@@ -327,7 +336,7 @@ The [AI Usage Log](annex/ai-usage-log.md) declares which artifacts had generativ
 ├── skeleton/        # Paper sketches and low-fidelity wireframes
 ├── surface/         # Style guide, views, heuristic evaluation, corrected views and accessibility
 ├── human-ai/        # AI feature, autonomy contract, error design, HAI audit and evaluation plan
-├── annex/           # Research notes, reports, activity verification, AI Usage Log and decision worksheet
+├── annex/           # AI Usage Log, decision worksheet, annexes in PDF, research notes and reports
 └── scripts/         # Reproducible artifact generators
 ```
 
