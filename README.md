@@ -245,7 +245,7 @@ The design after the evaluation is simpler: less text on each screen, shorter st
 
 ![My assistant after the corrections, on desktop](surface/corrected-views/desktop/assistant.png)
 
-See every corrected screen, including the mobile set in iPhone-style frames, in the [corrected views directory](surface/corrected-views/README.md), or try the [navigable desktop demo in Figma](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1).
+See every corrected screen, including the mobile set in iPhone-style frames, in the [corrected views directory](surface/corrected-views/README.md), or try the navigable demo in Figma: [mobile, on a phone](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=responsive&scaling=min-zoom&hide-ui=1), [mobile, on a computer](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=224%3A2227&node-id=224-2228&starting-point-node-id=224%3A2228&content-scaling=fixed&scaling=scale-down&hide-ui=1) or [desktop](https://www.figma.com/proto/SNEOfKfuUR2SSU99PG6IjP/?page-id=198%3A361&node-id=198-362&starting-point-node-id=198%3A362&content-scaling=responsive&scaling=min-zoom&hide-ui=1).
 
 ### 7.5. Accessibility
 
