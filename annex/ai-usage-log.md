@@ -270,7 +270,7 @@ All of them were made on December 22, 2026. The heuristic evaluation report was 
 | # | Type | What the AI proposed | What the team decided | Why (evidence) |
 | --- | --- | --- | --- | --- |
 | 1 | Accepted | Remove the side menu on mobile, because it repeated the tabs at the bottom. | Kept a single navigation. | The team asked for a mobile app that is simple to use, and repeated options add load (problem 5). |
-| 2 | Accepted | The main action fixed at the bottom of each screen, and an *Aa* button for text size and contrast. | Kept both. The team asked to confirm that the *Aa* button was not missing, and it is in the 20 mobile screens. | It solves problem 7 (no way back) and the accessibility gap declared in [Milestone 1](#1-style-guide). |
+| 2 | Accepted | The main action fixed at the bottom of each screen, and an *Aa* button for text size and contrast. | Kept both. The team asked to confirm that the *Aa* button was not missing, and it is in the 20 mobile screens. | The main action stays within reach of the thumb, and the button closes the accessibility gap declared in [Milestone 1](#1-style-guide). |
 | 3 | Accepted | For the demo, a fixed sidebar, a top bar that stretches and centered content. | Kept it as the navigable version. | The team had seen the previous prototype stick to the left or leave black bands on a monitor. |
 
 ### 13. AI feature and autonomy contract
